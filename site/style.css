@@ -1,0 +1,276 @@
+/* The Morning Button: calm, cheerful, phone first. */
+
+:root {
+  --bg: #fdf6ec;
+  --ink: #2a2522;
+  --muted: #625750;
+  --card: #ffffff;
+  --card-edge: #f0e4d4;
+  --link: #9a3412;
+  --sun-core: #ffd98a;
+  --sun-mid: #ffb35c;
+  --sun-edge: #ff8f5e;
+  --sun-ink: #3b1d0b;
+  --glow: rgba(255, 160, 90, 0.35);
+  --focus: #2a2522;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16151c;
+    --ink: #f3ede6;
+    --muted: #c3b8ae;
+    --card: #221f29;
+    --card-edge: #34303d;
+    --link: #ffb38a;
+    --glow: rgba(255, 150, 80, 0.25);
+    --focus: #ffe2b8;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.page {
+  flex: 1;
+  width: 100%;
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 2rem;
+}
+
+.masthead {
+  text-align: center;
+}
+
+.masthead h1 {
+  margin: 0;
+  font-family: ui-serif, Georgia, "Times New Roman", serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.tagline {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+/* The big button: a rising sun. */
+.press-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 2.5rem 0 1.5rem;
+}
+
+.sun-button {
+  width: min(68vw, 15rem);
+  aspect-ratio: 1;
+  padding: 1.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 40%, var(--sun-core) 0%, var(--sun-mid) 55%, var(--sun-edge) 100%);
+  color: var(--sun-ink);
+  font: inherit;
+  font-size: 1.25rem;
+  font-weight: 650;
+  line-height: 1.3;
+  cursor: pointer;
+  box-shadow: 0 0 0 0.75rem var(--glow), 0 0.75rem 2rem rgba(120, 60, 20, 0.18);
+  transition: transform 150ms ease, box-shadow 300ms ease;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.sun-button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 0 1rem var(--glow), 0 0.9rem 2.2rem rgba(120, 60, 20, 0.22);
+}
+
+.sun-button:active {
+  transform: scale(0.97);
+}
+
+.sun-button:focus-visible {
+  outline: 0.25rem solid var(--focus);
+  outline-offset: 1.25rem;
+}
+
+.sun-button[aria-busy="true"] {
+  cursor: progress;
+}
+
+.message {
+  min-height: 1.6em;
+  margin: 2rem 0 0;
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 550;
+}
+
+/* The story card. */
+.story {
+  padding: 1.5rem 1.25rem;
+  background: var(--card);
+  border: 1px solid var(--card-edge);
+  border-radius: 1.25rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(80, 50, 20, 0.07);
+}
+
+.story.is-new {
+  animation: rise 500ms ease-out both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.story-day {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.story-title {
+  margin: 0.5rem 0 0.75rem;
+  font-family: ui-serif, Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+/* The headline receives focus after a press (so screen readers jump to the
+   story) but it is not clickable, so it needs no focus ring. */
+.story-title:focus {
+  outline: none;
+}
+
+.story-summary {
+  margin: 0 0 1rem;
+  font-size: 1.125rem;
+}
+
+.story-meta,
+.story-note {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.story-source {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.read-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  color: var(--link);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.read-text {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 0.08em;
+}
+
+.read-link:hover .read-text {
+  text-decoration-thickness: 0.15em;
+}
+
+.read-link:focus-visible {
+  outline: 0.2rem solid var(--focus);
+  outline-offset: 0.2rem;
+  border-radius: 0.25rem;
+}
+
+.footer {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 2rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.footer p {
+  margin: 0.25rem 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (min-width: 40rem) {
+  .page {
+    padding-top: 4rem;
+  }
+
+  .masthead h1 {
+    font-size: 2.25rem;
+  }
+
+  .story {
+    padding: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .sun-button {
+    border: 0.2rem solid ButtonText;
+  }
+}

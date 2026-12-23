@@ -1,0 +1,31 @@
+# Words that mark an advert or a shopping post.
+# Any article whose headline or category contains one of these is dropped
+# before Claude sees it. One word or phrase per line; capital letters don't matter.
+sponsored
+sponsor content
+advertisement
+advertorial
+paid partnership
+partner content
+in partnership with
+affiliate
+gift guide
+gift ideas
+best gifts
+stocking stuffers
+deal of the day
+deals
+% off
+discount code
+promo code
+coupon
+giveaway
+shop now
+buy now
+black friday
+cyber monday
+podcast
+webinar
+quiz
+crossword
+horoscope

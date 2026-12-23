@@ -1,0 +1,50 @@
+# The Morning Button: news feeds
+#
+# One feed per line, written as:   Name | feed address
+#   - The name is shown on the website as the source.
+#   - To switch a feed off, put a # at the start of its line.
+#   - 5 to 10 feeds is plenty.
+#   - To try the list:  python3 scripts/morning.py test-feeds
+#
+# About reuse (checked 23 December 2026): the site shows only each article's
+# headline, a two-sentence summary in our own words, the source name, the date
+# and a link to the original. It never copies article text or images.
+# None of these sites forbids that, but most don't explicitly allow it either.
+# If a publisher asks you to stop, switch its feed off.
+
+# The first and biggest good-news site. Its legal page asks people not to copy
+# its content; we only link to it and summarise in our own words.
+Good News Network | https://www.goodnewsnetwork.org/feed
+
+# Solutions journalism. No terms page found.
+Reasons to be Cheerful | https://reasonstobecheerful.world/feed/
+
+# Solutions news. Its website blocks automated readers, so its terms could not
+# be read, but its feed works.
+The Optimist Daily | https://www.optimistdaily.com/feed/
+
+# Good-news magazine. "All rights reserved"; no specific reuse terms.
+Good Good Good | https://www.goodgoodgood.co/articles/rss.xml
+
+# Good-news newsletter. Terms are on a parent company's site (not read).
+Nice News | https://www.nicenews.com/feed/
+
+# Solutions journalism. Its website blocks automated readers, so its terms could
+# not be read; it is known for allowing republishing of many articles.
+YES! Magazine | https://www.yesmagazine.org/feed
+
+# Science news. Its terms encourage using the feed on other sites, as long as
+# the full text isn't copied and "ScienceDaily" is credited with a link.
+ScienceDaily | https://www.sciencedaily.com/rss/top/science.xml
+
+# Articles by researchers, published under a Creative Commons licence (CC BY-ND).
+The Conversation | https://theconversation.com/global/environment/articles.atom
+
+# --- Switched off -----------------------------------------------------------
+# Grist's terms limit its feed to "private, non-commercial use".
+# Grist | https://grist.org/solutions/feed/
+# Anthropocene says all content needs permission "before being reused in any way".
+# Anthropocene Magazine | https://www.anthropocenemagazine.org/feed/
+# These block automated readers (they answered "403 Forbidden"):
+# Positive News | https://www.positive.news/feed/
+# The Guardian, The Upside | https://www.theguardian.com/world/series/the-upside/rss

@@ -1,0 +1,154 @@
+# The Morning Button: picks one good-news story a day and publishes the site.
+#
+# Three jobs, each with only the permissions it needs:
+#   1. pick    reads the feeds and asks Claude (read-only access to the repository)
+#   2. save    commits the new story, history and log (may write to the repository)
+#   3. deploy  publishes the site to GitHub Pages (may publish, cannot change code)
+# If any job fails, the site keeps showing the previous story and GitHub emails you.
+
+name: Daily good news
+
+on:
+  schedule:
+    - cron: '17 6 * * *'       # every day at 06:17...
+      timezone: 'Europe/Rome'  # ...Rome time (summer and winter time handled by GitHub)
+  workflow_dispatch:           # the "Run workflow" button on the Actions tab
+    inputs:
+      replace_today:
+        description: "Pick a new story even if today's story is already chosen"
+        type: boolean
+        default: false
+
+permissions: {}  # nothing by default; each job asks for what it needs
+
+concurrency:
+  group: daily-good-news
+  cancel-in-progress: false
+
+jobs:
+  pick:
+    name: Pick today's story
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.apply.outputs.changed }}
+    env:
+      CLAUDE_CODE_VERSION: '2.1.352'  # the Claude Code version to install
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Self-check the script
+        run: python3 -m unittest discover -s tests
+
+      - name: Collect articles from the feeds
+        id: collect
+        env:
+          REPLACE_TODAY: ${{ inputs.replace_today }}
+        run: python3 scripts/morning.py collect
+
+      - name: Install Claude Code
+        if: steps.collect.outputs.need_claude == 'true'
+        run: npm install --global "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" && claude --version
+
+      - name: Ask Claude to pick the best story
+        if: steps.collect.outputs.need_claude == 'true'
+        timeout-minutes: 6
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC: '1'
+        run: python3 scripts/morning.py pick
+
+      - name: Check the result and update the files
+        id: apply
+        run: python3 scripts/morning.py apply
+
+      - name: Hand the updated files to the next job
+        if: steps.apply.outputs.changed == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: todays-files
+          path: |
+            site/story.json
+            data/history.json
+            data/log.md
+          if-no-files-found: error
+          retention-days: 7
+
+  save:
+    name: Save the story in the repository
+    needs: pick
+    if: needs.pick.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Get today's files from the first job
+        uses: actions/download-artifact@v8
+        with:
+          name: todays-files
+          path: ${{ runner.temp }}/todays-files
+
+      - name: Commit and push
+        id: commit
+        run: |
+          src="$RUNNER_TEMP/todays-files"
+          cp "$src/site/story.json" site/story.json
+          cp "$src/data/history.json" data/history.json
+          cp "$src/data/log.md" data/log.md
+          python3 scripts/morning.py verify
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/story.json data/history.json data/log.md
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+          else
+            git commit -m "Daily update for $(TZ=Europe/Rome date +%Y-%m-%d)"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    name: Publish the website
+    needs: [pick, save]
+    if: ${{ !cancelled() && needs.pick.result == 'success' && needs.save.result != 'failure' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Get the files (including today's story)
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.save.outputs.sha || github.sha }}
+          persist-credentials: false
+
+      - name: Set up GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Package the site folder
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v5
