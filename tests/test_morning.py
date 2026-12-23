@@ -301,6 +301,22 @@ class Translations(unittest.TestCase):
                                                   .replace("120 prati", "300 prati")))
         self.assertTrue(any("numbers" in p for p in problems))
 
+    def test_numbers_written_the_local_way_are_accepted(self):
+        english = "It adds 1.2 gigawatts for 1 million homes, 10,000 jobs and 40 percent less waste."
+        for translated in ("1,2 gigawatt per 1 milione di case, 10.000 posti di lavoro, 40 per cento",  # Italian
+                           "1,2 GW, 10 000 emplois",                                                # French
+                           "1.2吉瓦，为100万户家庭，1万个工作岗位",                                   # Chinese
+                           "10 लाख घरों के लिए 1.2 गीगावाट",                                         # Hindi
+                           "١٫٢ غيغاواط و٤٠ في المئة"):                                              # Arabic
+            self.assertEqual(m.new_numbers_in_translation(translated, english), [], translated)
+
+    def test_invented_numbers_in_translation_are_caught(self):
+        english = "It adds 1.2 gigawatts for 1 million homes."
+        self.assertEqual(m.new_numbers_in_translation("1,2 gigawatt per 3 milioni di case", english), ["3"])
+        self.assertEqual(m.new_numbers_in_translation("1,5 gigawatt", english), ["1,5"])
+        # small numbers must stay exactly the same: 85 turbines cannot become 850
+        self.assertEqual(m.new_numbers_in_translation("850 turbine", "It has 85 turbines."), ["850"])
+
     def test_links_and_untranslated(self):
         problems, _ = self.check(self.with_change("it", title="Api https://evil.com"))
         self.assertTrue(any("links" in p for p in problems))
