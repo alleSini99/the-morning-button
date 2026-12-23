@@ -1,6 +1,7 @@
 """Self-checks for scripts/morning.py. Run with:  python3 -m unittest discover -s tests"""
 import importlib.util
 import json
+import re
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -366,3 +367,19 @@ class LanguageFiles(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SiteAddress(unittest.TestCase):
+    """The site's address must be the same everywhere search engines read it."""
+
+    def test_address_is_the_same_everywhere(self):
+        site = ROOT / "site"
+        html = (site / "index.html").read_text(encoding="utf-8")
+        canonical = re.search(r'<link rel="canonical" href="([^"]+)">', html).group(1)
+        og_url = re.search(r'<meta property="og:url" content="([^"]+)">', html).group(1)
+        sitemap = re.search(r"<loc>([^<]+)</loc>", (site / "sitemap.xml").read_text(encoding="utf-8")).group(1)
+        robots = re.search(r"^Sitemap: (\S+)$", (site / "robots.txt").read_text(encoding="utf-8"), re.M).group(1)
+        self.assertRegex(canonical, r"^https://[a-z0-9.-]+/$")
+        self.assertEqual(og_url, canonical)
+        self.assertEqual(sitemap, canonical)
+        self.assertEqual(robots, canonical + "sitemap.xml")

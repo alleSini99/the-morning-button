@@ -1,6 +1,6 @@
 # The Morning Button
 
-One good news story a day, behind one big button, in 14 languages.
+One good news story a day, behind one big button, in 14 languages: **https://themorningbutton.com**
 
 Every morning at 06:17 (Rome time), GitHub runs a small job that:
 
@@ -24,7 +24,7 @@ The website only shows the headline, our own summary, the source, the date and a
 | `config/skip-words.txt` | Words that mark an advert. Edit if ads slip through. |
 | `data/log.md` | What Claude chose each day, the two runners-up, and why. |
 | `data/history.json` | Every story shown so far (so none is repeated). |
-| `site/` | The website: `index.html`, `style.css`, `app.js`, `i18n.js` (the page's texts in every language) and `story.json` (today's story with its translations). |
+| `site/` | The website: `index.html`, `style.css`, `app.js`, `i18n.js` (the page's texts in every language) and `story.json` (today's story with its translations). `robots.txt` and `sitemap.xml` help search engines find it. |
 | `scripts/morning.py` | The daily job. |
 | `.github/workflows/daily.yml` | When and how GitHub runs the job. |
 
@@ -65,6 +65,25 @@ Open `.github/workflows/daily.yml` and find:
 The first two numbers are the **minute** and the **hour**. For 07:30, write `'30 7 * * *'`. Avoid minute `0`, because GitHub is busiest on the hour and runs can start late. Even at other times, GitHub sometimes starts runs a few minutes late.
 
 If you change the time zone, also change `TIMEZONE` near the top of `scripts/morning.py` so that "today" means the same day in both places.
+
+## Your web address and Google
+
+The site lives at **https://themorningbutton.com**. The old address, https://allesini99.github.io/the-morning-button/, sends visitors there automatically.
+
+- **The domain name** is rented from a domain company, and the rent is paid once a year. Keep automatic renewal switched on: if it expires, the address stops working (the github.io one keeps working).
+- **At the domain company**, these DNS records point the address to GitHub. Don't delete them:
+
+  | Type | Name | Value |
+  |---|---|---|
+  | A | @ | 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 (one record each) |
+  | AAAA | @ | 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153 (one record each) |
+  | CNAME | www | allesini99.github.io |
+  | TXT | _github-pages-challenge-alleSini99 | the code GitHub gave you (proves to GitHub that the domain is yours) |
+  | TXT | @ | `google-site-verification=…` (proves to Google that the site is yours) |
+
+- **On GitHub**, the address is set in the repository under **Settings → Pages → Custom domain**, with **Enforce HTTPS** ticked.
+- **In Google Search Console** (https://search.google.com/search-console), you can see how people find the site in Google searches. The sitemap `https://themorningbutton.com/sitemap.xml` is registered there.
+- **To change the address**, change it in `site/index.html` (two places), `site/robots.txt` and `site/sitemap.xml`, and in the GitHub setting above. The self-check makes sure the files agree.
 
 ## Run it now
 
