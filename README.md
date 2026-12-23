@@ -6,7 +6,7 @@ Every morning at 06:17 (Rome time), GitHub runs a small job that:
 
 1. reads a few good-news websites through their RSS feeds,
 2. keeps the articles from the last 24 hours (48 if there are too few) and drops ads and stories already shown,
-3. asks Claude to choose the best one, following the rules in `config/rules.md` (news that matters to people everywhere comes first), and to write a two-sentence summary using only the feed's text,
+3. asks Claude to choose the best one, following the rules in `config/rules.md` (progress on social problems, health and the environment comes first), and to write a two-sentence summary using only the feed's text,
 4. asks Claude to translate the headline and summary into the languages in `config/languages.txt`,
 5. checks Claude's answers, saves the story, and publishes the website.
 
@@ -43,7 +43,7 @@ Open `config/feeds.txt`. Each line is `Name | feed address`. The name is what th
 
 Open `config/rules.md` and write in plain English, like a note to an editor. Claude reads this file every morning.
 
-The rules ask for news that matters to people everywhere, and avoid stories that are mainly about one city or country (such as local laws). Every few days, look at `data/log.md`. If Claude keeps choosing something you don't like, or turns down stories you would have liked, add a line to the rules that says so.
+The rules put progress on the big challenges of humankind first (social problems, health, the environment), then solutions others can copy, then kindness stories, and pure science last. They avoid stories that matter only to one city or country (such as local laws). Every few days, look at `data/log.md`. If Claude keeps choosing something you don't like, or turns down stories you would have liked, add a line to the rules that says so.
 
 ## Change the languages
 

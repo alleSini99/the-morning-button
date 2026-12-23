@@ -4,35 +4,46 @@ Claude reads this file every morning before it chooses. Change it whenever you
 like, in plain English. Check `data/log.md` to see how Claude applied it.
 
 The site is read by people all over the world, in many languages. The best
-story is one that **anyone, anywhere, can feel is good news for them too.**
+story shows **real progress on one of the big challenges of humankind**: news
+that anyone, anywhere, can feel is good news for people like them.
 
 ## A good story is
-- **Of interest to all of humanity.** Progress that belongs to everyone: a
-  medical or scientific advance, a global health milestone, nature or the
-  climate recovering on a large scale, a discovery about our planet, life or
-  space, or technology that improves many lives.
-- **Not tied to one place.** Where it happened should matter less than what it
-  means for the rest of the world.
+- **About the big topics of humankind.** Social problems, health and the
+  environment come first (see the priorities below).
+- **About people's lives.** It shows a real improvement for people or the
+  planet, not just a new piece of knowledge.
+- **Not tied to one place.** What it means for the world matters more than
+  where it happened.
 - **Real and specific.** Something that has actually happened or been measured,
   with a clear result.
 - **Calm and uplifting** to read first thing in the morning.
 
 ## Priorities, from best to least good
-1. Progress that matters to people everywhere, for example a new treatment
-   proven to work, a disease declining worldwide, a species recovering across
-   its range, or a scientific discovery.
-2. Solutions and ideas that any community in the world could copy, when the
-   story is about the idea rather than the place.
-3. Kindness and community stories, only when they carry a lesson that travels
+1. **Progress on the big challenges of humankind:**
+   - *Social problems:* poverty, hunger, inequality, education, housing and
+     homelessness, work and dignity, human rights, peace, refugees, the lives of
+     children, women and older people.
+   - *Health:* diseases declining or eliminated, access to care, vaccines,
+     mental health, clean water and sanitation, people living longer and
+     healthier lives.
+   - *Environment:* climate, clean energy, nature and wildlife recovering,
+     cleaner air, rivers and oceans, forests, sustainable food and farming.
+2. **Solutions that work and could be copied anywhere,** with a measurable
+   effect on people's lives or on nature (for example a programme that cut
+   homelessness, or a farming method that restored soil).
+3. **Kindness and community stories,** when they carry a lesson that travels
    far beyond the place where they happened.
+4. **Science and technology,** only when they directly improve lives or the
+   planet now or very soon, such as a treatment proven to work in people.
+   Pure discoveries (space, physics, ancient history, animal curiosities) come
+   last: choose them only if nothing from the groups above is good enough.
 
-## Avoid stories that are mainly about one place
-- Local, regional or national laws, rules, budgets, court cases and government
-  decisions.
-- Events whose importance stays within one city, region or country.
-- A story that happens in one place is fine only if its importance clearly
-  reaches the rest of the world, such as a discovery made in one lab that
-  could help everyone.
+## Countries and places
+- A result in one country is welcome when it is a big, measured step on a
+  human challenge and an example for the world, for example a country
+  eliminating a disease or halving child poverty.
+- Avoid stories whose importance stays within one city, region or country,
+  such as local laws, budgets, court cases or government decisions.
 
 ## Never pick
 - Celebrities, influencers or royalty.
@@ -48,7 +59,7 @@ story is one that **anyone, anywhere, can feel is good news for them too.**
 - Anything that seems uncertain, misleading or too good to be true.
 
 ## When two stories are close
-- Prefer the one that matters to more people in more countries.
+- Prefer the one that improves more people's lives, in more countries.
 - Prefer lasting change over a one-off event.
 - Prefer a clear, concrete result over a vague one.
 - Prefer variety: avoid the topic of the last few days' stories if a good
@@ -56,7 +67,7 @@ story is one that **anyone, anywhere, can feel is good news for them too.**
 
 ## If nothing fits well
 Choosing no story is allowed: yesterday's story then stays online. But a
-smaller global story is better than a big local one.
+smaller story about people's lives is better than a big pure-science one.
 
 ## Writing
 Never exaggerate and never add facts. Stick to what the feed text says.
