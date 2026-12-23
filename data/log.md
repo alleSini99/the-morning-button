@@ -7,6 +7,20 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 ## 2026-12-23: picked
 
+- **Picked:** [Largest Wind Farm in the World Starts Powering 1 Million UK Homes](https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/) · Good News Network  
+  Why: It is a concrete, measured clean energy milestone that has actually started, and it serves many households. The topic differs from recent days' stories.  
+  Summary: An offshore wind project called East Anglia Three has begun to power up off the coast of the UK, with 85 turbines adding up to 1.2 gigawatts of generation. Its electricity is now reaching 1 million UK homes, and once all 95 planned turbines are running, it should surpass Hornsea One.  
+  Translated into: ar, bn, de, es, fr, hi, id, it, ja, pt, ru, ur, zh
+- **Runner-up 1:** [Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA](https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/) · Good News Network  
+  Why not: Kind community story, but small in scale, with little lesson that travels and no measurable change for people's lives.
+- **Runner-up 2:** [‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children](https://www.goodgoodgood.co/articles/tatas-for-toys-portland-record-breaking-2026) · Good Good Good  
+  Why not: Helps hospitalized children, but it is a local fundraiser with limited lasting impact, and the feed text is very thin.
+
+_15 candidates from 8 of 8 feeds, last 24 hours._
+
+
+## 2026-12-23: picked
+
 - **Picked:** [Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth](https://www.sciencedaily.com/releases/2026/12/261222065140.htm) · ScienceDaily  
   Why: A real scientific discovery about space and our planet's origins that belongs to everyone, with no local angle, and it is calm to read.  
   Summary: Researchers studying Moon samples brought back by Apollo 17 have found a sulfur signature that looks unlike anything known on Earth. It may offer clues about the ancient atmosphere of the Moon, or hold chemical traces left by the planetary collision that formed it.  
