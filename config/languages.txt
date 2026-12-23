@@ -1,0 +1,25 @@
+# The Morning Button: languages
+#
+# Every morning Claude translates the story's headline and summary into these
+# languages. English is always on, because it is the original.
+#
+# One language per line, written as:   code | name in English
+#   - To switch a language off, put a # at the start of its line.
+#     (Fewer languages = a little less of your Claude plan used each day.)
+#   - To add a new language, its button texts must first be added to
+#     site/i18n.js. See "Change the languages" in the README.
+#
+# Listed roughly by number of speakers worldwide, plus Italian.
+zh | Chinese (Simplified)
+hi | Hindi
+es | Spanish
+ar | Arabic
+fr | French
+bn | Bengali
+pt | Portuguese
+ru | Russian
+id | Indonesian
+ur | Urdu
+de | German
+ja | Japanese
+it | Italian

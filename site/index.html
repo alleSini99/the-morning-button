@@ -1,23 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <title>The Morning Button</title>
-  <meta name="description" content="One good news story a day. Press the button.">
+  <meta name="description" content="One good news story a day. Press the button. Available in many languages.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#fdf6ec" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#16151c" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="i18n.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <main class="page">
+    <div id="lang-picker" class="lang-picker" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5M12 2.75c2.6 2.6 3.9 5.7 3.9 9.25S14.6 18.65 12 21.25M12 2.75C9.4 5.35 8.1 8.45 8.1 12s1.3 6.65 3.9 9.25"/></svg>
+      <label id="lang-label" class="visually-hidden" for="lang">Language</label>
+      <select id="lang"></select>
+    </div>
+
     <header class="masthead">
       <h1>The Morning Button</h1>
-      <p class="tagline">One good news story a day.</p>
+      <p class="tagline" data-i18n="tagline">One good news story a day.</p>
     </header>
 
     <div class="press-area">
@@ -29,14 +36,11 @@
 
     <article id="story" class="story" hidden aria-labelledby="story-title">
       <p id="story-day" class="story-day"></p>
-      <h2 id="story-title" class="story-title" tabindex="-1"></h2>
-      <p id="story-summary" class="story-summary"></p>
-      <p class="story-meta">
-        From <span id="story-source" class="story-source"></span>,
-        published <time id="story-published"></time>
-      </p>
-      <p id="story-note" class="story-note" hidden>This is the most recent story. A new one usually arrives each morning.</p>
-      <a id="story-link" class="read-link" href="#"><span class="read-text">Read the full story</span><span class="visually-hidden"> on the publisher's website</span><span aria-hidden="true">→</span></a>
+      <h2 id="story-title" class="story-title" tabindex="-1" dir="auto"></h2>
+      <p id="story-summary" class="story-summary" dir="auto"></p>
+      <p id="story-meta" class="story-meta"></p>
+      <p id="story-note" class="story-note" hidden></p>
+      <a id="story-link" class="read-link" href="#"><span id="read-text" class="read-text">Read the full story</span><span id="read-hidden" class="visually-hidden"> on the publisher's website</span><span class="read-arrow" aria-hidden="true"></span></a>
     </article>
 
     <noscript>
@@ -45,8 +49,8 @@
   </main>
 
   <footer class="footer">
-    <p>A new story arrives every morning, around 06:17 Rome time. Stories are chosen and summarised by AI (Claude) from good-news websites, and each one links to the original article.</p>
-    <p>No ads, no tracking, no accounts.</p>
+    <p data-i18n="footerAbout">A new story arrives every morning, around 06:17 Rome time. Stories are chosen and summarised by AI (Claude) from good-news websites, and each one links to the original article.</p>
+    <p data-i18n="footerPromise">No ads, no tracking, no accounts.</p>
   </footer>
 </body>
 </html>

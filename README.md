@@ -1,13 +1,14 @@
 # The Morning Button
 
-One good news story a day, behind one big button.
+One good news story a day, behind one big button, in 14 languages.
 
 Every morning at 06:17 (Rome time), GitHub runs a small job that:
 
 1. reads a few good-news websites through their RSS feeds,
 2. keeps the articles from the last 24 hours (48 if there are too few) and drops ads and stories already shown,
-3. asks Claude to choose the best one, following the rules in `config/rules.md`, and to write a two-sentence summary using only the feed's text,
-4. checks Claude's answer, saves the story, and publishes the website.
+3. asks Claude to choose the best one, following the rules in `config/rules.md` (news that matters to people everywhere comes first), and to write a two-sentence summary using only the feed's text,
+4. asks Claude to translate the headline and summary into the languages in `config/languages.txt`,
+5. checks Claude's answers, saves the story, and publishes the website.
 
 If anything goes wrong, or no story is good enough, yesterday's story stays online. When something actually breaks, the run is marked as failed and GitHub emails you.
 
@@ -19,10 +20,11 @@ The website only shows the headline, our own summary, the source, the date and a
 |---|---|
 | `config/feeds.txt` | The news feeds to read. **Edit me.** |
 | `config/rules.md` | What makes a good story. **Edit me.** |
+| `config/languages.txt` | The languages the story is translated into. **Edit me.** |
 | `config/skip-words.txt` | Words that mark an advert. Edit if ads slip through. |
 | `data/log.md` | What Claude chose each day, the two runners-up, and why. |
 | `data/history.json` | Every story shown so far (so none is repeated). |
-| `site/` | The website: `index.html`, `style.css`, `app.js` and `story.json` (today's story). |
+| `site/` | The website: `index.html`, `style.css`, `app.js`, `i18n.js` (the page's texts in every language) and `story.json` (today's story with its translations). |
 | `scripts/morning.py` | The daily job. |
 | `.github/workflows/daily.yml` | When and how GitHub runs the job. |
 
@@ -41,7 +43,15 @@ Open `config/feeds.txt`. Each line is `Name | feed address`. The name is what th
 
 Open `config/rules.md` and write in plain English, like a note to an editor. Claude reads this file every morning.
 
-Every few days, look at `data/log.md`. If Claude keeps choosing something you don't like, or turns down stories you would have liked, add a line to the rules that says so.
+The rules ask for news that matters to people everywhere, and avoid stories that are mainly about one city or country (such as local laws). Every few days, look at `data/log.md`. If Claude keeps choosing something you don't like, or turns down stories you would have liked, add a line to the rules that says so.
+
+## Change the languages
+
+Visitors choose a language with the 🌐 menu at the top of the page. The first time, the page uses their browser's language if it is available, and otherwise English. The headline and summary are translated by Claude every morning. The buttons and other page texts are fixed translations, stored in `site/i18n.js`. The link always leads to the original article, which is in English.
+
+- To **switch a language off**, put `#` at the start of its line in `config/languages.txt`. Fewer languages use a little less of your Claude plan.
+- To **switch it back on**, remove the `#`. Then translate today's story too (see "Try it on your own computer"), or wait for tomorrow's story.
+- To **add a new language**, two things are needed: a line in `config/languages.txt` (for example `ko | Korean`), and its page texts in `site/i18n.js`. Copy the whole English block, change the code, name, locale and texts, and set `"dir": "rtl"` for right-to-left languages. The self-check tells you if anything is missing. Claude can write the texts for you if you ask.
 
 ## Change the time
 
@@ -86,7 +96,8 @@ GitHub emails you when a run fails. Open the email's link, or go to **Actions** 
 | "Every feed failed to download" | Probably a short internet problem at GitHub. Run it again later. If it keeps happening, check `config/feeds.txt`. |
 | "Some feeds did not work today" (yellow warning) | Nothing to do if it happens once. If one feed fails for days, switch it off. |
 | "Claude's answer still failed the checks" | Claude wrote a summary that broke a rule twice in a row (for example, it copied the article). Just run it again. |
-| "Claude did not answer within 150 seconds" | Claude was busy. Run it again later. |
+| "Claude did not answer within 150 seconds" (or 240) | Claude was busy. Run it again later. |
+| "The translations still failed the checks" | A translation came back in the wrong script, or added a number. Run it again. If one language keeps failing, switch it off for a while in `config/languages.txt`. |
 | The **Self-check** step failed | A recent edit broke something. Look at what changed last, or undo that edit. |
 | The **Publish** step failed | Check **Settings** → **Pages**: the source must be **GitHub Actions**. |
 | The daily run stopped happening | GitHub pauses scheduled jobs in repositories with no activity for 60 days. Go to **Actions** → **Daily good news** and click **Enable workflow**. |
@@ -99,7 +110,8 @@ You need Python 3 and Claude Code (signed in). In a Terminal, in this folder:
 
 ```sh
 python3 scripts/morning.py test-feeds   # check that every feed works
-python3 scripts/morning.py all          # pick a story (uses a little of your Claude plan)
+python3 scripts/morning.py all          # pick and translate a story (uses a little of your Claude plan)
+python3 scripts/morning.py translate    # translate today's story again, e.g. after adding a language
 python3 -m http.server -d site 8000     # then open http://localhost:8000
 python3 -m unittest discover -s tests   # run the self-checks
 ```
@@ -110,7 +122,8 @@ python3 -m unittest discover -s tests   # run the self-checks
 - Feed text is treated as untrusted data, and Claude is told never to follow instructions found in it.
 - Claude only names an article by its number. The link on the website always comes from our own list, and only links to the feed's own website are allowed.
 - The summary is checked automatically: exactly two sentences, no copying, and no number that isn't in the article.
-- The job uses the `sonnet` model with at most 3 turns, a 150-second timeout and one retry, so it uses very little of your plan each day.
+- Every translation is checked too: every language must be there, written in the right script, with no links and no numbers that aren't in the English.
+- The job uses the `sonnet` model with at most 3 turns and one retry. There are two short calls a day, one to choose and one to translate, with time limits of 150 and 240 seconds, so it uses very little of your plan.
 - Each GitHub job has only the permissions it needs. The job that talks to Claude can't change the repository.
 
 ## Credits
