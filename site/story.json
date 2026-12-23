@@ -1,10 +1,64 @@
 {
   "version": 1,
   "date": "2026-12-23",
-  "title": "New York Becomes Second US City to Ban Surveillance Pricing",
-  "summary": "Legislation passed in mid-December makes New York City only the second US city to outlaw personalized pricing by online retailers. Critics describe the practice as surveillance pricing, since it sets what a shopper pays using that person's buying history.",
-  "source": "Good News Network",
+  "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+  "summary": "Researchers studying Moon samples brought back by Apollo 17 have found a sulfur signature that looks unlike anything known on Earth. It may offer clues about the ancient atmosphere of the Moon, or hold chemical traces left by the planetary collision that formed it.",
+  "source": "ScienceDaily",
   "published": "2026-12-22",
-  "link": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
-  "picked_at": "2026-12-23T11:11:45Z"
+  "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+  "picked_at": "2026-12-23T13:19:14Z",
+  "translations": {
+    "zh": {
+      "title": "自1972年起封存的月球岩石显现出地球上前所未见的化学特征",
+      "summary": "研究人员在研究阿波罗17号带回的月球样本时，发现了一种硫特征，与地球上已知的任何物质都不相同。它或许能为了解月球古老的大气提供线索，也可能留有形成月球的那次行星碰撞所遗留的化学痕迹。"
+    },
+    "hi": {
+      "title": "1972 से बंद चंद्रमा की चट्टानों में ऐसा रासायनिक चिह्न मिला, जो पृथ्वी पर किसी भी चीज़ से अलग है",
+      "summary": "अपोलो 17 द्वारा लाए गए चंद्रमा के नमूनों का अध्ययन कर रहे शोधकर्ताओं को सल्फर का एक ऐसा चिह्न मिला है, जो पृथ्वी पर ज्ञात किसी भी चीज़ से अलग दिखता है। यह चंद्रमा के प्राचीन वायुमंडल के बारे में सुराग दे सकता है, या उस ग्रहीय टक्कर के छोड़े हुए रासायनिक निशान समेटे हो सकता है जिससे चंद्रमा बना।"
+    },
+    "es": {
+      "title": "Rocas lunares selladas desde 1972 revelan una firma química distinta a cualquier otra de la Tierra",
+      "summary": "Unos investigadores que estudian muestras de la Luna traídas por el Apolo 17 han encontrado una firma de azufre que no se parece a nada conocido en la Tierra. Podría dar pistas sobre la antigua atmósfera de la Luna o contener huellas químicas de la colisión planetaria que la formó."
+    },
+    "ar": {
+      "title": "صخور قمرية محفوظة منذ عام 1972 تكشف بصمة كيميائية لا تشبه أي شيء على الأرض",
+      "summary": "اكتشف باحثون يدرسون عينات من القمر أعادتها مهمة أبولو 17 بصمة كبريتية تبدو مختلفة عن أي شيء معروف على الأرض. وقد تقدّم هذه البصمة أدلة عن الغلاف الجوي القديم للقمر، أو تحمل آثارًا كيميائية خلّفها الاصطدام الكوكبي الذي كوّنه."
+    },
+    "fr": {
+      "title": "Des roches lunaires scellées depuis 1972 révèlent une signature chimique différente de tout ce que l'on connaît sur Terre",
+      "summary": "Des chercheurs qui étudient des échantillons lunaires rapportés par Apollo 17 ont découvert une signature du soufre qui ne ressemble à rien de connu sur Terre. Elle pourrait donner des indices sur l'ancienne atmosphère de la Lune, ou renfermer des traces chimiques laissées par la collision planétaire qui l'a formée."
+    },
+    "bn": {
+      "title": "১৯৭২ সাল থেকে সিল করা চাঁদের পাথরে মিলল পৃথিবীর কোনো কিছুর সঙ্গে না মেলা রাসায়নিক ছাপ",
+      "summary": "অ্যাপোলো ১৭ যে চাঁদের নমুনা ফিরিয়ে এনেছিল, তা নিয়ে গবেষণা করতে গিয়ে গবেষকেরা সালফারের এমন একটি ছাপ পেয়েছেন, যা পৃথিবীর জানা কোনো কিছুর মতো নয়। এটি চাঁদের প্রাচীন বায়ুমণ্ডল সম্পর্কে সূত্র দিতে পারে, অথবা চাঁদ গঠনের কারণ হওয়া গ্রহের সংঘর্ষের রাসায়নিক চিহ্ন বহন করতে পারে।"
+    },
+    "pt": {
+      "title": "Rochas lunares lacradas desde 1972 revelam uma assinatura química diferente de tudo o que existe na Terra",
+      "summary": "Pesquisadores que estudam amostras da Lua trazidas pela Apollo 17 encontraram uma assinatura de enxofre que não se parece com nada conhecido na Terra. Ela pode dar pistas sobre a antiga atmosfera da Lua ou guardar vestígios químicos da colisão planetária que a formou."
+    },
+    "ru": {
+      "title": "Лунные породы, запечатанные с 1972 года, показали химический след, не похожий ни на что на Земле",
+      "summary": "Исследователи, изучающие образцы лунного грунта, доставленные «Аполлоном-17», обнаружили серный след, не похожий ни на что известное на Земле. Он может дать подсказки о древней атмосфере Луны или хранить химические следы планетарного столкновения, из которого она образовалась."
+    },
+    "id": {
+      "title": "Batuan Bulan yang disegel sejak 1972 ungkap tanda kimia yang tidak mirip apa pun di Bumi",
+      "summary": "Para peneliti yang mempelajari sampel Bulan yang dibawa pulang oleh Apollo 17 menemukan tanda sulfur yang tampak berbeda dari apa pun yang dikenal di Bumi. Temuan ini mungkin memberi petunjuk tentang atmosfer kuno Bulan, atau menyimpan jejak kimia dari tabrakan planet yang membentuknya."
+    },
+    "ur": {
+      "title": "1972 سے بند چاند کی چٹانوں میں ایسا کیمیائی نشان ملا جو زمین پر کسی چیز سے مختلف ہے",
+      "summary": "اپولو 17 کے لائے ہوئے چاند کے نمونوں کا مطالعہ کرنے والے محققین کو سلفر کا ایک ایسا نشان ملا ہے جو زمین پر معلوم کسی بھی چیز سے مختلف دکھائی دیتا ہے۔ یہ چاند کی قدیم فضا کے بارے میں سراغ دے سکتا ہے، یا اس سیاروی ٹکراؤ کے چھوڑے ہوئے کیمیائی نشانات رکھ سکتا ہے جس سے چاند بنا۔"
+    },
+    "de": {
+      "title": "Seit 1972 versiegelte Mondgesteine zeigen eine chemische Signatur, die es auf der Erde so nicht gibt",
+      "summary": "Forschende, die von Apollo 17 mitgebrachte Mondproben untersuchen, haben eine Schwefel-Signatur entdeckt, die anders aussieht als alles, was man von der Erde kennt. Sie könnte Hinweise auf die frühe Atmosphäre des Mondes liefern oder chemische Spuren der planetaren Kollision enthalten, aus der er entstand."
+    },
+    "ja": {
+      "title": "1972年から封印されていた月の岩石に、地球上のどれとも異なる化学的特徴が見つかる",
+      "summary": "アポロ17号が持ち帰った月の試料を調べている研究者たちが、地球上で知られているどのものとも異なるように見える硫黄の特徴を見つけました。これは月の古代の大気を知る手がかりになるかもしれませんし、月を生んだ惑星衝突が残した化学的な痕跡を含んでいる可能性もあります。"
+    },
+    "it": {
+      "title": "Rocce lunari sigillate dal 1972 rivelano una firma chimica diversa da qualunque cosa sulla Terra",
+      "summary": "Alcuni ricercatori che studiano campioni lunari portati dall'Apollo 17 hanno trovato una firma dello zolfo che non assomiglia a nulla di conosciuto sulla Terra. Potrebbe offrire indizi sull'antica atmosfera della Luna, oppure contenere tracce chimiche lasciate dalla collisione planetaria che l'ha formata."
+    }
+  }
 }

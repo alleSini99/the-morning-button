@@ -7,6 +7,20 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 ## 2026-12-23: picked
 
+- **Picked:** [Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth](https://www.sciencedaily.com/releases/2026/12/261222065140.htm) · ScienceDaily  
+  Why: A real scientific discovery about space and our planet's origins that belongs to everyone, with no local angle, and it is calm to read.  
+  Summary: Researchers studying Moon samples brought back by Apollo 17 have found a sulfur signature that looks unlike anything known on Earth. It may offer clues about the ancient atmosphere of the Moon, or hold chemical traces left by the planetary collision that formed it.  
+  Translated into: ar, bn, de, es, fr, hi, id, it, ja, pt, ru, ur, zh
+- **Runner-up 1:** [Largest Wind Farm in the World Starts Powering 1 Million UK Homes](https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/) · Good News Network  
+  Why not: Useful clean-energy progress, but it is centred on UK homes, and the 'largest in the world' claim depends on turbines still to be finished.
+- **Runner-up 2:** [Old mice regained youthful bone-building cells after three months of this treatment](https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/) · The Optimist Daily  
+  Why not: Results come from a mouse study of an experimental compound, which is too early to count as a proven health advance.
+
+_17 candidates from 8 of 8 feeds, last 24 hours._
+
+
+## 2026-12-23: picked
+
 - **Picked:** [New York Becomes Second US City to Ban Surveillance Pricing](https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/) · Good News Network  
   Why: A concrete, completed change that protects many shoppers and could be copied by other cities, with no party angle or product promotion. It also adds variety after today's nature story.  
   Summary: Legislation passed in mid-December makes New York City only the second US city to outlaw personalized pricing by online retailers. Critics describe the practice as surveillance pricing, since it sets what a shopper pays using that person's buying history.
