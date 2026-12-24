@@ -5,6 +5,20 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2026-12-24: picked
+
+- **Picked:** [Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes](https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/) · Good News Network  
+  Why: It is a concrete, measured environmental result \(plastic and cigarette butts removed from coasts\) and a persistence example anyone could copy. It is calm and uplifting, and the other environment candidates are policy or pure-science items.  
+  Summary: Andreas Noe, a German known as the Trash Traveller, has finished a 7-year project that took him along the coast and islands of Portugal, which he began in 2019. In total, he picked up roughly 1.6 tons of plastic and 1.1 million cigarette butts.  
+  Translated into: ar, bn, de, es, fr, hi, id, it, ja, pt, ru, ur, zh
+- **Runner-up 1:** [Thailand’s bigger rooftop solar subsidy could make small systems free](https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/) · The Optimist Daily  
+  Why not: Clean energy topic, but it is a national subsidy decision in one country, which the rules say to avoid, and no results are measured yet.
+- **Runner-up 2:** [Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum](https://www.sciencedaily.com/releases/2026/12/261219011211.htm) · ScienceDaily  
+  Why not: Interesting sustainable material, but it is a lab discovery with no proven effect on lives yet, so it ranks below a real-world result.
+
+_11 candidates from 8 of 8 feeds, last 24 hours._
+
+
 ## 2026-12-23: picked
 
 - **Picked:** [Largest Wind Farm in the World Starts Powering 1 Million UK Homes](https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/) · Good News Network  
