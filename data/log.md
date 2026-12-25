@@ -5,6 +5,20 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2026-12-25: picked
+
+- **Picked:** [Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River](https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/) · Good News Network  
+  Why: It shows wildlife recovering in a busy urban river, a measured environmental result that fits the top priority and is an encouraging example for cities elsewhere.  
+  Summary: Eurasian otters, absent from Seoul's Han River for three decades, have come back. Scientists have tracked their gradual return over the past decade, starting with a single animal in 2016, and this predator now holds its place at the top of the river's food chain.  
+  Translated into: ar, bn, de, es, fr, hi, id, it, ja, pt, ru, ur, zh
+- **Runner-up 1:** [Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU](https://www.goodnewsnetwork.org/nicu-twins-first-christmas/) · Good News Network  
+  Why not: A heartwarming family story, but it is about one family's case and carries no wider lesson or measured progress on a big challenge.
+- **Runner-up 2:** [Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’](https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/) · Good News Network  
+  Why not: A pleasant app story about appreciating old trees, but it is a product and hobby piece with no measured benefit for people or nature.
+
+_6 candidates from 8 of 8 feeds, last 24 hours._
+
+
 ## 2026-12-24: picked
 
 - **Picked:** [Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes](https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/) · Good News Network  
