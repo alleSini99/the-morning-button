@@ -1,12 +1,13 @@
 /* The Morning Button
  * Reads story.json and shows it when the button is pressed, in the reader's language.
- * The only things stored are which story this device has already seen and the
- * chosen language (in localStorage, on the device itself). Nothing is sent anywhere.
+ * Every visit starts with the button: the story appears only after a press.
+ * The only thing stored is the chosen language (in localStorage, on the device
+ * itself). Nothing is sent anywhere.
  */
 (function () {
   'use strict';
 
-  var SEEN_KEY = 'morning-button-seen';
+  var OLD_SEEN_KEY = 'morning-button-seen'; // no longer used; removed from devices that still have it
   var LANG_KEY = 'morning-button-lang';
   var ORIGINAL = 'en';
   var I18N = window.MORNING_I18N || {};
@@ -197,24 +198,12 @@
     byId('read-hidden').textContent = ' ' + t('readHidden');
   }
 
-  function show(s, isNew) {
+  function show(s) {
     render(s);
     article.hidden = false;
-    if (isNew) article.classList.add('is-new');
+    article.classList.add('is-new');
     revealed = true;
     label.textContent = t('more');
-  }
-
-  function seenKey(s) {
-    return s.date + ' ' + s.link;
-  }
-
-  function remember(s) {
-    try { localStorage.setItem(SEEN_KEY, seenKey(s)); } catch (e) { /* private mode */ }
-  }
-
-  function alreadySeen(s) {
-    try { return localStorage.getItem(SEEN_KEY) === seenKey(s); } catch (e) { return false; }
   }
 
   function say(key) {
@@ -233,15 +222,13 @@
   }
 
   // --- start -------------------------------------------------------------------
+  try { localStorage.removeItem(OLD_SEEN_KEY); } catch (e) { /* private mode */ }
   lang = preferredLanguage();
   buildPicker();
   applyLanguage(lang);
 
   var loading = load();
-  loading.then(function (s) {
-    storyLoaded(s);
-    if (s && alreadySeen(s) && !revealed) show(s, false); // coming back later the same day
-  });
+  loading.then(storyLoaded);
 
   picker.addEventListener('change', function () {
     try { localStorage.setItem(LANG_KEY, picker.value); } catch (e) { /* private mode */ }
@@ -268,8 +255,7 @@
         }
         shownMessage = null;
         message.textContent = '';
-        show(s, true);
-        remember(s);
+        show(s);
         byId('story-title').focus();
       });
   });
