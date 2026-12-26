@@ -21,7 +21,7 @@ window.MORNING_I18N = {
       "note": "This is the most recent story. A new one usually arrives each morning.",
       "read": "Read the full story",
       "readHidden": "on the publisher's website",
-      "footerAbout": "A new story arrives every morning, around 06:17 Rome time. Stories are chosen and summarised by AI (Claude) from good-news websites, and each one links to the original article.",
+      "footerAbout": "A new story arrives every morning. Stories are chosen and summarised by AI (Claude) from good-news websites, and each one links to the original article.",
       "footerPromise": "No ads, no tracking, no accounts."
     }
   },
@@ -41,7 +41,7 @@ window.MORNING_I18N = {
       "note": "这是最新的一则消息。新消息通常每天早上发布。",
       "read": "阅读全文（英文）",
       "readHidden": "（发布方网站）",
-      "footerAbout": "每天早上罗马时间 06:17 左右发布一则新消息。消息由人工智能（Claude）从好消息网站中挑选、总结并翻译，每则都附有原文链接。",
+      "footerAbout": "每天早上发布一则新消息。消息由人工智能（Claude）从好消息网站中挑选、总结并翻译，每则都附有原文链接。",
       "footerPromise": "没有广告，没有追踪，无需注册账号。"
     }
   },
@@ -61,7 +61,7 @@ window.MORNING_I18N = {
       "note": "यह सबसे ताज़ा ख़बर है। आम तौर पर हर सुबह एक नई ख़बर आती है।",
       "read": "पूरी ख़बर पढ़ें (अंग्रेज़ी में)",
       "readHidden": "प्रकाशक की वेबसाइट पर",
-      "footerAbout": "हर सुबह, रोम के समय के अनुसार लगभग 06:17 बजे, एक नई ख़बर आती है। ख़बरें अच्छी ख़बरों वाली वेबसाइटों से एआई (Claude) द्वारा चुनी, संक्षेप में लिखी और अनुवादित की जाती हैं, और हर ख़बर के साथ मूल लेख का लिंक होता है।",
+      "footerAbout": "हर सुबह एक नई ख़बर आती है। ख़बरें अच्छी ख़बरों वाली वेबसाइटों से एआई (Claude) द्वारा चुनी, संक्षेप में लिखी और अनुवादित की जाती हैं, और हर ख़बर के साथ मूल लेख का लिंक होता है।",
       "footerPromise": "कोई विज्ञापन नहीं, कोई ट्रैकिंग नहीं, कोई खाता नहीं।"
     }
   },
@@ -81,7 +81,7 @@ window.MORNING_I18N = {
       "note": "Esta es la noticia más reciente. Normalmente llega una nueva cada mañana.",
       "read": "Leer la noticia completa (en inglés)",
       "readHidden": "en el sitio web del medio",
-      "footerAbout": "Cada mañana, hacia las 06:17 hora de Roma, llega una noticia nueva. Una inteligencia artificial (Claude) elige, resume y traduce las noticias a partir de sitios de buenas noticias, y cada una enlaza con el artículo original.",
+      "footerAbout": "Cada mañana llega una noticia nueva. Una inteligencia artificial (Claude) elige, resume y traduce las noticias a partir de sitios de buenas noticias, y cada una enlaza con el artículo original.",
       "footerPromise": "Sin anuncios, sin rastreo, sin cuentas."
     }
   },
@@ -101,7 +101,7 @@ window.MORNING_I18N = {
       "note": "هذا أحدث خبر. عادةً ما يصل خبر جديد كل صباح.",
       "read": "اقرأ الخبر كاملًا (بالإنجليزية)",
       "readHidden": "على موقع الناشر",
-      "footerAbout": "يصل خبر جديد كل صباح، نحو الساعة 06:17 بتوقيت روما. يختار الذكاء الاصطناعي (Claude) الأخبار من مواقع الأخبار السارة ويلخّصها ويترجمها، ويرتبط كل خبر بالمقال الأصلي.",
+      "footerAbout": "يصل خبر جديد كل صباح. يختار الذكاء الاصطناعي (Claude) الأخبار من مواقع الأخبار السارة ويلخّصها ويترجمها، ويرتبط كل خبر بالمقال الأصلي.",
       "footerPromise": "بلا إعلانات، بلا تتبّع، بلا حسابات."
     }
   },
@@ -121,7 +121,7 @@ window.MORNING_I18N = {
       "note": "C'est la nouvelle la plus récente. Une nouvelle arrive en général chaque matin.",
       "read": "Lire l'article complet (en anglais)",
       "readHidden": "sur le site de l'éditeur",
-      "footerAbout": "Une nouvelle histoire arrive chaque matin, vers 06:17 heure de Rome. Les histoires sont choisies, résumées et traduites par une IA (Claude) à partir de sites de bonnes nouvelles, et chacune renvoie à l'article original.",
+      "footerAbout": "Une nouvelle histoire arrive chaque matin. Les histoires sont choisies, résumées et traduites par une IA (Claude) à partir de sites de bonnes nouvelles, et chacune renvoie à l'article original.",
       "footerPromise": "Pas de publicité, pas de pistage, pas de compte."
     }
   },
@@ -141,7 +141,7 @@ window.MORNING_I18N = {
       "note": "এটি সবচেয়ে সাম্প্রতিক খবর। সাধারণত প্রতিদিন সকালে একটি নতুন খবর আসে।",
       "read": "পুরো খবরটি পড়ুন (ইংরেজিতে)",
       "readHidden": "প্রকাশকের ওয়েবসাইটে",
-      "footerAbout": "প্রতিদিন সকালে, রোমের সময় অনুযায়ী প্রায় 06:17-এ, একটি নতুন খবর আসে। ভালো খবরের ওয়েবসাইট থেকে এআই (Claude) খবরগুলো বেছে নেয়, সংক্ষেপ করে ও অনুবাদ করে, এবং প্রতিটি খবরের সঙ্গে মূল নিবন্ধের লিংক থাকে।",
+      "footerAbout": "প্রতিদিন সকালে একটি নতুন খবর আসে। ভালো খবরের ওয়েবসাইট থেকে এআই (Claude) খবরগুলো বেছে নেয়, সংক্ষেপ করে ও অনুবাদ করে, এবং প্রতিটি খবরের সঙ্গে মূল নিবন্ধের লিংক থাকে।",
       "footerPromise": "কোনো বিজ্ঞাপন নেই, কোনো ট্র্যাকিং নেই, কোনো অ্যাকাউন্ট নেই।"
     }
   },
@@ -161,7 +161,7 @@ window.MORNING_I18N = {
       "note": "Esta é a notícia mais recente. Normalmente chega uma nova a cada manhã.",
       "read": "Ler o artigo completo (em inglês)",
       "readHidden": "no site da publicação",
-      "footerAbout": "Uma nova notícia chega toda manhã, por volta das 06:17, horário de Roma. As notícias são escolhidas, resumidas e traduzidas por uma IA (Claude) a partir de sites de boas notícias, e cada uma leva ao artigo original.",
+      "footerAbout": "Uma nova notícia chega toda manhã. As notícias são escolhidas, resumidas e traduzidas por uma IA (Claude) a partir de sites de boas notícias, e cada uma leva ao artigo original.",
       "footerPromise": "Sem anúncios, sem rastreamento, sem contas."
     }
   },
@@ -181,7 +181,7 @@ window.MORNING_I18N = {
       "note": "Это самая свежая новость. Обычно новая появляется каждое утро.",
       "read": "Читать статью полностью (на английском)",
       "readHidden": "на сайте издателя",
-      "footerAbout": "Каждое утро, около 06:17 по римскому времени, появляется новая история. Истории выбирает, кратко пересказывает и переводит ИИ (Claude) на основе сайтов с хорошими новостями, и каждая ведёт на оригинальную статью.",
+      "footerAbout": "Каждое утро появляется новая история. Истории выбирает, кратко пересказывает и переводит ИИ (Claude) на основе сайтов с хорошими новостями, и каждая ведёт на оригинальную статью.",
       "footerPromise": "Без рекламы, без отслеживания, без регистрации."
     }
   },
@@ -201,7 +201,7 @@ window.MORNING_I18N = {
       "note": "Ini kabar terbaru. Kabar baru biasanya datang setiap pagi.",
       "read": "Baca berita selengkapnya (dalam bahasa Inggris)",
       "readHidden": "di situs web penerbit",
-      "footerAbout": "Kabar baru datang setiap pagi, sekitar pukul 06:17 waktu Roma. Kabar dipilih, diringkas, dan diterjemahkan oleh AI (Claude) dari situs-situs kabar baik, dan setiap kabar terhubung ke artikel aslinya.",
+      "footerAbout": "Kabar baru datang setiap pagi. Kabar dipilih, diringkas, dan diterjemahkan oleh AI (Claude) dari situs-situs kabar baik, dan setiap kabar terhubung ke artikel aslinya.",
       "footerPromise": "Tanpa iklan, tanpa pelacakan, tanpa akun."
     }
   },
@@ -221,7 +221,7 @@ window.MORNING_I18N = {
       "note": "یہ سب سے تازہ خبر ہے۔ عام طور پر ہر صبح ایک نئی خبر آتی ہے۔",
       "read": "پوری خبر پڑھیں (انگریزی میں)",
       "readHidden": "ناشر کی ویب سائٹ پر",
-      "footerAbout": "ہر صبح، روم کے وقت کے مطابق تقریباً 06:17 پر، ایک نئی خبر آتی ہے۔ مصنوعی ذہانت (Claude) اچھی خبروں کی ویب سائٹس سے خبریں منتخب کرتی ہے، ان کا خلاصہ اور ترجمہ کرتی ہے، اور ہر خبر اصل مضمون سے منسلک ہوتی ہے۔",
+      "footerAbout": "ہر صبح ایک نئی خبر آتی ہے۔ مصنوعی ذہانت (Claude) اچھی خبروں کی ویب سائٹس سے خبریں منتخب کرتی ہے، ان کا خلاصہ اور ترجمہ کرتی ہے، اور ہر خبر اصل مضمون سے منسلک ہوتی ہے۔",
       "footerPromise": "نہ اشتہار، نہ ٹریکنگ، نہ اکاؤنٹ۔"
     }
   },
@@ -241,7 +241,7 @@ window.MORNING_I18N = {
       "note": "Das ist die neueste Nachricht. Normalerweise kommt jeden Morgen eine neue.",
       "read": "Ganzen Artikel lesen (auf Englisch)",
       "readHidden": "auf der Website des Verlags",
-      "footerAbout": "Jeden Morgen gegen 06:17 Uhr römischer Zeit erscheint eine neue Nachricht. Die Nachrichten werden von einer KI (Claude) aus Good-News-Websites ausgewählt, zusammengefasst und übersetzt, und jede verlinkt auf den Originalartikel.",
+      "footerAbout": "Jeden Morgen erscheint eine neue Nachricht. Die Nachrichten werden von einer KI (Claude) aus Good-News-Websites ausgewählt, zusammengefasst und übersetzt, und jede verlinkt auf den Originalartikel.",
       "footerPromise": "Keine Werbung, kein Tracking, keine Konten."
     }
   },
@@ -261,7 +261,7 @@ window.MORNING_I18N = {
       "note": "これは最新のニュースです。新しいニュースは通常毎朝届きます。",
       "read": "記事全文を読む（英語）",
       "readHidden": "（発行元のサイト）",
-      "footerAbout": "毎朝、ローマ時間の06:17ごろに新しいニュースが届きます。ニュースはAI（Claude）がグッドニュースのサイトから選び、要約し、翻訳しています。どのニュースにも元の記事へのリンクがあります。",
+      "footerAbout": "毎朝、新しいニュースが届きます。ニュースはAI（Claude）がグッドニュースのサイトから選び、要約し、翻訳しています。どのニュースにも元の記事へのリンクがあります。",
       "footerPromise": "広告なし、追跡なし、アカウント不要。"
     }
   },
@@ -281,7 +281,7 @@ window.MORNING_I18N = {
       "note": "Questa è la notizia più recente. Di solito ne arriva una nuova ogni mattina.",
       "read": "Leggi l'articolo completo (in inglese)",
       "readHidden": "sul sito dell'editore",
-      "footerAbout": "Ogni mattina, verso le 06:17 ora di Roma, arriva una nuova notizia. Le notizie sono scelte, riassunte e tradotte da un'intelligenza artificiale (Claude) a partire da siti di buone notizie, e ognuna rimanda all'articolo originale.",
+      "footerAbout": "Ogni mattina arriva una nuova notizia. Le notizie sono scelte, riassunte e tradotte da un'intelligenza artificiale (Claude) a partire da siti di buone notizie, e ognuna rimanda all'articolo originale.",
       "footerPromise": "Niente pubblicità, niente tracciamento, niente account."
     }
   }

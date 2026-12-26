@@ -5,13 +5,26 @@
 #   2. save    commits the new story, history and log (may write to the repository)
 #   3. deploy  publishes the site to GitHub Pages (may publish, cannot change code)
 # If any job fails, the site keeps showing the previous story and GitHub emails you.
+#
+# GitHub often starts scheduled runs late, sometimes by hours, so the job is
+# started several times each night. The first run that actually starts picks the
+# story; later runs see that today's story is chosen and stop within seconds,
+# without asking Claude. Only one run works at a time (see "concurrency").
 
 name: Daily good news
 
 on:
-  schedule:
-    - cron: '17 6 * * *'       # every day at 06:17...
-      timezone: 'Europe/Rome'  # ...Rome time (summer and winter time handled by GitHub)
+  schedule:                    # every night, Rome time (summer and winter time handled by GitHub)
+    - cron: '47 0 * * *'       # 00:47
+      timezone: 'Europe/Rome'
+    - cron: '17 2 * * *'       # 02:17 (backup)
+      timezone: 'Europe/Rome'
+    - cron: '47 3 * * *'       # 03:47 (backup)
+      timezone: 'Europe/Rome'
+    - cron: '17 5 * * *'       # 05:17 (backup)
+      timezone: 'Europe/Rome'
+    - cron: '17 6 * * *'       # 06:17 (backup)
+      timezone: 'Europe/Rome'
   workflow_dispatch:           # the "Run workflow" button on the Actions tab
     inputs:
       replace_today:
@@ -40,6 +53,7 @@ jobs:
       - name: Get the files
         uses: actions/checkout@v7
         with:
+          ref: ${{ github.ref_name }}  # the latest version, even if this run waited behind another one
           persist-credentials: false
 
       - name: Self-check the script
@@ -124,7 +138,8 @@ jobs:
   deploy:
     name: Publish the website
     needs: [pick, save]
-    if: ${{ !cancelled() && needs.pick.result == 'success' && needs.save.result != 'failure' }}
+    # Publish when there is a new story, or when the run was started by hand.
+    if: ${{ !cancelled() && needs.pick.result == 'success' && needs.save.result != 'failure' && (needs.pick.outputs.changed == 'true' || github.event_name != 'schedule') }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -138,7 +153,7 @@ jobs:
       - name: Get the files (including today's story)
         uses: actions/checkout@v7
         with:
-          ref: ${{ needs.save.outputs.sha || github.sha }}
+          ref: ${{ needs.save.outputs.sha || github.ref_name }}
           persist-credentials: false
 
       - name: Set up GitHub Pages

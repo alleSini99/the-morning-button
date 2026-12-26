@@ -383,3 +383,19 @@ class SiteAddress(unittest.TestCase):
         self.assertEqual(og_url, canonical)
         self.assertEqual(sitemap, canonical)
         self.assertEqual(robots, canonical + "sitemap.xml")
+
+
+class Schedule(unittest.TestCase):
+    """Every start time must use the same time zone as the script."""
+
+    def test_every_start_time_has_the_scripts_time_zone(self):
+        workflow = (ROOT / ".github" / "workflows" / "daily.yml").read_text(encoding="utf-8")
+        crons = re.findall(r"^\s*- cron: '([^']+)'", workflow, re.M)
+        zones = re.findall(r"^\s*timezone: '([^']+)'", workflow, re.M)
+        self.assertGreaterEqual(len(crons), 1)
+        self.assertEqual(len(zones), len(crons), "every cron line needs a timezone line under it")
+        self.assertEqual(set(zones), {m.TIMEZONE.key})
+        for cron in crons:
+            minute, hour = cron.split()[:2]
+            self.assertNotEqual(minute, "0", "avoid minute 0: GitHub is busiest on the hour")
+            self.assertLess(int(hour), 9, "keep start times between midnight and morning")

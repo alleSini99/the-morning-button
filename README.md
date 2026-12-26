@@ -2,7 +2,7 @@
 
 One good news story a day, behind one big button, in 14 languages: **https://themorningbutton.com**
 
-Every morning at 06:17 (Rome time), GitHub runs a small job that:
+Every night (Rome time), GitHub runs a small job that:
 
 1. reads a few good-news websites through their RSS feeds,
 2. keeps the articles from the last 24 hours (48 if there are too few) and drops ads and stories already shown,
@@ -55,14 +55,16 @@ Visitors choose a language with the 🌐 menu at the top of the page. The first 
 
 ## Change the time
 
-Open `.github/workflows/daily.yml` and find:
+GitHub often starts scheduled jobs late, sometimes by several hours. So the job is started five times each night, Rome time: **00:47, 02:17, 03:47, 05:17 and 06:17**. The first run that actually starts picks the story. The later ones see that today's story is already chosen and stop within seconds, without asking Claude. If a run fails or finds no good story, the next one tries again.
+
+The times are in `.github/workflows/daily.yml`, one pair of lines each:
 
 ```yaml
-    - cron: '17 6 * * *'
+    - cron: '47 0 * * *'
       timezone: 'Europe/Rome'
 ```
 
-The first two numbers are the **minute** and the **hour**. For 07:30, write `'30 7 * * *'`. Avoid minute `0`, because GitHub is busiest on the hour and runs can start late. Even at other times, GitHub sometimes starts runs a few minutes late.
+The first two numbers are the **minute** and the **hour**: `'47 0 * * *'` means 00:47. To add a time, copy a pair of lines and change the numbers; to remove one, delete its pair. Keep the times between midnight and morning, because "today" means the date in Rome. Avoid minute `0`, because GitHub is busiest on the hour.
 
 If you change the time zone, also change `TIMEZONE` near the top of `scripts/morning.py` so that "today" means the same day in both places.
 
@@ -107,7 +109,7 @@ The token is stored only as a GitHub secret. GitHub hides it in the logs, and it
 
 ## Fix a failed run
 
-GitHub emails you when a run fails. Open the email's link, or go to **Actions** and click the red ✗ run. The summary at the top of the run page explains what happened in plain words. The website keeps showing the previous story in the meantime.
+GitHub emails you when a run fails. If the site already shows today's story, a later backup run has fixed it and you can ignore the email. Otherwise, open the email's link, or go to **Actions** and click the red ✗ run. The summary at the top of the run page explains what happened in plain words. The website keeps showing the previous story in the meantime.
 
 | What you see | What to do |
 |---|---|
@@ -142,7 +144,7 @@ python3 -m unittest discover -s tests   # run the self-checks
 - Claude only names an article by its number. The link on the website always comes from our own list, and only links to the feed's own website are allowed.
 - The summary is checked automatically: exactly two sentences, no copying, and no number that isn't in the article.
 - Every translation is checked too: every language must be there, written in the right script, with no links and no numbers that aren't in the English.
-- The job uses the `sonnet` model with at most 3 turns and one retry. There are two short calls a day, one to choose and one to translate, with time limits of 150 and 240 seconds, so it uses very little of your plan.
+- The job uses the `sonnet` model with at most 3 turns and one retry. There are two short calls a day, one to choose and one to translate, with time limits of 150 and 240 seconds, so it uses very little of your plan. The backup runs ask Claude only if no story has been chosen yet that day.
 - Each GitHub job has only the permissions it needs. The job that talks to Claude can't change the repository.
 
 ## Credits
