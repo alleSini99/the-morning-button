@@ -5,6 +5,20 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2026-12-26: picked
+
+- **Picked:** [Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria](https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/) · Good News Network  
+  Why: A country eliminating a disease, certified by the WHO, is a measured, lasting health result and an example for the world, which is the top priority in the rules. It also differs from recent topics.  
+  Summary: The World Health Organization has certified Bhutan as free of malaria, a disease that once posed a serious threat to public health in the Himalayan country. Bhutan is the 48th nation to eradicate it, a goal reached after six decades of steady work.  
+  Translated into: ar, bn, de, es, fr, hi, id, it, ja, pt, ru, ur, zh
+- **Runner-up 1:** [‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire](https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/) · Good News Network  
+  Why not: A kind, uplifting story about one man's retirement, but it is an individual case with limited lesson beyond that, and it centres on a viral video and content creator.
+- **Runner-up 2:** [17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years](https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/) · Good News Network  
+  Why not: A kind community effort with real results, but it is local in scope and carries a smaller lesson than a disease elimination.
+
+_6 candidates from 8 of 8 feeds, last 24 hours._
+
+
 ## 2026-12-25: picked
 
 - **Picked:** [Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River](https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/) · Good News Network  
