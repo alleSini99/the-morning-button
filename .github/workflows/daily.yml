@@ -1,14 +1,14 @@
-# The Morning Button: picks one good-news story a day and publishes the site.
+# The Morning Button: picks up to 10 good-news stories a day and publishes the site.
 #
 # Three jobs, each with only the permissions it needs:
-#   1. pick    reads the feeds and asks Claude (read-only access to the repository)
-#   2. save    commits the new story, history and log (may write to the repository)
+#   1. pick    reads the feeds and asks Claude for up to 10 stories (read-only access to the repository)
+#   2. save    commits the new stories, history and log (may write to the repository)
 #   3. deploy  publishes the site to GitHub Pages (may publish, cannot change code)
-# If any job fails, the site keeps showing the previous story and GitHub emails you.
+# If any job fails, the site keeps showing the previous stories and GitHub emails you.
 #
 # GitHub often starts scheduled runs late, sometimes by hours, so the job is
 # started several times each night. The first run that actually starts picks the
-# story; later runs see that today's story is chosen and stop within seconds,
+# stories; later runs see that today's stories are chosen and stop within seconds,
 # without asking Claude. Only one run works at a time (see "concurrency").
 
 name: Daily good news
@@ -28,7 +28,7 @@ on:
   workflow_dispatch:           # the "Run workflow" button on the Actions tab
     inputs:
       replace_today:
-        description: "Pick a new story even if today's story is already chosen"
+        description: "Pick new stories even if today's are already chosen"
         type: boolean
         default: false
 
@@ -40,9 +40,9 @@ concurrency:
 
 jobs:
   pick:
-    name: Pick today's story
+    name: Pick today's stories
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     permissions:
       contents: read
     outputs:
@@ -69,9 +69,9 @@ jobs:
         if: steps.collect.outputs.need_claude == 'true'
         run: npm install --global "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" && claude --version
 
-      - name: Ask Claude to pick the best story and translate it
+      - name: Ask Claude to pick today's stories and translate them
         if: steps.collect.outputs.need_claude == 'true'
-        timeout-minutes: 12
+        timeout-minutes: 25
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC: '1'
@@ -94,7 +94,7 @@ jobs:
           retention-days: 7
 
   save:
-    name: Save the story in the repository
+    name: Save the stories in the repository
     needs: pick
     if: needs.pick.outputs.changed == 'true'
     runs-on: ubuntu-latest
@@ -138,7 +138,7 @@ jobs:
   deploy:
     name: Publish the website
     needs: [pick, save]
-    # Publish when there is a new story, or when the run was started by hand.
+    # Publish when there are new stories, or when the run was started by hand.
     if: ${{ !cancelled() && needs.pick.result == 'success' && needs.save.result != 'failure' && (needs.pick.outputs.changed == 'true' || github.event_name != 'schedule') }}
     runs-on: ubuntu-latest
     timeout-minutes: 5

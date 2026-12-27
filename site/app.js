@@ -1,6 +1,7 @@
 /* The Morning Button
- * Reads story.json and shows it when the button is pressed, in the reader's language.
- * Every visit starts with the button: the story appears only after a press.
+ * Reads story.json, which holds up to 10 stories for the day, best first. Every
+ * visit starts with the button; each press shows the next story, in the reader's
+ * language, and after the last one the page says to come back tomorrow.
  * The only thing stored is the chosen language (in localStorage, on the device
  * itself). Nothing is sent anywhere.
  */
@@ -10,15 +11,17 @@
   var OLD_SEEN_KEY = 'morning-button-seen'; // no longer used; removed from devices that still have it
   var LANG_KEY = 'morning-button-lang';
   var ORIGINAL = 'en';
+  var MAX_STORIES = 10;
   var I18N = window.MORNING_I18N || {};
   var ENGLISH = { // used if i18n.js could not load
     press: "Press for today's good news",
     more: 'One more?',
-    comeBack: "That's today's good news. Come back tomorrow.",
+    count: '{n} of {total}',
+    comeBack: "That's all of today's good news. Come back tomorrow.",
     loadFailed: "Sorry, the good news didn't load. Please check your connection and try again.",
     today: 'Today',
     meta: 'From {source}, published {date}',
-    note: 'This is the most recent story. A new one usually arrives each morning.',
+    note: 'These are the most recent stories. New ones usually arrive each morning.',
     read: 'Read the full story',
     readHidden: "on the publisher's website",
     language: 'Language'
@@ -31,8 +34,8 @@
   var picker = byId('lang');
   var pickerBox = byId('lang-picker');
 
-  var story = null;
-  var revealed = false;
+  var stories = []; // today's stories, best first
+  var shown = -1;   // which story is on screen; -1 before the first press
   var shownMessage = null;
   var lang = ORIGINAL;
 
@@ -57,10 +60,11 @@
   }
 
   function availableLanguages() {
-    // English, plus every language that has page texts and (once loaded) a translated story.
+    // English, plus every language that has page texts and (once loaded) translated stories.
     var codes = [ORIGINAL];
     Object.keys(I18N).forEach(function (code) {
-      if (code !== ORIGINAL && (!story || hasTranslation(story, code))) codes.push(code);
+      var translated = stories.some(function (s) { return hasTranslation(s, code); });
+      if (code !== ORIGINAL && (!stories.length || translated)) codes.push(code);
     });
     return codes;
   }
@@ -103,8 +107,8 @@
       if (text) nodes[i].textContent = text;
     }
     byId('lang-label').textContent = t('language');
-    label.textContent = t(revealed ? 'more' : 'press');
-    if (revealed && story) render(story);
+    label.textContent = t(shown >= 0 ? 'more' : 'press');
+    if (shown >= 0) render(stories[shown]);
     if (shownMessage) message.textContent = t(shownMessage);
     if (picker.value !== code) picker.value = code;
   }
@@ -136,11 +140,20 @@
     return typeof value === 'string' && value.trim() !== '' && value.length <= max;
   }
 
-  function isValid(s) {
+  function isValidStory(s) {
     return !!s &&
       isText(s.title, 300) && isText(s.summary, 700) && isText(s.source, 80) &&
-      /^\d{4}-\d{2}-\d{2}$/.test(s.date) && /^\d{4}-\d{2}-\d{2}$/.test(s.published) &&
-      /^https?:\/\/[^\s"'<>]+$/.test(s.link);
+      /^\d{4}-\d{2}-\d{2}$/.test(s.published) && /^https?:\/\/[^\s"'<>]+$/.test(s.link);
+  }
+
+  function storiesFrom(data) {
+    // { date, stories: [...] }; an older story.json held a single story instead.
+    if (data && !Array.isArray(data.stories) && data.title) data = { date: data.date, stories: [data] };
+    if (!data || !/^\d{4}-\d{2}-\d{2}$/.test(data.date) || !Array.isArray(data.stories)) return [];
+    return data.stories.filter(isValidStory).slice(0, MAX_STORIES).map(function (s) {
+      s.date = data.date;
+      return s;
+    });
   }
 
   function load() {
@@ -150,9 +163,10 @@
         return response.json();
       })
       .then(function (data) {
-        if (!isValid(data)) throw new Error('story.json is not valid');
-        story = data;
-        return data;
+        var list = storiesFrom(data);
+        if (!list.length) throw new Error('story.json is not valid');
+        stories = list;
+        return list;
       })
       .catch(function () {
         return null;
@@ -185,7 +199,12 @@
     var isCurrent = s.date >= localToday(); // people west of Rome may still be on "yesterday"
     var title = byId('story-title');
     var summary = byId('story-summary');
-    byId('story-day').textContent = (isCurrent ? t('today') + ' · ' : '') + formatDate(s.date, true);
+    var day = (isCurrent ? t('today') + ' · ' : '') + formatDate(s.date, true);
+    if (stories.length > 1) {
+      var count = t('count').replace('{n}', String(shown + 1)).replace('{total}', String(stories.length));
+      day += ' · ' + count.replace(/ /g, '\u00a0'); // keep "2 of 10" on one line
+    }
+    byId('story-day').textContent = day;
     title.textContent = tr ? tr.title : s.title;
     title.lang = textLang;
     summary.textContent = tr ? tr.summary : s.summary;
@@ -198,12 +217,20 @@
     byId('read-hidden').textContent = ' ' + t('readHidden');
   }
 
-  function show(s) {
-    render(s);
+  function show(index) {
+    shown = index;
+    render(stories[index]);
     article.hidden = false;
+    article.classList.remove('is-new');
+    void article.offsetWidth; // restart the fade-in for every new story
     article.classList.add('is-new');
-    revealed = true;
     label.textContent = t('more');
+    byId('story-title').focus();
+  }
+
+  function clearMessage() {
+    shownMessage = null;
+    message.textContent = '';
   }
 
   function say(key) {
@@ -213,8 +240,8 @@
     window.setTimeout(function () { message.textContent = t(key); }, 60);
   }
 
-  function storyLoaded(s) {
-    if (!s) return;
+  function storyLoaded(list) {
+    if (!list) return;
     var list = availableLanguages();
     if (list.indexOf(lang) === -1) lang = preferredLanguage();
     buildPicker();
@@ -236,27 +263,30 @@
   });
 
   button.addEventListener('click', function () {
-    if (revealed) {
-      say('comeBack');
+    if (shown >= 0) {
+      if (shown < stories.length - 1) {
+        clearMessage();
+        show(shown + 1);
+      } else {
+        say('comeBack'); // that was the last story of the day
+      }
       return;
     }
     button.setAttribute('aria-busy', 'true');
     loading
-      .then(function (s) {
-        if (s) return s;
+      .then(function (list) {
+        if (list) return list;
         loading = load(); // try once more, e.g. after a network hiccup
         return loading.then(function (again) { storyLoaded(again); return again; });
       })
-      .then(function (s) {
+      .then(function (list) {
         button.removeAttribute('aria-busy');
-        if (!s) {
+        if (!list) {
           say('loadFailed');
           return;
         }
-        shownMessage = null;
-        message.textContent = '';
-        show(s);
-        byId('story-title').focus();
+        clearMessage();
+        show(0);
       });
   });
 })();

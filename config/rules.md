@@ -7,11 +7,25 @@ The site is read by people all over the world, in many languages. The best
 story shows **real progress on one of the big challenges of humankind**: news
 that anyone, anywhere, can feel is good news for people like them.
 
+## Choosing several stories
+Claude chooses **up to 10 stories a day**, in order, best first. Every press of
+the button shows the next one, so the first story is the one everybody sees.
+- The priorities below decide the order. Stories from the lower groups, such as
+  science discoveries or kindness stories, may fill the later places, as long
+  as they are real, specific and uplifting and break none of the "Never pick"
+  rules.
+- Choose fewer rather than add stories that are weak, vague, misleading or on
+  the "Never pick" list.
+- Never two stories about the same news.
+- Mix the topics: social problems, health, environment and the rest, rather
+  than ten stories about the same subject.
+
 ## A good story is
 - **About the big topics of humankind.** Social problems, health and the
   environment come first (see the priorities below).
-- **About people's lives.** It shows a real improvement for people or the
-  planet, not just a new piece of knowledge.
+- **Best when it is about people's lives.** A real improvement for people or
+  the planet ranks above a new piece of knowledge, but a real and interesting
+  discovery is still good news for the later places.
 - **Not tied to one place.** What it means for the world matters more than
   where it happened.
 - **Real and specific.** Something that has actually happened or been measured,
@@ -36,7 +50,7 @@ that anyone, anywhere, can feel is good news for people like them.
 4. **Science and technology,** only when they directly improve lives or the
    planet now or very soon, such as a treatment proven to work in people.
    Pure discoveries (space, physics, ancient history, animal curiosities) come
-   last: choose them only if nothing from the groups above is good enough.
+   last: place them after the stories from the groups above.
 
 ## Countries and places
 - A result in one country is welcome when it is a big, measured step on a
@@ -66,7 +80,7 @@ that anyone, anywhere, can feel is good news for people like them.
   alternative exists.
 
 ## If nothing fits well
-Choosing no story is allowed: yesterday's story then stays online. But a
+Choosing no story is allowed: yesterday's stories then stay online. But a
 smaller story about people's lives is better than a big pure-science one.
 
 ## Writing
