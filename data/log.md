@@ -5,6 +5,20 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2026-12-27: picked
+
+- **Picked:** [Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free](https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/) · Good News Network  
+  Why: It shows a concrete, measured improvement in access to education for lower and middle income families, and the model could be copied elsewhere. It is a completed announcement with a clear result, unlike the early-stage or pure-science alternatives.  
+  Summary: Families with incomes up to $100,000 a year will now qualify for free tuition at the Madison campus. The scheme, launched in 2018, has already helped 8,462 students from the state pay for their studies.  
+  Translated into: ar, bn, de, es, fr, hi, id, it, ja, pt, ru, ur, zh
+- **Runner-up 1:** [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm) · ScienceDaily  
+  Why not: Promising health story, but it is an early machine-learning study of a screening test, not yet proven in routine use.
+- **Runner-up 2:** [Eating Hard Cheeses Can be Good for Your heart, New Study Says](https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/) · Good News Network  
+  Why not: Health-related, but it is a modest dietary review with little concrete change in people's lives.
+
+_11 candidates from 8 of 8 feeds, last 24 hours._
+
+
 ## 2026-12-26: picked
 
 - **Picked:** [Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria](https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/) · Good News Network  
