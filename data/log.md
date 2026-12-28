@@ -5,6 +5,26 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2026-12-28: 2 stories
+
+1. [Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles](https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/) · Good News Network  
+   Why: A real, specific and uplifting discovery, placed after the people-focused groups.  
+   Summary: Archaeologists in Northern Greece have uncovered a floor made of thousands of tiny pebbles, dating back 2,500-years. It lies in Mieza, inside a royal school where Aristotle taught the young Alexander the Great.
+2. [The Moon may be hiding 100 million years of exploding stars](https://www.sciencedaily.com/releases/2026/12/261213035446.htm) · ScienceDaily  
+   Why: A tested, real science discovery that fits the last places.  
+   Summary: Researchers at the University of Hawai‘i have built a mathematical model showing how meteorite impacts mix and bury stardust from distant supernovas on the Moon. It matched samples gathered during the Apollo missions, hinting that the surface holds a record of exploding stars going back 100 million years or more.
+
+- **Removed by the automatic checks:** story 'c02': the summary copies 11 words in a row from the article; use your own words
+- **Left out:** [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm) · ScienceDaily  
+  Why: Promising stool test, but it is an early machine learning result, not a proven screening programme.
+- **Left out:** [Hardly anyone uses this surprisingly simple way to lower blood pressure](https://www.sciencedaily.com/releases/2026/12/261221080327.htm) · ScienceDaily  
+  Why: It reports low use of salt substitutes, which is not really progress.
+- **Left out:** [Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake](https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/) · Good News Network  
+  Why: A rescue after an accident, which the rules exclude.
+
+_16 candidates from 8 of 8 feeds, last 48 hours._
+
+
 ## 2026-12-27: picked
 
 - **Picked:** [Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free](https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/) · Good News Network  

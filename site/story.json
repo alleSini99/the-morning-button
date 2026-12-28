@@ -1,66 +1,127 @@
 {
   "version": 2,
-  "date": "2026-12-27",
-  "picked_at": "2026-12-27T02:51:59Z",
+  "date": "2026-12-28",
+  "picked_at": "2026-12-28T03:19:37Z",
   "stories": [
     {
-      "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
-      "summary": "Families with incomes up to $100,000 a year will now qualify for free tuition at the Madison campus. The scheme, launched in 2018, has already helped 8,462 students from the state pay for their studies.",
+      "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+      "summary": "Archaeologists in Northern Greece have uncovered a floor made of thousands of tiny pebbles, dating back 2,500-years. It lies in Mieza, inside a royal school where Aristotle taught the young Alexander the Great.",
       "source": "Good News Network",
-      "published": "2026-12-26",
-      "link": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+      "published": "2026-12-27",
+      "link": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
       "translations": {
         "zh": {
-          "title": "威斯康星州年收入10万美元及以下的家庭，可让孩子免学费就读麦迪逊大学",
-          "summary": "年收入不超过10万美元的家庭，现在可以让孩子免学费就读麦迪逊校区。该计划于2018年启动，已帮助8462名本州学生支付学业费用。"
-        },
-        "hi": {
-          "title": "विस्कॉन्सिन के जिन परिवारों की कमाई $100,000 या उससे कम है, वे अपने बच्चों को मैडिसन विश्वविद्यालय में मुफ़्त ट्यूशन के साथ पढ़ा सकते हैं",
-          "summary": "सालाना $100,000 तक की आय वाले परिवार अब मैडिसन परिसर में मुफ़्त ट्यूशन के पात्र होंगे। 2018 में शुरू की गई यह योजना राज्य के 8,462 विद्यार्थियों को उनकी पढ़ाई का खर्च उठाने में पहले ही मदद कर चुकी है।"
-        },
-        "es": {
-          "title": "Las familias de Wisconsin con ingresos de 100.000 dólares o menos pueden enviar a sus hijos a la universidad de Madison sin pagar matrícula",
-          "summary": "Las familias con ingresos de hasta 100.000 dólares al año podrán acceder ahora a matrícula gratuita en el campus de Madison. El programa, iniciado en 2018, ya ha ayudado a 8462 estudiantes del estado a pagar sus estudios."
-        },
-        "ar": {
-          "title": "العائلات في ويسكونسن التي يبلغ دخلها 100 ألف دولار أو أقل يمكنها إرسال أبنائها إلى الجامعة في ماديسون دون رسوم دراسية",
-          "summary": "ستصبح العائلات التي يصل دخلها السنوي إلى 100,000 دولار مؤهلة الآن للحصول على دراسة مجانية في حرم ماديسون الجامعي. وقد ساعد البرنامج، الذي أُطلق في عام 2018، 8,462 طالبًا من الولاية على دفع تكاليف دراستهم."
-        },
-        "fr": {
-          "title": "Dans le Wisconsin, les familles gagnant 100 000 dollars ou moins peuvent envoyer leurs enfants à l'université de Madison sans frais de scolarité",
-          "summary": "Les familles dont les revenus atteignent 100 000 dollars par an auront désormais droit à la gratuité des frais de scolarité sur le campus de Madison. Lancé en 2018, ce programme a déjà aidé 8 462 étudiants de l'État à financer leurs études."
+          "title": "希腊人发现亚里士多德授课大厅的古代马赛克地面，由数千颗鹅卵石铺成",
+          "summary": "希腊北部的考古学家发现了一处由数千颗细小鹅卵石铺成的地面，可追溯到2500年前。它位于米埃扎的一所皇家学校内，亚里士多德曾在这里教导年轻的亚历山大大帝。"
         },
         "bn": {
-          "title": "উইসকনসিনের যেসব পরিবারের আয় ১ লাখ ডলার বা তার কম, তারা ম্যাডিসনের বিশ্ববিদ্যালয়ে বিনা টিউশন ফিতে সন্তানদের পড়াতে পারবে",
-          "summary": "বছরে ১,০০,০০০ ডলার পর্যন্ত আয়ের পরিবারগুলো এখন থেকে ম্যাডিসন ক্যাম্পাসে বিনা টিউশন ফিতে পড়ার যোগ্য হবে। ২০১৮ সালে শুরু হওয়া এই প্রকল্প ইতিমধ্যে রাজ্যের ৮,৪৬২ জন শিক্ষার্থীকে পড়াশোনার খরচ মেটাতে সহায়তা করেছে।"
-        },
-        "pt": {
-          "title": "Famílias de Wisconsin com renda de 100 mil dólares ou menos podem enviar os filhos à universidade em Madison sem pagar mensalidade",
-          "summary": "Famílias com renda de até 100.000 dólares por ano agora terão direito a ensino gratuito no campus de Madison. O programa, lançado em 2018, já ajudou 8.462 estudantes do estado a pagar pelos estudos."
-        },
-        "ru": {
-          "title": "Семьи в Висконсине с доходом 100 тысяч долларов и менее могут бесплатно обучать детей в университете в Мадисоне",
-          "summary": "Семьи с доходом до 100 000 долларов в год теперь смогут претендовать на бесплатное обучение в кампусе в Мадисоне. Программа, запущенная в 2018 году, уже помогла 8462 студентам штата оплатить учёбу."
-        },
-        "id": {
-          "title": "Keluarga di Wisconsin dengan Penghasilan 100 Ribu Dolar atau Kurang Dapat Menyekolahkan Anak di Universitas Madison Tanpa Biaya Kuliah",
-          "summary": "Keluarga dengan penghasilan hingga 100.000 dolar per tahun kini berhak mendapatkan kuliah gratis di kampus Madison. Program yang diluncurkan pada 2018 ini telah membantu 8.462 mahasiswa dari negara bagian tersebut membayar biaya studi mereka."
-        },
-        "ur": {
-          "title": "وسکانسن کے وہ خاندان جن کی آمدنی ایک لاکھ ڈالر یا اس سے کم ہے، اپنے بچوں کو میڈیسن کی یونیورسٹی میں مفت ٹیوشن کے ساتھ پڑھا سکتے ہیں",
-          "summary": "سالانہ 100,000 ڈالر تک آمدنی والے خاندان اب میڈیسن کیمپس میں مفت ٹیوشن کے اہل ہوں گے۔ یہ اسکیم 2018 میں شروع ہوئی تھی اور ریاست کے 8,462 طلبہ کو ان کی تعلیم کے اخراجات ادا کرنے میں پہلے ہی مدد دے چکی ہے۔"
+          "title": "গ্রিসে অ্যারিস্টটলের পাঠদানের হলে হাজার হাজার নুড়িপাথরে গড়া প্রাচীন মোজাইক মেঝে আবিষ্কার",
+          "summary": "উত্তর গ্রিসের প্রত্নতাত্ত্বিকরা হাজার হাজার ছোট নুড়িপাথরে তৈরি একটি মেঝে আবিষ্কার করেছেন, যা ২,৫০০ বছর পুরোনো। এটি মিয়েজায় একটি রাজকীয় বিদ্যালয়ের ভেতরে অবস্থিত, যেখানে অ্যারিস্টটল তরুণ আলেকজান্ডার দ্য গ্রেটকে শিক্ষা দিয়েছিলেন।"
         },
         "de": {
-          "title": "Familien in Wisconsin mit einem Einkommen von 100.000 Dollar oder weniger können ihre Kinder in Madison kostenlos studieren lassen",
-          "summary": "Familien mit einem Jahreseinkommen von bis zu 100.000 Dollar haben nun Anspruch auf kostenlose Studiengebühren am Campus in Madison. Das 2018 gestartete Programm hat bereits 8.462 Studierenden aus dem Bundesstaat geholfen, ihr Studium zu bezahlen."
+          "title": "Archäologen in Griechenland entdecken antiken Mosaikboden aus Tausenden Kieselsteinen in der Halle, in der Aristoteles lehrte",
+          "summary": "Archäologen in Nordgriechenland haben einen Boden aus Tausenden winziger Kieselsteine freigelegt, der 2.500 Jahre alt ist. Er befindet sich in Mieza, in einer königlichen Schule, in der Aristoteles den jungen Alexander den Großen unterrichtete."
+        },
+        "hi": {
+          "title": "यूनानी पुरातत्वविदों को उस सभागार में प्राचीन मोज़ेक फर्श मिला, जहाँ अरस्तू पढ़ाते थे; यह हज़ारों कंकड़ों से बना है",
+          "summary": "उत्तरी यूनान के पुरातत्वविदों को हज़ारों छोटे कंकड़ों से बना एक फर्श मिला है, जो 2,500 साल पुराना है। यह मिएज़ा में एक शाही विद्यालय के भीतर स्थित है, जहाँ अरस्तू ने युवा सिकंदर महान को पढ़ाया था।"
+        },
+        "pt": {
+          "title": "Gregos descobrem antigo piso de mosaico no salão onde Aristóteles ensinava, feito de milhares de seixos",
+          "summary": "Arqueólogos do norte da Grécia descobriram um piso feito de milhares de pequenos seixos, com 2.500 anos. Fica em Mieza, dentro de uma escola real onde Aristóteles ensinou o jovem Alexandre, o Grande."
         },
         "ja": {
-          "title": "ウィスコンシン州の年収10万ドル以下の家庭、マディソンの大学で授業料無料に",
-          "summary": "年収10万ドルまでの家庭は、マディソンキャンパスの授業料が無料になる対象となります。2018年に始まったこの制度は、すでに州内の学生8462人の学費を支えてきました。"
+          "title": "ギリシャで、アリストテレスが教えた広間から、数千個の小石でできた古代のモザイク床が見つかる",
+          "summary": "ギリシャ北部の考古学者たちが、数千個の小さな小石でできた、2500年前の床を発見しました。床はミエザにある王立の学校の中にあり、アリストテレスが若き日のアレクサンドロス大王を教えた場所です。"
+        },
+        "es": {
+          "title": "Unos arqueólogos griegos descubren un antiguo suelo de mosaico, hecho de miles de guijarros, en la sala donde enseñó Aristóteles",
+          "summary": "Arqueólogos del norte de Grecia han descubierto un suelo hecho de miles de diminutos guijarros, que se remonta a hace 2500 años. Se encuentra en Mieza, dentro de una escuela real donde Aristóteles enseñó al joven Alejandro Magno."
+        },
+        "ru": {
+          "title": "В Греции нашли древний мозаичный пол из тысяч гальки в зале, где преподавал Аристотель",
+          "summary": "Археологи на севере Греции обнаружили пол из тысяч крошечных камешков возрастом 2500 лет. Он находится в Мьезе, в царской школе, где Аристотель обучал юного Александра Македонского."
         },
         "it": {
-          "title": "Nel Wisconsin le famiglie con un reddito fino a 100.000 dollari possono mandare i figli all'università di Madison senza pagare la retta",
-          "summary": "Le famiglie con un reddito fino a 100.000 dollari l'anno avranno ora diritto all'iscrizione gratuita al campus di Madison. Il programma, avviato nel 2018, ha già aiutato 8.462 studenti dello stato a pagare gli studi."
+          "title": "In Grecia scoperto un antico pavimento a mosaico di migliaia di ciottoli nella sala dove insegnò Aristotele",
+          "summary": "Archeologi della Grecia settentrionale hanno scoperto un pavimento fatto di migliaia di minuscoli ciottoli, risalente a 2.500 anni fa. Si trova a Mieza, all'interno di una scuola reale dove Aristotele insegnò al giovane Alessandro Magno."
+        },
+        "ar": {
+          "title": "يونانيون يكتشفون أرضية فسيفساء قديمة في القاعة التي درّس فيها أرسطو، مصنوعة من آلاف الحصى",
+          "summary": "اكتشف علماء الآثار في شمال اليونان أرضية مصنوعة من آلاف الحصى الصغيرة، يعود تاريخها إلى 2500 عام. وتقع في مدينة مييزا، داخل مدرسة ملكية علّم فيها أرسطو الإسكندر الأكبر وهو شاب."
+        },
+        "id": {
+          "title": "Warga Yunani Temukan Lantai Mosaik Kuno di Aula Tempat Aristoteles Mengajar, Terbuat dari Ribuan Kerikil",
+          "summary": "Para arkeolog di Yunani Utara menemukan lantai yang terbuat dari ribuan kerikil kecil, berasal dari 2.500 tahun lalu. Lantai itu berada di Mieza, di dalam sebuah sekolah kerajaan tempat Aristoteles mengajar Alexander Agung yang masih muda."
+        },
+        "fr": {
+          "title": "Des archéologues grecs découvrent un ancien sol en mosaïque, fait de milliers de galets, dans la salle où enseignait Aristote",
+          "summary": "Des archéologues du nord de la Grèce ont mis au jour un sol composé de milliers de minuscules galets, vieux de 2 500 ans. Il se trouve à Mieza, dans une école royale où Aristote enseignait au jeune Alexandre le Grand."
+        },
+        "ur": {
+          "title": "یونانی ماہرین نے اس ہال میں قدیم موزیک فرش دریافت کر لیا جہاں ارسطو پڑھاتے تھے، ہزاروں کنکریوں سے بنا ہوا",
+          "summary": "شمالی یونان میں ماہرینِ آثارِ قدیمہ نے ہزاروں چھوٹی چھوٹی کنکریوں سے بنا ایک فرش دریافت کیا ہے، جو 2,500 سال پرانا ہے۔ یہ میزا میں ایک شاہی درسگاہ کے اندر واقع ہے، جہاں ارسطو نوجوان سکندرِ اعظم کو پڑھاتے تھے۔"
+        }
+      }
+    },
+    {
+      "title": "The Moon may be hiding 100 million years of exploding stars",
+      "summary": "Researchers at the University of Hawai‘i have built a mathematical model showing how meteorite impacts mix and bury stardust from distant supernovas on the Moon. It matched samples gathered during the Apollo missions, hinting that the surface holds a record of exploding stars going back 100 million years or more.",
+      "source": "ScienceDaily",
+      "published": "2026-12-27",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+      "translations": {
+        "zh": {
+          "title": "月球上可能藏着长达1亿年的恒星爆炸记录",
+          "summary": "夏威夷大学的研究人员建立了一个数学模型，展示了陨石撞击如何将来自遥远超新星的星尘混合并掩埋在月球上。该模型与阿波罗任务采集的样本相吻合，这表明月球表面保存着可追溯至1亿年或更久以前的恒星爆炸记录。"
+        },
+        "bn": {
+          "title": "চাঁদ হয়তো ১০ কোটি বছরের তারা বিস্ফোরণের ইতিহাস লুকিয়ে রেখেছে",
+          "summary": "হাওয়াই বিশ্ববিদ্যালয়ের গবেষকরা একটি গাণিতিক মডেল তৈরি করেছেন, যা দেখায় উল্কাপিণ্ডের আঘাতে দূরের সুপারনোভার নক্ষত্রধূলি কীভাবে চাঁদের ওপর মিশে যায় ও চাপা পড়ে। মডেলটি অ্যাপোলো অভিযানে সংগৃহীত নমুনার সঙ্গে মিলে গেছে, যা ইঙ্গিত দেয় যে চাঁদের পৃষ্ঠে ১০ কোটি বছর বা তারও বেশি সময় আগের তারা বিস্ফোরণের নথি রয়েছে।"
+        },
+        "de": {
+          "title": "Der Mond birgt möglicherweise 100 Millionen Jahre explodierender Sterne",
+          "summary": "Forschende der University of Hawaiʻi haben ein mathematisches Modell entwickelt, das zeigt, wie Meteoriteneinschläge den Sternenstaub ferner Supernovae auf dem Mond vermischen und begraben. Es stimmte mit Proben der Apollo-Missionen überein, was darauf hindeutet, dass die Oberfläche eine Aufzeichnung explodierender Sterne aus 100 Millionen Jahren oder mehr enthält."
+        },
+        "hi": {
+          "title": "चंद्रमा शायद 10 करोड़ साल के विस्फोटित तारों का रिकॉर्ड छिपाए हुए है",
+          "summary": "हवाई विश्वविद्यालय के शोधकर्ताओं ने एक गणितीय मॉडल बनाया है, जो दिखाता है कि उल्कापिंडों की टक्कर दूर के सुपरनोवा की तारा-धूल को चंद्रमा पर कैसे मिलाती और दबाती है। यह मॉडल अपोलो अभियानों में जुटाए गए नमूनों से मेल खाया, जो संकेत देता है कि चंद्रमा की सतह पर 10 करोड़ साल या उससे भी पहले तक के विस्फोटित तारों का रिकॉर्ड मौजूद है।"
+        },
+        "pt": {
+          "title": "A Lua pode estar guardando 100 milhões de anos de estrelas que explodiram",
+          "summary": "Pesquisadores da Universidade do Havaí criaram um modelo matemático que mostra como impactos de meteoritos misturam e enterram na Lua a poeira estelar de supernovas distantes. O modelo coincidiu com amostras coletadas nas missões Apollo, sugerindo que a superfície guarda um registro de estrelas que explodiram há 100 milhões de anos ou mais."
+        },
+        "ja": {
+          "title": "月は1億年分の星の爆発の記録を隠しているかもしれない",
+          "summary": "ハワイ大学の研究者たちは、隕石の衝突によって遠い超新星の星のちりが月でどのように混ざり、埋もれていくかを示す数理モデルを作りました。このモデルはアポロ計画で集められた試料と一致し、月の表面に1億年以上前までさかのぼる星の爆発の記録が残っている可能性を示しています。"
+        },
+        "es": {
+          "title": "La Luna podría estar guardando 100 millones de años de estrellas que explotaron",
+          "summary": "Investigadores de la Universidad de Hawái han creado un modelo matemático que muestra cómo los impactos de meteoritos mezclan y entierran en la Luna polvo estelar de supernovas lejanas. El modelo coincidió con las muestras recogidas durante las misiones Apolo, lo que sugiere que la superficie conserva un registro de estrellas que explotaron hace 100 millones de años o más."
+        },
+        "ru": {
+          "title": "Луна может хранить следы взрывов звёзд за 100 миллионов лет",
+          "summary": "Исследователи из Гавайского университета построили математическую модель, показывающую, как падения метеоритов перемешивают и погребают на Луне звёздную пыль далёких сверхновых. Модель совпала с образцами, собранными во время миссий «Аполлон», что говорит о том, что поверхность хранит летопись взрывов звёзд за 100 миллионов лет и более."
+        },
+        "it": {
+          "title": "La Luna potrebbe custodire 100 milioni di anni di stelle esplose",
+          "summary": "Alcuni ricercatori dell'Università delle Hawaii hanno creato un modello matematico che mostra come gli impatti dei meteoriti mescolino e seppelliscano sulla Luna la polvere di stelle di supernove lontane. Il modello ha corrisposto ai campioni raccolti durante le missioni Apollo, suggerendo che la superficie conservi la traccia di stelle esplose fino a 100 milioni di anni fa o più."
+        },
+        "ar": {
+          "title": "قد يخفي القمر 100 مليون عام من النجوم المنفجرة",
+          "summary": "بنى باحثون في جامعة هاواي نموذجًا رياضيًا يوضح كيف تخلط اصطدامات النيازك غبار النجوم القادم من مستعرات عظمى بعيدة وتدفنه على سطح القمر. وقد تطابق النموذج مع عينات جُمعت خلال بعثات أبولو، ما يلمح إلى أن السطح يحتفظ بسجل للنجوم المنفجرة يعود إلى 100 مليون عام أو أكثر."
+        },
+        "id": {
+          "title": "Bulan Mungkin Menyimpan Jejak 100 Juta Tahun Bintang yang Meledak",
+          "summary": "Para peneliti di Universitas Hawai‘i membuat model matematika yang menunjukkan bagaimana tumbukan meteorit mencampur dan mengubur debu bintang dari supernova yang jauh di Bulan. Model itu cocok dengan sampel yang dikumpulkan selama misi Apollo, dan mengisyaratkan bahwa permukaan Bulan menyimpan catatan bintang meledak hingga 100 juta tahun atau lebih."
+        },
+        "fr": {
+          "title": "La Lune cache peut-être 100 millions d'années d'étoiles qui explosent",
+          "summary": "Des chercheurs de l'Université d'Hawaï ont élaboré un modèle mathématique qui montre comment les impacts de météorites mélangent et enfouissent sur la Lune la poussière d'étoiles issue de supernovas lointaines. Ce modèle correspond aux échantillons rapportés par les missions Apollo, ce qui laisse penser que la surface conserve la trace d'étoiles explosées depuis 100 millions d'années ou plus."
+        },
+        "ur": {
+          "title": "چاند شاید 100 ملین سال کے پھٹتے ستاروں کا ریکارڈ چھپائے ہوئے ہے",
+          "summary": "یونیورسٹی آف ہوائی کے محققین نے ایک ریاضیاتی ماڈل بنایا ہے جو دکھاتا ہے کہ شہابیوں کے ٹکراؤ دور دراز سپرنووا کی ستاروں کی گرد کو چاند پر کیسے ملاتے اور دباتے ہیں۔ یہ ماڈل اپولو مشنوں کے دوران جمع کیے گئے نمونوں سے مطابقت رکھتا ہے، جس سے اشارہ ملتا ہے کہ چاند کی سطح میں 100 ملین سال یا اس سے زیادہ عرصے کے پھٹتے ستاروں کا ریکارڈ محفوظ ہے۔"
         }
       }
     }
