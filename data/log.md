@@ -5,6 +5,46 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2026-12-28: 9 stories
+
+1. [How Niger restored 5 million hectares without planting a single tree](https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/) · The Optimist Daily  
+   Why: A measured, large-scale land restoration result that other regions could copy.  
+   Summary: Niger has restored 5 million hectares of land, and it did so without planting any trees. The result points to a way that large damaged landscapes can recover, which other countries might study and learn from.
+2. [The Great Bubble Barrier: bubble curtains are intercepting 86 percent of river plastic](https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/) · The Optimist Daily  
+   Why: A concrete, measured solution to river and ocean pollution that could be copied elsewhere.  
+   Summary: Bubble curtains placed in rivers are catching 86 percent of the plastic that drifts down them toward the sea. The Great Bubble Barrier shows a practical way to stop plastic waste before it reaches the ocean.
+3. [LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools](https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/) · Good News Network  
+   Why: A measured water-saving result that other cities could copy.  
+   Summary: Los Angeles captured and stored 3.3 billion gallons of stormwater during heavy December rains. That amount matches over 5,000 Olympic-sized pools, an example of how a city can hold on to rain from storms.
+4. [The Ocean Cleanup removed a record 25 million kilos of plastic in 2025 \(and they’re just getting started\)](https://www.optimistdaily.com/2026/12/the-ocean-cleanup-removed-a-record-25-million-kilos-of-plastic-in-2025-and-theyre-just-getting-started-2/) · The Optimist Daily  
+   Why: A measured record for ocean cleaning, an environment priority.  
+   Summary: The Ocean Cleanup pulled a record 25 million kilos of plastic from the water in 2025. The group says it is just getting started, so the total may keep growing.
+5. [China’s Great Green Wall turns Taklamakan desert into a growing carbon sink](https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/) · The Optimist Daily  
+   Why: Climate and land restoration progress with a lesson beyond one place.  
+   Summary: The Great Green Wall in China is turning the Taklamakan desert into a carbon sink that keeps growing. It shows that even a vast desert can start to help the climate instead of being written off.
+6. [Mexico’s desert ecosystem is healing months after bison reintroduction](https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/) · The Optimist Daily  
+   Why: Nature recovery with a clear, specific result.  
+   Summary: A desert ecosystem in Mexico is healing only months after bison were reintroduced there. It is an encouraging sign that bringing back a lost animal can help damaged land recover.
+7. [Hardly anyone uses this surprisingly simple way to lower blood pressure](https://www.sciencedaily.com/releases/2026/12/261221080327.htm) · ScienceDaily  
+   Why: A simple, widely applicable health measure, placed lower because uptake is low.  
+   Summary: Researchers found that swapping regular table salt for a substitute could help millions of people control their blood pressure. Yet use among US adults fell to just 2.5% by 2020, so this simple step remains largely untapped.
+8. [EU LIFE Program Funding for Nature and Climate Reaches €390 Million Across Europe](https://happyeconews.com/eu-life-program-funding-for-nature-and-climate/) · Happy Eco News  
+   Why: Funding backing nature and climate projects, placed late as it is about money rather than a measured outcome.  
+   Summary: EU LIFE programme funding for nature and climate has reached €390 million across Europe. The money supports 135 projects working to shield wildlife, lower emissions and expand clean energy.
+9. [Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection](https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/) · Mongabay  
+   Why: A real marine conservation finding, placed last as it is mostly discovery.  
+   Summary: A new study followed dozens of scalloped hammerhead sharks that were probably pregnant, charting their travel routes across the eastern tropical Pacific. It also found places along those routes where ocean protection is missing, which could help guide better safeguards.
+
+- **Left out:** [12 reasons to be optimistic about global health in 2026](https://news.un.org/feed/view/en/story/2026/12/1169075) · UN News  
+  Why: A round-up of reasons for optimism with no specific story.
+- **Left out:** [Blocking just one protein supercharges the immune system against cancer](https://www.sciencedaily.com/releases/2026/12/261222011858.htm) · ScienceDaily  
+  Why: Early lab study on cancer immunity, not yet proven in people.
+- **Left out:** [Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles](https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/) · Good News Network  
+  Why: A pure archaeological discovery, weaker than the stories chosen.
+
+_33 candidates from 14 of 14 feeds, last 48 hours._
+
+
 ## 2026-12-28: 6 stories
 
 1. [Hardly anyone uses this surprisingly simple way to lower blood pressure](https://www.sciencedaily.com/releases/2026/12/261221080327.htm) · ScienceDaily  

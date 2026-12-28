@@ -1,371 +1,554 @@
 {
   "version": 2,
   "date": "2026-12-28",
-  "picked_at": "2026-12-28T10:02:21Z",
+  "picked_at": "2026-12-28T10:19:03Z",
   "stories": [
     {
+      "title": "How Niger restored 5 million hectares without planting a single tree",
+      "summary": "Niger has restored 5 million hectares of land, and it did so without planting any trees. The result points to a way that large damaged landscapes can recover, which other countries might study and learn from.",
+      "source": "The Optimist Daily",
+      "published": "2026-12-28",
+      "link": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
+      "translations": {
+        "zh": {
+          "title": "尼日尔如何在不种一棵树的情况下恢复了500万公顷土地",
+          "summary": "尼日尔已经恢复了500万公顷的土地，而且没有种植任何树木。这一成果为大片受损地貌的恢复指出了一条路径，其他国家也许可以研究和借鉴。"
+        },
+        "bn": {
+          "title": "নাইজার কীভাবে একটি গাছও না লাগিয়ে ৫০ লক্ষ হেক্টর জমি পুনরুদ্ধার করল",
+          "summary": "নাইজার ৫০ লক্ষ হেক্টর জমি পুনরুদ্ধার করেছে, আর এটি করতে গিয়ে তারা কোনো গাছ লাগায়নি। এই ফলাফল দেখায় বড় ক্ষতিগ্রস্ত ভূখণ্ড কীভাবে আবার সেরে উঠতে পারে, যা অন্যান্য দেশ অধ্যয়ন করে শিখতে পারে।"
+        },
+        "de": {
+          "title": "Wie Niger 5 Millionen Hektar Land wiederherstellte, ohne einen einzigen Baum zu pflanzen",
+          "summary": "Niger hat 5 Millionen Hektar Land wiederhergestellt, und zwar ohne einen einzigen Baum zu pflanzen. Das Ergebnis zeigt einen Weg, wie sich große geschädigte Landschaften erholen können, den andere Länder untersuchen und von dem sie lernen könnten."
+        },
+        "hi": {
+          "title": "नाइजर ने एक भी पेड़ लगाए बिना 50 लाख हेक्टेयर भूमि को कैसे बहाल किया",
+          "summary": "नाइजर ने 50 लाख हेक्टेयर भूमि को बहाल किया है, और यह काम उसने कोई पेड़ लगाए बिना किया। यह नतीजा दिखाता है कि बड़े बिगड़े हुए भू-भाग कैसे फिर से ठीक हो सकते हैं, जिससे दूसरे देश भी सीख ले सकते हैं।"
+        },
+        "pt": {
+          "title": "Como o Níger recuperou 5 milhões de hectares sem plantar uma única árvore",
+          "summary": "O Níger recuperou 5 milhões de hectares de terra, e fez isso sem plantar nenhuma árvore. O resultado aponta um caminho para a recuperação de grandes paisagens degradadas, que outros países podem estudar e aprender."
+        },
+        "ja": {
+          "title": "ニジェールは木を一本も植えずに500万ヘクタールをどう回復させたのか",
+          "summary": "ニジェールは500万ヘクタールの土地を回復させましたが、木は一本も植えませんでした。この成果は、傷んだ広大な土地が回復しうる道筋を示しており、ほかの国々も学べるかもしれません。"
+        },
+        "es": {
+          "title": "Cómo Níger recuperó 5 millones de hectáreas sin plantar un solo árbol",
+          "summary": "Níger ha recuperado 5 millones de hectáreas de tierra, y lo ha hecho sin plantar ningún árbol. El resultado apunta a una forma en que grandes paisajes dañados pueden recuperarse, y otros países podrían estudiarla y aprender de ella."
+        },
+        "ru": {
+          "title": "Как Нигер восстановил 5 миллионов гектаров, не посадив ни одного дерева",
+          "summary": "Нигер восстановил 5 миллионов гектаров земли, и сделал это, не посадив ни одного дерева. Этот результат показывает, как могут восстанавливаться большие повреждённые ландшафты, и другие страны могли бы изучить этот опыт и поучиться у него."
+        },
+        "it": {
+          "title": "Come il Niger ha ripristinato 5 milioni di ettari senza piantare un solo albero",
+          "summary": "Il Niger ha ripristinato 5 milioni di ettari di terreno, e lo ha fatto senza piantare alcun albero. Il risultato indica un modo in cui grandi paesaggi danneggiati possono riprendersi, che altri Paesi potrebbero studiare e da cui potrebbero imparare."
+        },
+        "ar": {
+          "title": "كيف استعادت النيجر 5 ملايين هكتار دون أن تزرع شجرة واحدة",
+          "summary": "استعادت النيجر 5 ملايين هكتار من أراضيها، وفعلت ذلك دون زراعة أي أشجار. وتشير هذه النتيجة إلى طريقة يمكن بها للمساحات الكبيرة المتضررة أن تتعافى، وقد تدرسها دول أخرى وتتعلم منها."
+        },
+        "id": {
+          "title": "Bagaimana Niger memulihkan 5 juta hektare tanpa menanam sebatang pun pohon",
+          "summary": "Niger telah memulihkan 5 juta hektare lahan, dan melakukannya tanpa menanam pohon sama sekali. Hasil ini menunjukkan satu cara agar lanskap luas yang rusak bisa pulih, yang mungkin dipelajari dan dipetik pelajarannya oleh negara lain."
+        },
+        "fr": {
+          "title": "Comment le Niger a restauré 5 millions d'hectares sans planter un seul arbre",
+          "summary": "Le Niger a restauré 5 millions d'hectares de terres, et il l'a fait sans planter le moindre arbre. Ce résultat montre comment de vastes paysages dégradés peuvent se rétablir, une piste que d'autres pays pourraient étudier et dont ils pourraient s'inspirer."
+        },
+        "ur": {
+          "title": "نائجر نے ایک بھی درخت لگائے بغیر 50 لاکھ ہیکٹر زمین کیسے بحال کی",
+          "summary": "نائجر نے 50 لاکھ ہیکٹر زمین بحال کی ہے، اور یہ کام اس نے کوئی درخت لگائے بغیر کیا۔ یہ نتیجہ بتاتا ہے کہ بڑے تباہ حال علاقے کس طرح دوبارہ سنبھل سکتے ہیں، جس کا دوسرے ممالک مطالعہ کر کے سبق سیکھ سکتے ہیں۔"
+        }
+      }
+    },
+    {
+      "title": "The Great Bubble Barrier: bubble curtains are intercepting 86 percent of river plastic",
+      "summary": "Bubble curtains placed in rivers are catching 86 percent of the plastic that drifts down them toward the sea. The Great Bubble Barrier shows a practical way to stop plastic waste before it reaches the ocean.",
+      "source": "The Optimist Daily",
+      "published": "2026-12-28",
+      "link": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/",
+      "translations": {
+        "zh": {
+          "title": "“大气泡屏障”：气泡幕拦截了86%的河流塑料",
+          "summary": "设置在河流中的气泡幕，能拦截顺流而下、飘向大海的86%的塑料。“大气泡屏障”展示了一种切实可行的办法，可以在塑料垃圾进入海洋之前将其拦住。"
+        },
+        "bn": {
+          "title": "গ্রেট বাবল ব্যারিয়ার: বুদবুদের পর্দা নদীর ৮৬ শতাংশ প্লাস্টিক আটকে দিচ্ছে",
+          "summary": "নদীতে বসানো বুদবুদের পর্দা সমুদ্রের দিকে ভেসে যাওয়া প্লাস্টিকের ৮৬ শতাংশ আটকে দিচ্ছে। গ্রেট বাবল ব্যারিয়ার দেখায় যে প্লাস্টিক বর্জ্য সাগরে পৌঁছানোর আগেই থামানোর একটি বাস্তব উপায় আছে।"
+        },
+        "de": {
+          "title": "Die Great Bubble Barrier: Blasenvorhänge fangen 86 Prozent des Plastiks in Flüssen ab",
+          "summary": "In Flüssen platzierte Blasenvorhänge fangen 86 Prozent des Plastiks auf, das flussabwärts Richtung Meer treibt. Die Great Bubble Barrier zeigt einen praktischen Weg, Plastikmüll aufzuhalten, bevor er den Ozean erreicht."
+        },
+        "hi": {
+          "title": "द ग्रेट बबल बैरियर: बुलबुलों के पर्दे नदियों के 86 प्रतिशत प्लास्टिक को रोक रहे हैं",
+          "summary": "नदियों में लगाए गए बुलबुलों के पर्दे समुद्र की ओर बहने वाले 86 प्रतिशत प्लास्टिक को पकड़ रहे हैं। द ग्रेट बबल बैरियर दिखाता है कि प्लास्टिक कचरे को महासागर तक पहुँचने से पहले रोकने का एक व्यावहारिक तरीका मौजूद है।"
+        },
+        "pt": {
+          "title": "The Great Bubble Barrier: cortinas de bolhas interceptam 86% do plástico dos rios",
+          "summary": "Cortinas de bolhas instaladas em rios estão capturando 86% do plástico que desce com a correnteza em direção ao mar. A Great Bubble Barrier mostra uma forma prática de deter o lixo plástico antes que ele chegue ao oceano."
+        },
+        "ja": {
+          "title": "グレート・バブル・バリア:泡のカーテンが川のプラスチックの86パーセントを捕集",
+          "summary": "川に設置された泡のカーテンが、海へ流れ下るプラスチックの86パーセントを捕らえています。グレート・バブル・バリアは、プラスチックごみが海に届く前に止める現実的な方法を示しています。"
+        },
+        "es": {
+          "title": "The Great Bubble Barrier: las cortinas de burbujas interceptan el 86 por ciento del plástico de los ríos",
+          "summary": "Las cortinas de burbujas colocadas en los ríos atrapan el 86 por ciento del plástico que arrastra la corriente hacia el mar. The Great Bubble Barrier muestra una forma práctica de detener los residuos plásticos antes de que lleguen al océano."
+        },
+        "ru": {
+          "title": "The Great Bubble Barrier: пузырьковые завесы перехватывают 86 процентов речного пластика",
+          "summary": "Пузырьковые завесы, установленные в реках, задерживают 86 процентов пластика, который течение несёт к морю. The Great Bubble Barrier показывает практичный способ остановить пластиковые отходы до того, как они попадут в океан."
+        },
+        "it": {
+          "title": "The Great Bubble Barrier: le barriere di bolle intercettano l'86 per cento della plastica dei fiumi",
+          "summary": "Le barriere di bolle collocate nei fiumi catturano l'86 per cento della plastica che scende con la corrente verso il mare. The Great Bubble Barrier mostra un modo pratico per fermare i rifiuti di plastica prima che raggiungano l'oceano."
+        },
+        "ar": {
+          "title": "حاجز الفقاعات العظيم: ستائر الفقاعات تعترض 86 في المئة من البلاستيك في الأنهار",
+          "summary": "تلتقط ستائر الفقاعات الموضوعة في الأنهار 86 في المئة من البلاستيك الذي يجرفه التيار نحو البحر. ويُظهر حاجز الفقاعات العظيم طريقة عملية لوقف النفايات البلاستيكية قبل أن تصل إلى المحيط."
+        },
+        "id": {
+          "title": "Great Bubble Barrier: tirai gelembung menahan 86 persen plastik di sungai",
+          "summary": "Tirai gelembung yang dipasang di sungai berhasil menangkap 86 persen plastik yang hanyut menuju laut. Great Bubble Barrier menunjukkan cara praktis untuk menghentikan sampah plastik sebelum mencapai samudra."
+        },
+        "fr": {
+          "title": "La Great Bubble Barrier : des rideaux de bulles interceptent 86 % du plastique des rivières",
+          "summary": "Des rideaux de bulles installés dans les rivières retiennent 86 % du plastique qui descend le courant vers la mer. La Great Bubble Barrier montre une façon concrète d'arrêter les déchets plastiques avant qu'ils n'atteignent l'océan."
+        },
+        "ur": {
+          "title": "گریٹ ببل بیریئر: بلبلوں کے پردے دریاؤں کے 86 فیصد پلاسٹک کو روک رہے ہیں",
+          "summary": "دریاؤں میں لگائے گئے بلبلوں کے پردے سمندر کی طرف بہنے والے 86 فیصد پلاسٹک کو پکڑ لیتے ہیں۔ گریٹ ببل بیریئر ظاہر کرتا ہے کہ پلاسٹک کے کچرے کو سمندر تک پہنچنے سے پہلے روکنے کا ایک عملی طریقہ موجود ہے۔"
+        }
+      }
+    },
+    {
+      "title": "LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+      "summary": "Los Angeles captured and stored 3.3 billion gallons of stormwater during heavy December rains. That amount matches over 5,000 Olympic-sized pools, an example of how a city can hold on to rain from storms.",
+      "source": "Good News Network",
+      "published": "2026-12-27",
+      "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+      "translations": {
+        "zh": {
+          "title": "洛杉矶在近期风暴中收集了33亿加仑雨水，相当于5000个奥运会标准游泳池",
+          "summary": "洛杉矶在12月的强降雨期间收集并储存了33亿加仑雨水。这一水量相当于5000多个奥运会标准游泳池，说明一座城市可以留住风暴带来的雨水。"
+        },
+        "bn": {
+          "title": "সাম্প্রতিক ঝড়ে লস অ্যাঞ্জেলেস ৩৩০ কোটি গ্যালন পানি সংগ্রহ করেছে—যা ৫,০০০ অলিম্পিক আকারের সুইমিং পুলের সমান",
+          "summary": "ডিসেম্বরের ভারী বৃষ্টির সময় লস অ্যাঞ্জেলেস ৩৩০ কোটি গ্যালন বৃষ্টির পানি ধরে রেখে সংরক্ষণ করেছে। এই পরিমাণ ৫,০০০-এরও বেশি অলিম্পিক আকারের সুইমিং পুলের সমান, যা দেখায় একটি শহর কীভাবে ঝড়ের বৃষ্টি ধরে রাখতে পারে।"
+        },
+        "de": {
+          "title": "Los Angeles sammelt bei den jüngsten Stürmen 3,3 Milliarden Gallonen Wasser – so viel wie 5.000 olympische Schwimmbecken",
+          "summary": "Los Angeles hat bei den starken Regenfällen im Dezember 3,3 Milliarden Gallonen Regenwasser aufgefangen und gespeichert. Diese Menge entspricht mehr als 5.000 olympischen Schwimmbecken und ist ein Beispiel dafür, wie eine Stadt den Regen von Stürmen festhalten kann."
+        },
+        "hi": {
+          "title": "हाल के तूफ़ानों में लॉस एंजिलिस ने 3.3 अरब गैलन पानी जमा किया, जो 5,000 ओलंपिक आकार के स्विमिंग पूल के बराबर है",
+          "summary": "लॉस एंजिलिस ने दिसंबर की भारी बारिश के दौरान 3.3 अरब गैलन वर्षा जल को रोककर जमा किया। यह मात्रा 5,000 से अधिक ओलंपिक आकार के स्विमिंग पूलों के बराबर है, और यह दिखाती है कि एक शहर तूफ़ानों की बारिश को कैसे सहेज सकता है।"
+        },
+        "pt": {
+          "title": "Los Angeles coleta 3,3 bilhões de galões de água nas tempestades recentes, o equivalente a 5.000 piscinas olímpicas",
+          "summary": "Los Angeles captou e armazenou 3,3 bilhões de galões de água da chuva durante as fortes chuvas de dezembro. Esse volume equivale a mais de 5.000 piscinas olímpicas, um exemplo de como uma cidade pode reter a água das tempestades."
+        },
+        "ja": {
+          "title": "ロサンゼルス、最近の嵐で33億ガロンの水を確保、オリンピックプール5,000杯分に相当",
+          "summary": "ロサンゼルスは12月の大雨の間に、33億ガロンの雨水を集めて貯めました。この量はオリンピックサイズのプール5,000杯以上に相当し、都市が嵐の雨をためておける一例です。"
+        },
+        "es": {
+          "title": "Los Ángeles recoge 3300 millones de galones de agua durante las tormentas recientes, el equivalente a 5000 piscinas olímpicas",
+          "summary": "Los Ángeles captó y almacenó 3300 millones de galones de agua de lluvia durante las fuertes lluvias de diciembre. Esa cantidad equivale a más de 5000 piscinas olímpicas, un ejemplo de cómo una ciudad puede retener el agua de las tormentas."
+        },
+        "ru": {
+          "title": "Лос-Анджелес собрал 3,3 миллиарда галлонов воды во время недавних штормов — столько же, сколько вмещают 5000 олимпийских бассейнов",
+          "summary": "Лос-Анджелес собрал и сохранил 3,3 миллиарда галлонов ливневой воды во время сильных декабрьских дождей. Этого хватило бы, чтобы наполнить более 5000 олимпийских бассейнов, и это пример того, как город может удерживать воду от штормовых дождей."
+        },
+        "it": {
+          "title": "Los Angeles raccoglie 3,3 miliardi di galloni d'acqua durante le recenti tempeste, l'equivalente di 5000 piscine olimpioniche",
+          "summary": "Los Angeles ha raccolto e immagazzinato 3,3 miliardi di galloni di acqua piovana durante le forti piogge di dicembre. Questa quantità corrisponde a più di 5000 piscine olimpioniche, un esempio di come una città possa trattenere la pioggia delle tempeste."
+        },
+        "ar": {
+          "title": "لوس أنجلوس تجمع 3.3 مليار غالون من المياه خلال العواصف الأخيرة، أي ما يعادل 5000 حوض أولمبي",
+          "summary": "التقطت لوس أنجلوس وخزّنت 3.3 مليار غالون من مياه الأمطار خلال هطول غزير في ديسمبر. وتعادل هذه الكمية أكثر من 5000 حوض سباحة أولمبي، وهي مثال على كيفية احتفاظ مدينة بمياه أمطار العواصف."
+        },
+        "id": {
+          "title": "Los Angeles menampung 3,3 miliar galon air selama badai baru-baru ini, setara 5.000 kolam renang ukuran Olimpiade",
+          "summary": "Los Angeles menangkap dan menyimpan 3,3 miliar galon air hujan selama hujan deras di bulan Desember. Jumlah itu setara dengan lebih dari 5.000 kolam renang ukuran Olimpiade, contoh bagaimana sebuah kota dapat menahan air hujan dari badai."
+        },
+        "fr": {
+          "title": "Los Angeles recueille 3,3 milliards de gallons d'eau lors des récentes tempêtes, soit l'équivalent de 5 000 piscines olympiques",
+          "summary": "Los Angeles a capté et stocké 3,3 milliards de gallons d'eaux pluviales lors des fortes pluies de décembre. Cela équivaut à plus de 5 000 piscines olympiques, un exemple de la façon dont une ville peut conserver la pluie des tempêtes."
+        },
+        "ur": {
+          "title": "لاس اینجلس نے حالیہ طوفانوں میں 3.3 ارب گیلن پانی جمع کیا، جو 5,000 اولمپک سائز کے تالابوں کے برابر ہے",
+          "summary": "لاس اینجلس نے دسمبر کی تیز بارشوں کے دوران 3.3 ارب گیلن بارشی پانی جمع کر کے محفوظ کیا۔ یہ مقدار 5,000 سے زیادہ اولمپک سائز کے تالابوں کے برابر ہے، اور اس سے پتا چلتا ہے کہ ایک شہر طوفانی بارشوں کا پانی کیسے سنبھال سکتا ہے۔"
+        }
+      }
+    },
+    {
+      "title": "The Ocean Cleanup removed a record 25 million kilos of plastic in 2025 (and they’re just getting started)",
+      "summary": "The Ocean Cleanup pulled a record 25 million kilos of plastic from the water in 2025. The group says it is just getting started, so the total may keep growing.",
+      "source": "The Optimist Daily",
+      "published": "2026-12-28",
+      "link": "https://www.optimistdaily.com/2026/12/the-ocean-cleanup-removed-a-record-25-million-kilos-of-plastic-in-2025-and-theyre-just-getting-started-2/",
+      "translations": {
+        "zh": {
+          "title": "海洋清理组织2025年清除了创纪录的2500万公斤塑料（而这只是开始）",
+          "summary": "海洋清理组织（The Ocean Cleanup）在2025年从水中清除了创纪录的2500万公斤塑料。该组织表示这只是个开始，所以总量可能会继续增长。"
+        },
+        "de": {
+          "title": "The Ocean Cleanup hat 2025 Rekordmenge von 25 Millionen Kilo Plastik entfernt (und fängt gerade erst an)",
+          "summary": "The Ocean Cleanup hat 2025 mit 25 Millionen Kilo einen Rekordwert an Plastik aus dem Wasser geholt. Die Organisation sagt, sie fange gerade erst an, daher könnte die Gesamtmenge weiter wachsen."
+        },
+        "hi": {
+          "title": "द ओशन क्लीनअप ने 2025 में रिकॉर्ड 2.5 करोड़ किलो प्लास्टिक हटाया (और यह तो बस शुरुआत है)",
+          "summary": "द ओशन क्लीनअप ने 2025 में पानी से रिकॉर्ड 2.5 करोड़ किलो प्लास्टिक निकाला। संस्था का कहना है कि यह बस शुरुआत है, इसलिए यह कुल मात्रा आगे और बढ़ सकती है।"
+        },
+        "pt": {
+          "title": "A The Ocean Cleanup removeu um recorde de 25 milhões de quilos de plástico em 2025 (e está só começando)",
+          "summary": "A The Ocean Cleanup retirou da água um recorde de 25 milhões de quilos de plástico em 2025. O grupo diz que está só começando, então o total pode continuar crescendo."
+        },
+        "ja": {
+          "title": "オーシャン・クリーンアップ、2025年に過去最高の2,500万キロのプラスチックを回収(まだ始まったばかり)",
+          "summary": "オーシャン・クリーンアップは2025年に、過去最高となる2,500万キロのプラスチックを水中から回収しました。団体はまだ始まったばかりだとしており、この総量はさらに増えるかもしれません。"
+        },
+        "es": {
+          "title": "The Ocean Cleanup retiró un récord de 25 millones de kilos de plástico en 2025 (y solo están empezando)",
+          "summary": "The Ocean Cleanup sacó del agua un récord de 25 millones de kilos de plástico en 2025. La organización dice que solo está empezando, así que la cifra total podría seguir creciendo."
+        },
+        "ru": {
+          "title": "The Ocean Cleanup убрала рекордные 25 миллионов килограммов пластика в 2025 году (и это только начало)",
+          "summary": "В 2025 году The Ocean Cleanup извлекла из воды рекордные 25 миллионов килограммов пластика. Организация говорит, что это только начало, так что общий объём может продолжать расти."
+        },
+        "it": {
+          "title": "The Ocean Cleanup ha rimosso un record di 25 milioni di chili di plastica nel 2025 (e hanno appena cominciato)",
+          "summary": "Nel 2025 The Ocean Cleanup ha tolto dall'acqua un record di 25 milioni di chili di plastica. Il gruppo dice di essere solo all'inizio, quindi il totale potrebbe continuare a crescere."
+        },
+        "ar": {
+          "title": "The Ocean Cleanup تزيل رقماً قياسياً بلغ 25 مليون كيلوغرام من البلاستيك في 2025، وما زالت في البداية",
+          "summary": "انتشلت منظمة The Ocean Cleanup رقماً قياسياً بلغ 25 مليون كيلوغرام من البلاستيك من المياه في عام 2025. وتقول المنظمة إنها ما زالت في بداية الطريق، لذا قد يواصل الإجمالي النمو."
+        },
+        "id": {
+          "title": "The Ocean Cleanup mengangkat rekor 25 juta kilogram plastik pada 2025, dan baru memulai",
+          "summary": "The Ocean Cleanup mengangkat rekor 25 juta kilogram plastik dari perairan pada 2025. Kelompok ini mengatakan mereka baru memulai, sehingga jumlahnya mungkin terus bertambah."
+        },
+        "fr": {
+          "title": "The Ocean Cleanup a retiré un record de 25 millions de kilos de plastique en 2025 (et ce n'est que le début)",
+          "summary": "The Ocean Cleanup a retiré de l'eau un record de 25 millions de kilos de plastique en 2025. L'organisation affirme que ce n'est que le début, donc le total pourrait continuer d'augmenter."
+        },
+        "ur": {
+          "title": "دی اوشن کلین اپ نے 2025 میں ریکارڈ 2.5 کروڑ کلو پلاسٹک نکالا (اور یہ ابھی آغاز ہے)",
+          "summary": "دی اوشن کلین اپ نے 2025 میں پانی سے ریکارڈ 2.5 کروڑ کلو پلاسٹک نکالا۔ تنظیم کا کہنا ہے کہ یہ ابھی صرف آغاز ہے، اس لیے یہ مقدار آگے بھی بڑھ سکتی ہے۔"
+        },
+        "bn": {
+          "title": "দ্য ওশান ক্লিনআপ ২০২৫ সালে রেকর্ড ২৫ মিলিয়ন কিলো প্লাস্টিক সরিয়েছে (আর তারা সবে শুরু করেছে)",
+          "summary": "দ্য ওশান ক্লিনআপ ২০২৫ সালে জল থেকে রেকর্ড ২৫ মিলিয়ন কিলো প্লাস্টিক তুলেছে। সংগঠনটি বলছে, তারা সবে শুরু করেছে, তাই মোট পরিমাণ আরও বাড়তে পারে।"
+        }
+      }
+    },
+    {
+      "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
+      "summary": "The Great Green Wall in China is turning the Taklamakan desert into a carbon sink that keeps growing. It shows that even a vast desert can start to help the climate instead of being written off.",
+      "source": "The Optimist Daily",
+      "published": "2026-12-28",
+      "link": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
+      "translations": {
+        "zh": {
+          "title": "中国的“绿色长城”正把塔克拉玛干沙漠变成不断扩大的碳汇",
+          "summary": "中国的绿色长城正在把塔克拉玛干沙漠变成一个不断扩大的碳汇。这表明，即使是广袤的沙漠，也可以开始帮助气候，而不是被轻易放弃。"
+        },
+        "bn": {
+          "title": "চীনের গ্রেট গ্রিন ওয়াল তাকলামাকান মরুভূমিকে ক্রমবর্ধমান কার্বন শোষকে পরিণত করছে",
+          "summary": "চীনের গ্রেট গ্রিন ওয়াল তাকলামাকান মরুভূমিকে একটি ক্রমবর্ধমান কার্বন শোষকে পরিণত করছে। এটি দেখায় যে বিশাল মরুভূমিকেও বাতিল করে না দিয়ে জলবায়ুর সহায়ক করে তোলা শুরু করা যায়।"
+        },
+        "de": {
+          "title": "Chinas Grüne Mauer verwandelt die Wüste Taklamakan in eine wachsende Kohlenstoffsenke",
+          "summary": "Die Grüne Mauer in China verwandelt die Wüste Taklamakan in eine Kohlenstoffsenke, die weiter wächst. Sie zeigt, dass selbst eine riesige Wüste beginnen kann, dem Klima zu helfen, statt abgeschrieben zu werden."
+        },
+        "hi": {
+          "title": "चीन की ग्रेट ग्रीन वॉल तकलामाकान रेगिस्तान को बढ़ते कार्बन सोख्ते में बदल रही है",
+          "summary": "चीन की ग्रेट ग्रीन वॉल तकलामाकान रेगिस्तान को एक ऐसे कार्बन सिंक में बदल रही है जो लगातार बढ़ रहा है। यह दिखाता है कि इतना विशाल रेगिस्तान भी बेकार मान लिए जाने के बजाय जलवायु की मदद करना शुरू कर सकता है।"
+        },
+        "pt": {
+          "title": "A Grande Muralha Verde da China transforma o deserto de Taklamakan em um sumidouro de carbono em expansão",
+          "summary": "A Grande Muralha Verde da China está transformando o deserto de Taklamakan em um sumidouro de carbono que não para de crescer. Isso mostra que até um deserto imenso pode começar a ajudar o clima, em vez de ser dado como perdido."
+        },
+        "ja": {
+          "title": "中国の緑の長城、タクラマカン砂漠を拡大する炭素吸収源に変える",
+          "summary": "中国の緑の長城は、タクラマカン砂漠を拡大を続ける炭素吸収源に変えつつあります。広大な砂漠でも、見捨てられるのではなく気候の助けになり始められることを示しています。"
+        },
+        "es": {
+          "title": "La Gran Muralla Verde de China convierte el desierto de Taklamakán en un sumidero de carbono cada vez mayor",
+          "summary": "La Gran Muralla Verde de China está convirtiendo el desierto de Taklamakán en un sumidero de carbono que sigue creciendo. Demuestra que incluso un desierto inmenso puede empezar a ayudar al clima en lugar de darse por perdido."
+        },
+        "ru": {
+          "title": "Великая зелёная стена Китая превращает пустыню Такла-Макан в растущий поглотитель углерода",
+          "summary": "Великая зелёная стена в Китае превращает пустыню Такла-Макан в поглотитель углерода, который продолжает расти. Это показывает, что даже огромная пустыня может начать помогать климату, а не считаться потерянной."
+        },
+        "it": {
+          "title": "La Grande Muraglia Verde cinese trasforma il deserto del Taklamakan in un serbatoio di carbonio in crescita",
+          "summary": "La Grande Muraglia Verde in Cina sta trasformando il deserto del Taklamakan in un serbatoio di carbonio che continua a crescere. Dimostra che anche un vasto deserto può iniziare ad aiutare il clima invece di essere data per persa."
+        },
+        "ar": {
+          "title": "سور الصين العظيم الأخضر يحوّل صحراء تكلامكان إلى مخزن كربون متنامٍ",
+          "summary": "يحوّل السور الأخضر العظيم في الصين صحراء تكلامكان إلى مخزن للكربون يواصل النمو. ويُظهر ذلك أن حتى الصحراء الشاسعة يمكن أن تبدأ في مساعدة المناخ بدلاً من أن يُتخلى عنها."
+        },
+        "id": {
+          "title": "Tembok Hijau Besar Tiongkok mengubah Gurun Taklamakan menjadi penyerap karbon yang terus bertambah",
+          "summary": "Tembok Hijau Besar di Tiongkok mengubah Gurun Taklamakan menjadi penyerap karbon yang terus bertambah. Hal ini menunjukkan bahwa gurun yang luas pun bisa mulai membantu iklim, bukan sekadar dianggap tak berguna."
+        },
+        "fr": {
+          "title": "La Grande Muraille verte de Chine transforme le désert du Taklamakan en puits de carbone en expansion",
+          "summary": "La Grande Muraille verte de Chine transforme le désert du Taklamakan en un puits de carbone qui ne cesse de s'étendre. Elle montre que même un immense désert peut commencer à aider le climat au lieu d'être abandonné."
+        },
+        "ur": {
+          "title": "چین کی گریٹ گرین وال تکلا مکان صحرا کو بڑھتے ہوئے کاربن ذخیرے میں بدل رہی ہے",
+          "summary": "چین کی گریٹ گرین وال تکلا مکان صحرا کو ایک ایسے کاربن ذخیرے میں بدل رہی ہے جو بڑھتا جا رہا ہے۔ اس سے ظاہر ہوتا ہے کہ ایک وسیع صحرا کو بھی نظرانداز کرنے کے بجائے موسم کی مدد کے قابل بنایا جا سکتا ہے۔"
+        }
+      }
+    },
+    {
+      "title": "Mexico’s desert ecosystem is healing months after bison reintroduction",
+      "summary": "A desert ecosystem in Mexico is healing only months after bison were reintroduced there. It is an encouraging sign that bringing back a lost animal can help damaged land recover.",
+      "source": "The Optimist Daily",
+      "published": "2026-12-28",
+      "link": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
+      "translations": {
+        "zh": {
+          "title": "墨西哥沙漠生态系统在野牛重新引入数月后开始恢复",
+          "summary": "墨西哥的一处沙漠生态系统在野牛被重新引入仅数月后便开始恢复。这是一个令人鼓舞的迹象，说明让消失的动物重返家园，可以帮助受损的土地恢复。"
+        },
+        "bn": {
+          "title": "বাইসন পুনরায় আনার কয়েক মাসের মধ্যেই মেক্সিকোর মরুভূমির বাস্তুতন্ত্র সেরে উঠছে",
+          "summary": "মেক্সিকোর একটি মরুভূমির বাস্তুতন্ত্র সেখানে বাইসন পুনরায় আনার মাত্র কয়েক মাসের মধ্যেই সেরে উঠছে। এটি একটি উৎসাহজনক ইঙ্গিত যে হারিয়ে যাওয়া প্রাণীকে ফিরিয়ে আনলে ক্ষতিগ্রস্ত জমি সেরে উঠতে সাহায্য পেতে পারে।"
+        },
+        "de": {
+          "title": "Mexikos Wüstenökosystem erholt sich Monate nach der Wiederansiedlung von Bisons",
+          "summary": "Ein Wüstenökosystem in Mexiko erholt sich nur wenige Monate nach der Wiederansiedlung von Bisons. Das ist ein ermutigendes Zeichen dafür, dass die Rückkehr eines verschwundenen Tieres geschädigtem Land bei der Erholung helfen kann."
+        },
+        "hi": {
+          "title": "बाइसन को दोबारा बसाने के कुछ महीनों बाद मेक्सिको का रेगिस्तानी पारिस्थितिकी तंत्र ठीक हो रहा है",
+          "summary": "मेक्सिको में बाइसन को दोबारा बसाए जाने के केवल कुछ महीनों बाद वहाँ का एक रेगिस्तानी पारिस्थितिकी तंत्र ठीक हो रहा है। यह एक उत्साहजनक संकेत है कि किसी खोए हुए जानवर को वापस लाने से बिगड़ी हुई भूमि को उबरने में मदद मिल सकती है।"
+        },
+        "pt": {
+          "title": "O ecossistema desértico do México se recupera meses após a reintrodução dos bisões",
+          "summary": "Um ecossistema desértico no México está se recuperando apenas meses depois da reintrodução de bisões na região. É um sinal animador de que trazer de volta um animal perdido pode ajudar a terra degradada a se recuperar."
+        },
+        "ja": {
+          "title": "バイソンの再導入から数か月、メキシコの砂漠の生態系が回復中",
+          "summary": "メキシコの砂漠の生態系が、バイソンが再導入されてわずか数か月で回復しつつあります。いなくなった動物を呼び戻すことが、傷んだ土地の回復を助けうるという心強い兆しです。"
+        },
+        "es": {
+          "title": "El ecosistema desértico de México se recupera a los pocos meses de la reintroducción del bisonte",
+          "summary": "Un ecosistema desértico de México se está recuperando apenas unos meses después de que se reintrodujeran allí los bisontes. Es una señal alentadora de que devolver un animal perdido puede ayudar a que la tierra dañada se recupere."
+        },
+        "ru": {
+          "title": "Пустынная экосистема Мексики восстанавливается спустя месяцы после возвращения бизонов",
+          "summary": "Пустынная экосистема в Мексике восстанавливается всего через несколько месяцев после того, как туда вернули бизонов. Это обнадёживающий знак: возвращение исчезнувшего животного может помочь повреждённой земле прийти в себя."
+        },
+        "it": {
+          "title": "L'ecosistema desertico del Messico si sta riprendendo a pochi mesi dalla reintroduzione dei bisonti",
+          "summary": "Un ecosistema desertico del Messico si sta riprendendo a pochi mesi dalla reintroduzione dei bisonti. È un segnale incoraggiante: riportare un animale scomparso può aiutare la terra danneggiata a riprendersi."
+        },
+        "ar": {
+          "title": "النظام البيئي الصحراوي في المكسيك يتعافى بعد أشهر من إعادة إدخال البيسون",
+          "summary": "يتعافى نظام بيئي صحراوي في المكسيك بعد أشهر فقط من إعادة إدخال البيسون إليه. وهذه علامة مشجعة على أن إعادة حيوان فُقد يمكن أن تساعد الأراضي المتضررة على التعافي."
+        },
+        "id": {
+          "title": "Ekosistem gurun di Meksiko pulih hanya beberapa bulan setelah bison diperkenalkan kembali",
+          "summary": "Ekosistem gurun di Meksiko mulai pulih hanya beberapa bulan setelah bison diperkenalkan kembali ke sana. Ini pertanda menggembirakan bahwa mengembalikan satwa yang hilang dapat membantu lahan rusak untuk pulih."
+        },
+        "fr": {
+          "title": "L'écosystème désertique du Mexique se rétablit quelques mois après la réintroduction des bisons",
+          "summary": "Un écosystème désertique du Mexique se rétablit à peine quelques mois après la réintroduction de bisons. C'est un signe encourageant : faire revenir un animal disparu peut aider une terre abîmée à se régénérer."
+        },
+        "ur": {
+          "title": "بائسن کی دوبارہ آبادکاری کے چند ماہ بعد میکسیکو کا صحرائی ماحولیاتی نظام بحال ہو رہا ہے",
+          "summary": "میکسیکو میں بائسن کو دوبارہ لانے کے صرف چند ماہ بعد ایک صحرائی ماحولیاتی نظام بحال ہو رہا ہے۔ یہ ایک حوصلہ افزا علامت ہے کہ کسی کھوئے ہوئے جانور کی واپسی تباہ حال زمین کو سنبھلنے میں مدد دے سکتی ہے۔"
+        }
+      }
+    },
+    {
       "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-      "summary": "Swapping regular table salt for a substitute could help millions of people manage their blood pressure. Researchers found that use among US adults fell to just 2.5% by 2020, so a simple benefit is still largely untapped.",
+      "summary": "Researchers found that swapping regular table salt for a substitute could help millions of people control their blood pressure. Yet use among US adults fell to just 2.5% by 2020, so this simple step remains largely untapped.",
       "source": "ScienceDaily",
       "published": "2026-12-27",
       "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
       "translations": {
         "zh": {
-          "title": "几乎没人使用这种出人意料的简单降血压方法",
-          "summary": "用代盐替代普通食盐，可能帮助数百万人控制血压。研究人员发现，到2020年，美国成年人中的使用率已降至仅2.5%，因此这一简单的益处在很大程度上仍未被利用。"
+          "title": "这个出人意料的简单降血压方法，几乎没人使用",
+          "summary": "研究人员发现，用代用盐替换普通食盐，可以帮助数百万人控制血压。然而到2020年，美国成年人的使用率仅降至2.5%，所以这一简单的做法在很大程度上仍未被利用。"
         },
         "bn": {
-          "title": "রক্তচাপ কমানোর এই আশ্চর্যজনক সহজ উপায়টি প্রায় কেউই ব্যবহার করেন না",
-          "summary": "সাধারণ খাবার লবণের বদলে লবণের বিকল্প ব্যবহার করলে লক্ষ লক্ষ মানুষ রক্তচাপ নিয়ন্ত্রণে রাখতে পারেন। গবেষকরা দেখেছেন, ২০২০ সালের মধ্যে যুক্তরাষ্ট্রের প্রাপ্তবয়স্কদের মধ্যে এর ব্যবহার মাত্র ২.৫ শতাংশে নেমে এসেছে, তাই একটি সহজ উপকার এখনও অনেকাংশে কাজে লাগানো হয়নি।"
+          "title": "রক্তচাপ কমানোর এই আশ্চর্য সহজ উপায়টি প্রায় কেউই ব্যবহার করে না",
+          "summary": "গবেষকরা দেখেছেন, সাধারণ খাওয়ার লবণের বদলে বিকল্প লবণ ব্যবহার করলে লক্ষ লক্ষ মানুষ রক্তচাপ নিয়ন্ত্রণে রাখতে পারেন। তবু ২০২০ সালের মধ্যে মার্কিন প্রাপ্তবয়স্কদের মধ্যে এর ব্যবহার মাত্র ২.৫ শতাংশে নেমে এসেছে, তাই এই সহজ পদক্ষেপটি এখনও অনেকাংশে কাজে লাগানো হয়নি।"
         },
         "de": {
           "title": "Kaum jemand nutzt diesen überraschend einfachen Weg, den Blutdruck zu senken",
-          "summary": "Wer normales Speisesalz durch ein Salzersatzprodukt ersetzt, könnte Millionen Menschen helfen, ihren Blutdruck zu kontrollieren. Forschende stellten fest, dass die Nutzung unter Erwachsenen in den USA bis 2020 auf nur 2,5 % gesunken ist, sodass ein einfacher Nutzen weitgehend ungenutzt bleibt."
+          "summary": "Forschende fanden heraus, dass der Ersatz von normalem Speisesalz durch ein Salzersatzprodukt Millionen Menschen helfen könnte, ihren Blutdruck zu kontrollieren. Doch die Nutzung unter US-Erwachsenen sank bis 2020 auf nur 2,5 Prozent, sodass dieser einfache Schritt weitgehend ungenutzt bleibt."
         },
         "hi": {
-          "title": "ब्लड प्रेशर घटाने का यह हैरानी भरा आसान तरीका लगभग कोई नहीं अपनाता",
-          "summary": "आम टेबल सॉल्ट की जगह नमक के विकल्प का इस्तेमाल करने से लाखों लोगों को अपना ब्लड प्रेशर संभालने में मदद मिल सकती है। शोधकर्ताओं ने पाया कि 2020 तक अमेरिकी वयस्कों में इसका उपयोग घटकर सिर्फ़ 2.5% रह गया था, इसलिए एक आसान फ़ायदा अब भी काफ़ी हद तक अनछुआ है।"
+          "title": "रक्तचाप घटाने के इस हैरानी भरे आसान तरीके का उपयोग शायद ही कोई करता है",
+          "summary": "शोधकर्ताओं ने पाया कि सामान्य टेबल सॉल्ट की जगह उसका विकल्प इस्तेमाल करने से लाखों लोगों को अपना रक्तचाप नियंत्रित करने में मदद मिल सकती है। फिर भी 2020 तक अमेरिकी वयस्कों में इसका उपयोग घटकर केवल 2.5% रह गया, इसलिए यह आसान कदम काफ़ी हद तक अनछुआ ही है।"
         },
         "pt": {
-          "title": "Quase ninguém usa esta forma surpreendentemente simples de baixar a pressão arterial",
-          "summary": "Trocar o sal de cozinha comum por um substituto pode ajudar milhões de pessoas a controlar a pressão arterial. Os pesquisadores descobriram que, em 2020, o uso entre adultos nos EUA havia caído para apenas 2,5%, e por isso um benefício simples ainda é, em grande parte, pouco aproveitado."
+          "title": "Quase ninguém usa esta forma surpreendentemente simples de reduzir a pressão arterial",
+          "summary": "Pesquisadores descobriram que trocar o sal de cozinha comum por um substituto poderia ajudar milhões de pessoas a controlar a pressão arterial. Mesmo assim, o uso entre adultos nos EUA caiu para apenas 2,5% em 2020, e esse passo simples continua em grande parte inexplorado."
         },
         "ja": {
-          "title": "血圧を下げる意外なほど簡単な方法を、ほとんど誰も使っていない",
-          "summary": "普通の食卓塩を代替塩に替えることで、何百万人もの人が血圧を管理しやすくなる可能性があります。研究者によると、米国の成人での利用は2020年までにわずか2.5%まで減っており、この手軽な効果はまだほとんど活かされていません。"
+          "title": "血圧を下げる驚くほど簡単なこの方法を、ほとんど誰も使っていない",
+          "summary": "研究者らは、通常の食卓塩を代替品に替えれば、何百万人もの人が血圧を管理しやすくなる可能性があると明らかにしました。ところが米国の成人での利用は2020年までにわずか2.5%に落ち込み、この簡単な一歩はほとんど活用されていません。"
         },
         "es": {
-          "title": "Casi nadie usa esta forma sorprendentemente sencilla de reducir la presión arterial",
-          "summary": "Cambiar la sal de mesa común por un sustituto podría ayudar a millones de personas a controlar su presión arterial. Los investigadores comprobaron que su uso entre los adultos de EE. UU. bajó hasta solo el 2,5 % en 2020, así que un beneficio sencillo sigue sin aprovecharse en gran medida."
+          "title": "Casi nadie usa esta forma sorprendentemente sencilla de bajar la presión arterial",
+          "summary": "Los investigadores descubrieron que sustituir la sal de mesa común por un sustituto podría ayudar a millones de personas a controlar su presión arterial. Sin embargo, su uso entre los adultos de EE. UU. cayó hasta solo el 2,5 % en 2020, así que este sencillo paso sigue estando en gran parte sin aprovechar."
         },
         "ru": {
-          "title": "Почти никто не пользуется этим на удивление простым способом снизить давление",
-          "summary": "Замена обычной поваренной соли заменителем могла бы помочь миллионам людей контролировать артериальное давление. Исследователи выяснили, что к 2020 году им пользовались лишь 2,5 % взрослых в США, так что простая польза по-прежнему в основном не используется."
+          "title": "Почти никто не пользуется этим удивительно простым способом снизить давление",
+          "summary": "Исследователи выяснили, что замена обычной поваренной соли заменителем может помочь миллионам людей контролировать артериальное давление. Однако к 2020 году доля взрослых американцев, которые им пользуются, упала до 2,5 %, так что этот простой шаг по-прежнему почти не используется."
         },
         "it": {
           "title": "Quasi nessuno usa questo modo sorprendentemente semplice per abbassare la pressione",
-          "summary": "Sostituire il normale sale da cucina con un sostituto potrebbe aiutare milioni di persone a tenere sotto controllo la pressione sanguigna. I ricercatori hanno rilevato che l'uso tra gli adulti statunitensi è sceso ad appena il 2,5% nel 2020, quindi un beneficio semplice resta in gran parte inutilizzato."
+          "summary": "I ricercatori hanno scoperto che sostituire il normale sale da cucina con un sostituto potrebbe aiutare milioni di persone a tenere sotto controllo la pressione sanguigna. Eppure il suo uso tra gli adulti statunitensi è sceso a un misero 2,5% entro il 2020, quindi questo semplice passo resta in gran parte inutilizzato."
         },
         "ar": {
-          "title": "قلّة من الناس يستخدمون هذه الطريقة البسيطة بشكل مدهش لخفض ضغط الدم",
-          "summary": "قد يساعد استبدال ملح الطعام العادي ببديل له ملايين الأشخاص على التحكم في ضغط الدم. ووجد الباحثون أن استخدامه بين البالغين في الولايات المتحدة انخفض إلى 2.5٪ فقط بحلول عام 2020، فما زالت فائدة بسيطة غير مستثمرة إلى حد كبير."
+          "title": "بالكاد يستخدم أحد هذه الطريقة البسيطة بشكل مدهش لخفض ضغط الدم",
+          "summary": "وجد باحثون أن استبدال ملح الطعام العادي ببديل عنه قد يساعد millions من الناس على التحكم في ضغط الدم. ومع ذلك انخفض استخدامه بين البالغين في الولايات المتحدة إلى 2.5% فقط بحلول عام 2020، لذا ما زالت هذه الخطوة البسيطة غير مستغلة إلى حد كبير."
         },
         "id": {
-          "title": "Nyaris tak ada yang memakai cara sederhana ini untuk menurunkan tekanan darah",
-          "summary": "Mengganti garam dapur biasa dengan garam pengganti dapat membantu jutaan orang mengendalikan tekanan darah. Para peneliti menemukan bahwa penggunaannya di kalangan orang dewasa AS turun menjadi hanya 2,5% pada 2020, sehingga manfaat yang sederhana ini sebagian besar masih belum dimanfaatkan."
+          "title": "Hampir tak ada yang memakai cara yang sangat sederhana ini untuk menurunkan tekanan darah",
+          "summary": "Para peneliti menemukan bahwa mengganti garam meja biasa dengan garam pengganti dapat membantu jutaan orang mengendalikan tekanan darah mereka. Namun penggunaannya di kalangan orang dewasa AS turun menjadi hanya 2,5 persen pada 2020, sehingga langkah sederhana ini masih sangat jarang dimanfaatkan."
         },
         "fr": {
           "title": "Presque personne n'utilise cette façon étonnamment simple de faire baisser la tension artérielle",
-          "summary": "Remplacer le sel de table ordinaire par un substitut pourrait aider des millions de personnes à maîtriser leur tension artérielle. Des chercheurs ont constaté que son usage chez les adultes américains était tombé à seulement 2,5 % en 2020, si bien qu'un bénéfice simple reste en grande partie inexploité."
+          "summary": "Des chercheurs ont constaté que remplacer le sel de table ordinaire par un substitut pourrait aider des millions de personnes à maîtriser leur tension artérielle. Pourtant, son usage chez les adultes américains n'était plus que de 2,5 % en 2020, si bien que ce geste simple reste largement inexploité."
         },
         "ur": {
-          "title": "بلڈ پریشر کم کرنے کا یہ حیرت انگیز طور پر آسان طریقہ شاید ہی کوئی اپناتا ہے",
-          "summary": "عام نمک کی جگہ نمک کا متبادل استعمال کرنے سے لاکھوں لوگوں کو اپنا بلڈ پریشر قابو میں رکھنے میں مدد مل سکتی ہے۔ محققین نے دیکھا کہ 2020 تک امریکی بالغوں میں اس کا استعمال گھٹ کر صرف 2.5 فیصد رہ گیا تھا، اس لیے ایک آسان فائدہ اب بھی بڑی حد تک استعمال نہیں ہوا۔"
+          "title": "بلڈ پریشر کم کرنے کا یہ حیرت انگیز طور پر آسان طریقہ شاید ہی کوئی استعمال کرتا ہے",
+          "summary": "محققین نے پایا کہ عام کھانے کے نمک کی جگہ متبادل نمک استعمال کرنے سے لاکھوں لوگوں کو اپنا بلڈ پریشر قابو میں رکھنے میں مدد مل سکتی ہے۔ اس کے باوجود 2020 تک امریکی بالغوں میں اس کا استعمال گھٹ کر صرف 2.5 فیصد رہ گیا، اس لیے یہ آسان قدم زیادہ تر بے استعمال ہی ہے۔"
         }
       }
     },
     {
-      "title": "Fungi show low-cost, eco-friendly potential to boost tigernut yields",
-      "summary": "Researchers are exploring fungi as a low-cost, eco-friendly way to help smallholder farmers in West Africa grow more tigernut. The approach targets a deep soil that struggles to hold the nutrients crops need.",
-      "source": "Mongabay",
+      "title": "EU LIFE Program Funding for Nature and Climate Reaches €390 Million Across Europe",
+      "summary": "EU LIFE programme funding for nature and climate has reached €390 million across Europe. The money supports 135 projects working to shield wildlife, lower emissions and expand clean energy.",
+      "source": "Happy Eco News",
       "published": "2026-12-28",
-      "link": "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/",
+      "link": "https://happyeconews.com/eu-life-program-funding-for-nature-and-climate/",
       "translations": {
         "zh": {
-          "title": "真菌显示出低成本、环保的潜力，可提高油莎豆产量",
-          "summary": "研究人员正在探索利用真菌，以低成本、环保的方式帮助西非小农户种出更多油莎豆。这种方法针对的是难以保存作物所需养分的深层土壤。"
+          "title": "欧盟LIFE计划为欧洲自然与气候项目提供的资金达到3.9亿欧元",
+          "summary": "欧盟LIFE计划为自然与气候提供的资金已在整个欧洲达到3.9亿欧元。这笔资金支持135个项目，致力于保护野生动物、减少排放并扩大清洁能源。"
         },
         "bn": {
-          "title": "টাইগারনাটের ফলন বাড়াতে ছত্রাকের কম খরচের, পরিবেশবান্ধব সম্ভাবনা দেখা যাচ্ছে",
-          "summary": "পশ্চিম আফ্রিকার ক্ষুদ্র কৃষকদের আরও বেশি টাইগারনাট ফলাতে সাহায্য করার জন্য গবেষকরা কম খরচের ও পরিবেশবান্ধব উপায় হিসেবে ছত্রাক নিয়ে কাজ করছেন। এই পদ্ধতিটি এমন গভীর মাটিকে লক্ষ্য করে, যেখানে ফসলের প্রয়োজনীয় পুষ্টি ধরে রাখা কঠিন।"
+          "title": "প্রকৃতি ও জলবায়ুর জন্য ইইউ লাইফ কর্মসূচির তহবিল ইউরোপজুড়ে ৩৯ কোটি ইউরোতে পৌঁছেছে",
+          "summary": "প্রকৃতি ও জলবায়ুর জন্য ইইউ লাইফ কর্মসূচির তহবিল ইউরোপজুড়ে ৩৯ কোটি ইউরোতে পৌঁছেছে। এই অর্থ ১৩৫টি প্রকল্পকে সহায়তা করছে, যেগুলো বন্যপ্রাণী রক্ষা, নিঃসরণ কমানো এবং পরিচ্ছন্ন শক্তি বাড়ানোর কাজ করছে।"
         },
         "de": {
-          "title": "Pilze zeigen kostengünstiges, umweltfreundliches Potenzial für höhere Erträge bei Erdmandeln",
-          "summary": "Forschende untersuchen Pilze als kostengünstigen, umweltfreundlichen Weg, um Kleinbauern in Westafrika zu helfen, mehr Erdmandeln anzubauen. Der Ansatz richtet sich auf einen tiefgründigen Boden, der die Nährstoffe, die Nutzpflanzen brauchen, nur schwer halten kann."
+          "title": "Mittel des EU-LIFE-Programms für Natur und Klima erreichen in ganz Europa 390 Millionen Euro",
+          "summary": "Die Mittel des EU-Programms LIFE für Natur und Klima haben in ganz Europa 390 Millionen Euro erreicht. Das Geld unterstützt 135 Projekte, die Wildtiere schützen, Emissionen senken und saubere Energie ausbauen."
         },
         "hi": {
-          "title": "फफूंद से टाइगरनट की पैदावार बढ़ाने की कम लागत वाली, पर्यावरण के अनुकूल संभावना",
-          "summary": "शोधकर्ता फफूंद को एक कम लागत वाले, पर्यावरण के अनुकूल तरीके के रूप में परख रहे हैं, ताकि पश्चिम अफ़्रीका के छोटे किसान ज़्यादा टाइगरनट उगा सकें। यह तरीका उस गहरी मिट्टी पर केंद्रित है जो फ़सलों के लिए ज़रूरी पोषक तत्वों को रोक नहीं पाती।"
+          "title": "प्रकृति और जलवायु के लिए EU LIFE कार्यक्रम की निधि पूरे यूरोप में 39 करोड़ यूरो तक पहुँची",
+          "summary": "प्रकृति और जलवायु के लिए EU LIFE कार्यक्रम की निधि पूरे यूरोप में 39 करोड़ यूरो तक पहुँच गई है। यह धन 135 परियोजनाओं को सहारा देता है, जो वन्यजीवों की रक्षा, उत्सर्जन घटाने और स्वच्छ ऊर्जा बढ़ाने पर काम कर रही हैं।"
         },
         "pt": {
-          "title": "Fungos mostram potencial econômico e ecológico para aumentar a produção de tiger nut",
-          "summary": "Pesquisadores estudam os fungos como uma forma barata e ecológica de ajudar pequenos agricultores da África Ocidental a cultivar mais tiger nut (chufa). A abordagem tem como alvo um solo profundo que tem dificuldade em reter os nutrientes de que as culturas precisam."
-        },
-        "ja": {
-          "title": "菌類がタイガーナッツの収量を上げる低コストで環境にやさしい可能性を示す",
-          "summary": "研究者たちは、西アフリカの小規模農家がより多くのタイガーナッツを育てられるよう、低コストで環境にやさしい方法として菌類を調べています。この方法は、作物に必要な養分を保ちにくい深い土壌を対象としています。"
+          "title": "Financiamento do programa LIFE da UE para natureza e clima chega a 390 milhões de euros em toda a Europa",
+          "summary": "O financiamento do programa LIFE da UE para natureza e clima chegou a 390 milhões de euros em toda a Europa. O dinheiro apoia 135 projetos que trabalham para proteger a vida selvagem, reduzir emissões e ampliar a energia limpa."
         },
         "es": {
-          "title": "Los hongos muestran un potencial económico y ecológico para aumentar la cosecha de chufa",
-          "summary": "Los investigadores estudian los hongos como una forma económica y respetuosa con el medio ambiente de ayudar a los pequeños agricultores de África Occidental a cultivar más chufa. El enfoque se dirige a un suelo profundo que tiene dificultades para retener los nutrientes que necesitan los cultivos."
+          "title": "La financiación del programa LIFE de la UE para la naturaleza y el clima alcanza los 390 millones de euros en toda Europa",
+          "summary": "La financiación del programa LIFE de la UE para la naturaleza y el clima ha alcanzado los 390 millones de euros en toda Europa. El dinero apoya 135 proyectos que trabajan para proteger la fauna, reducir las emisiones y ampliar la energía limpia."
         },
         "ru": {
-          "title": "Грибы могут недорого и экологично повысить урожай чуфы",
-          "summary": "Исследователи изучают грибы как недорогой и экологичный способ помочь мелким фермерам Западной Африки выращивать больше чуфы. Этот подход направлен на глубокую почву, которая плохо удерживает питательные вещества, необходимые культурам."
+          "title": "Финансирование программы ЕС LIFE в поддержку природы и климата достигло 390 миллионов евро по всей Европе",
+          "summary": "Финансирование программы ЕС LIFE в поддержку природы и климата достигло 390 миллионов евро по всей Европе. Эти средства поддерживают 135 проектов, направленных на защиту диких животных, сокращение выбросов и расширение использования чистой энергии."
         },
         "it": {
-          "title": "I funghi mostrano un potenziale economico ed ecologico per aumentare i raccolti di zigolo dolce",
-          "summary": "I ricercatori studiano i funghi come un modo economico ed ecologico per aiutare i piccoli agricoltori dell'Africa occidentale a coltivare più zigolo dolce. L'approccio riguarda un terreno profondo che fatica a trattenere i nutrienti di cui le colture hanno bisogno."
+          "title": "I fondi del programma LIFE dell'UE per natura e clima raggiungono i 390 milioni di euro in tutta Europa",
+          "summary": "I finanziamenti del programma LIFE dell'UE per la natura e il clima hanno raggiunto i 390 milioni di euro in tutta Europa. Il denaro sostiene 135 progetti che lavorano per proteggere la fauna selvatica, ridurre le emissioni e ampliare l'energia pulita."
         },
         "ar": {
-          "title": "الفطريات تُظهر إمكانات منخفضة التكلفة وصديقة للبيئة لزيادة محصول حب العزيز",
-          "summary": "يستكشف الباحثون استخدام الفطريات وسيلةً منخفضة التكلفة وصديقة للبيئة لمساعدة صغار المزارعين في غرب أفريقيا على زراعة المزيد من حب العزيز. ويستهدف هذا النهج تربة عميقة يصعب عليها الاحتفاظ بالعناصر الغذائية التي تحتاجها المحاصيل."
+          "title": "تمويل برنامج LIFE الأوروبي للطبيعة والمناخ يبلغ 390 مليون يورو في أنحاء أوروبا",
+          "summary": "بلغ تمويل برنامج LIFE التابع للاتحاد الأوروبي للطبيعة والمناخ 390 مليون يورو في أنحاء أوروبا. ويدعم المال 135 مشروعاً تعمل على حماية الحياة البرية وخفض الانبعاثات وتوسيع الطاقة النظيفة."
         },
         "id": {
-          "title": "Jamur menunjukkan potensi murah dan ramah lingkungan untuk meningkatkan hasil panen tigernut",
-          "summary": "Para peneliti sedang menjajaki jamur sebagai cara murah dan ramah lingkungan untuk membantu petani kecil di Afrika Barat menanam lebih banyak tigernut. Pendekatan ini menyasar tanah dalam yang sulit menahan unsur hara yang dibutuhkan tanaman."
+          "title": "Dana Program LIFE Uni Eropa untuk Alam dan Iklim Capai 390 Juta Euro di Seluruh Eropa",
+          "summary": "Pendanaan program LIFE Uni Eropa untuk alam dan iklim telah mencapai 390 juta euro di seluruh Eropa. Dana ini mendukung 135 proyek yang bekerja melindungi satwa liar, menurunkan emisi, dan memperluas energi bersih."
         },
         "fr": {
-          "title": "Les champignons offrent un potentiel économique et écologique pour accroître les rendements du souchet comestible",
-          "summary": "Des chercheurs étudient les champignons comme moyen économique et respectueux de l'environnement pour aider les petits exploitants d'Afrique de l'Ouest à produire davantage de souchet comestible. Cette approche vise un sol profond qui peine à retenir les nutriments dont les cultures ont besoin."
+          "title": "Le programme européen LIFE consacre 390 millions d'euros à la nature et au climat en Europe",
+          "summary": "Le financement du programme LIFE de l'UE pour la nature et le climat atteint 390 millions d'euros à travers l'Europe. Cet argent soutient 135 projets qui œuvrent à protéger la faune, réduire les émissions et développer les énergies propres."
         },
         "ur": {
-          "title": "فطر چفا کی پیداوار بڑھانے کے لیے کم لاگت اور ماحول دوست صلاحیت رکھتے ہیں",
-          "summary": "محققین فطر کو ایک کم لاگت اور ماحول دوست طریقے کے طور پر دیکھ رہے ہیں تاکہ مغربی افریقہ کے چھوٹے کسان زیادہ چفا اگا سکیں۔ یہ طریقہ ایک گہری مٹی کو ہدف بناتا ہے جو فصلوں کے لیے درکار غذائی اجزا کو تھامے رکھنے میں مشکل محسوس کرتی ہے۔"
-        }
-      }
-    },
-    {
-      "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
-      "summary": "A review of dozens of earlier studies suggests that moderate amounts of hard cheese are not harmful to the heart. It can fit within a healthy diet, despite worries about calories, saturated fat and sodium.",
-      "source": "Good News Network",
-      "published": "2026-12-26",
-      "link": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
-      "translations": {
-        "zh": {
-          "title": "新研究称，吃硬质奶酪可能对心脏有益",
-          "summary": "一项对数十项早期研究的综述表明，适量食用硬质奶酪不会损害心脏。尽管人们担心热量、饱和脂肪和钠，它仍可以成为健康饮食的一部分。"
-        },
-        "bn": {
-          "title": "নতুন গবেষণা বলছে, শক্ত চিজ খাওয়া হৃদ্‌যন্ত্রের জন্য ভালো হতে পারে",
-          "summary": "কয়েক ডজন আগের গবেষণার পর্যালোচনায় দেখা যাচ্ছে, পরিমিত পরিমাণে শক্ত চিজ খেলে হৃদ্‌যন্ত্রের ক্ষতি হয় না। ক্যালরি, স্যাচুরেটেড ফ্যাট ও সোডিয়াম নিয়ে উদ্বেগ থাকলেও এটি স্বাস্থ্যকর খাদ্যাভ্যাসের মধ্যে থাকতে পারে।"
-        },
-        "de": {
-          "title": "Hartkäse kann gut für das Herz sein, besagt eine neue Studie",
-          "summary": "Eine Auswertung von Dutzenden früheren Studien legt nahe, dass mäßige Mengen Hartkäse dem Herzen nicht schaden. Trotz der Sorgen um Kalorien, gesättigte Fette und Natrium kann er Teil einer gesunden Ernährung sein."
-        },
-        "hi": {
-          "title": "नई स्टडी के अनुसार हार्ड चीज़ खाना दिल के लिए अच्छा हो सकता है",
-          "summary": "पहले के दर्जनों अध्ययनों की समीक्षा बताती है कि हार्ड चीज़ की मध्यम मात्रा दिल के लिए हानिकारक नहीं है। कैलोरी, सैचुरेटेड फ़ैट और सोडियम को लेकर चिंताओं के बावजूद यह संतुलित और सेहतमंद आहार का हिस्सा हो सकती है।"
-        },
-        "pt": {
-          "title": "Comer queijos duros pode fazer bem ao coração, diz novo estudo",
-          "summary": "Uma revisão de dezenas de estudos anteriores sugere que quantidades moderadas de queijo duro não fazem mal ao coração. Ele pode fazer parte de uma alimentação saudável, apesar das preocupações com calorias, gordura saturada e sódio."
+          "title": "یورپ بھر میں فطرت اور موسم کے لیے ای یو لائف پروگرام کی فنڈنگ 39 کروڑ یورو تک پہنچ گئی",
+          "summary": "یورپ بھر میں فطرت اور موسم کے لیے یورپی یونین کے لائف پروگرام کی فنڈنگ 39 کروڑ یورو تک پہنچ گئی ہے۔ یہ رقم 135 منصوبوں کی مدد کرتی ہے جو جنگلی حیات کے تحفظ، اخراج میں کمی اور صاف توانائی کے فروغ کے لیے کام کر رہے ہیں۔"
         },
         "ja": {
-          "title": "ハードチーズを食べることは心臓にgood、新たな研究が示す",
-          "summary": "これまでの数十件の研究を見直した結果、適度な量のハードチーズは心臓に害がないことが示唆されました。カロリーや飽和脂肪、ナトリウムへの心配はあるものの、健康的な食事の中に取り入れられます。"
-        },
-        "es": {
-          "title": "Comer quesos duros puede ser bueno para el corazón, según un nuevo estudio",
-          "summary": "Una revisión de decenas de estudios anteriores sugiere que cantidades moderadas de queso duro no son perjudiciales para el corazón. Puede formar parte de una dieta saludable, a pesar de las preocupaciones por las calorías, las grasas saturadas y el sodio."
-        },
-        "ru": {
-          "title": "Новое исследование: твёрдые сыры могут быть полезны для сердца",
-          "summary": "Обзор десятков предыдущих исследований показывает, что умеренное количество твёрдого сыра не вредит сердцу. Он может входить в здоровый рацион, несмотря на опасения из-за калорий, насыщенных жиров и натрия."
-        },
-        "it": {
-          "title": "Mangiare formaggi a pasta dura può far bene al cuore, secondo un nuovo studio",
-          "summary": "Una revisione di decine di studi precedenti suggerisce che quantità moderate di formaggio a pasta dura non fanno male al cuore. Può rientrare in una dieta sana, nonostante le preoccupazioni per calorie, grassi saturi e sodio."
-        },
-        "ar": {
-          "title": "دراسة جديدة: تناول الأجبان الصلبة قد يكون مفيدًا لقلبك",
-          "summary": "تشير مراجعة لعشرات الدراسات السابقة إلى أن تناول كميات معتدلة من الجبن الصلب لا يضر القلب. ويمكن أن يكون جزءًا من نظام غذائي صحي، على الرغم من المخاوف بشأن السعرات الحرارية والدهون المشبعة والصوديوم."
-        },
-        "id": {
-          "title": "Studi Baru: Makan Keju Keras Bisa Baik untuk Jantung Anda",
-          "summary": "Tinjauan terhadap puluhan studi sebelumnya menunjukkan bahwa keju keras dalam jumlah sedang tidak membahayakan jantung. Keju ini bisa menjadi bagian dari pola makan sehat, meskipun ada kekhawatiran soal kalori, lemak jenuh, dan natrium."
-        },
-        "fr": {
-          "title": "Manger des fromages à pâte dure peut être bon pour le cœur, selon une nouvelle étude",
-          "summary": "Une synthèse de dizaines d'études antérieures suggère que des quantités modérées de fromage à pâte dure ne nuisent pas au cœur. Il peut trouver sa place dans une alimentation saine, malgré les inquiétudes liées aux calories, aux graisses saturées et au sodium."
-        },
-        "ur": {
-          "title": "نئی تحقیق کے مطابق سخت پنیر کھانا دل کے لیے اچھا ہو سکتا ہے",
-          "summary": "درجنوں پچھلی تحقیقات کے جائزے سے معلوم ہوتا ہے کہ سخت پنیر کی معتدل مقدار دل کے لیے نقصان دہ نہیں ہے۔ کیلوریز، سیر شدہ چکنائی اور سوڈیم کے خدشات کے باوجود یہ صحت بخش غذا کا حصہ بن سکتا ہے۔"
+          "title": "EUのLIFEプログラム、自然と気候への資金が欧州全体で390百万ユーロに",
+          "summary": "自然と気候のためのEUのLIFEプログラムの資金が、欧州全体で390百万ユーロに達しました。この資金は、野生生物の保護、排出量の削減、クリーンエネルギーの拡大に取り組む135件のプロジェクトを支えています。"
         }
       }
     },
     {
       "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
-      "summary": "Scientists followed dozens of likely pregnant scalloped hammerhead sharks across the eastern tropical Pacific Ocean and charted where they travel. The results also point to places where the sharks lack protection, which could help guide conservation.",
+      "summary": "A new study followed dozens of scalloped hammerhead sharks that were probably pregnant, charting their travel routes across the eastern tropical Pacific. It also found places along those routes where ocean protection is missing, which could help guide better safeguards.",
       "source": "Mongabay",
       "published": "2026-12-28",
       "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
       "translations": {
         "zh": {
           "title": "追踪怀孕的锤头鲨，揭示迁徙路线以及海洋保护的空白",
-          "summary": "科学家追踪了东热带太平洋中数十条可能怀孕的路氏双髻鲨，并绘制出它们的活动区域。研究结果还指出了这些鲨鱼缺乏保护的地方，这有助于指导保护工作。"
+          "summary": "一项新研究追踪了几十条可能怀有身孕的路氏双髻鲨，绘出了它们穿越东热带太平洋的行进路线。研究还发现，这些路线上存在缺少海洋保护的地方，这有助于指引更好的保护措施。"
         },
         "bn": {
-          "title": "গর্ভবতী হ্যামারহেড হাঙরের গতিবিধি অনুসরণ করে মিলল তাদের চলাচলের পথ ও সাগর সুরক্ষার ফাঁক",
-          "summary": "বিজ্ঞানীরা পূর্ব ক্রান্তীয় প্রশান্ত মহাসাগরে সম্ভবত গর্ভবতী কয়েক ডজন স্ক্যালপড হ্যামারহেড হাঙরের গতিবিধি অনুসরণ করে তারা কোথায় যায় তা মানচিত্রে এঁকেছেন। ফলাফলে এমন কিছু জায়গাও চিহ্নিত হয়েছে যেখানে হাঙরগুলো সুরক্ষা পায় না, যা সংরক্ষণের কাজে দিকনির্দেশনা দিতে পারে।"
+          "title": "গর্ভবতী হ্যামারহেড হাঙরের গতিবিধি অনুসরণ করে মিলল চলাচলের পথ—এবং সাগর সুরক্ষার ফাঁক",
+          "summary": "একটি নতুন গবেষণায় সম্ভবত গর্ভবতী কয়েক ডজন স্ক্যালপড হ্যামারহেড হাঙরের গতিবিধি অনুসরণ করে পূর্ব ক্রান্তীয় প্রশান্ত মহাসাগরজুড়ে তাদের চলাচলের পথ চিহ্নিত করা হয়েছে। গবেষণায় সেই পথের কিছু জায়গাও পাওয়া গেছে যেখানে সাগর সুরক্ষা নেই, যা আরও ভালো সুরক্ষা ব্যবস্থা গড়তে সাহায্য করতে পারে।"
         },
         "de": {
-          "title": "Die Verfolgung trächtiger Hammerhaie zeigt Wanderrouten und Lücken im Schutz der Meere",
-          "summary": "Wissenschaftlerinnen und Wissenschaftler verfolgten Dutzende wahrscheinlich trächtige Bogenstirn-Hammerhaie durch den östlichen tropischen Pazifik und zeichneten auf, wohin sie wandern. Die Ergebnisse weisen außerdem auf Orte hin, an denen die Haie ungeschützt sind, was bei der Planung von Schutzmaßnahmen helfen könnte."
+          "title": "Die Verfolgung trächtiger Hammerhaie zeigt Wanderrouten – und Lücken im Schutz der Meere",
+          "summary": "Eine neue Studie verfolgte Dutzende Bogenstirn-Hammerhaie, die wahrscheinlich trächtig waren, und zeichnete ihre Wanderrouten durch den östlichen tropischen Pazifik auf. Sie fand außerdem Stellen entlang dieser Routen, an denen Meeresschutz fehlt, was helfen könnte, bessere Schutzmaßnahmen zu planen."
         },
         "hi": {
-          "title": "गर्भवती हैमरहेड शार्क पर नज़र से प्रवासी मार्गों का पता चला, साथ ही समुद्री सुरक्षा की कमियाँ भी सामने आईं",
-          "summary": "वैज्ञानिकों ने पूर्वी उष्णकटिबंधीय प्रशांत महासागर में संभवतः गर्भवती दर्जनों स्कैलप्ड हैमरहेड शार्क का पीछा किया और उनके सफ़र का नक्शा बनाया। नतीजे उन जगहों की ओर भी इशारा करते हैं जहाँ शार्क सुरक्षित नहीं हैं, जिससे संरक्षण की दिशा तय करने में मदद मिल सकती है।"
+          "title": "गर्भवती हैमरहेड शार्क की ट्रैकिंग से प्रवास मार्गों और समुद्री संरक्षण की कमियों का पता चला",
+          "summary": "एक नए अध्ययन में संभवतः गर्भवती दर्जनों स्कैलप्ड हैमरहेड शार्क का पीछा किया गया और पूर्वी उष्णकटिबंधीय प्रशांत में उनके यात्रा मार्गों का नक्शा बनाया गया। इसमें उन मार्गों पर ऐसी जगहें भी मिलीं जहाँ समुद्री संरक्षण नहीं है, जिससे बेहतर सुरक्षा के उपाय तय करने में मदद मिल सकती है।"
         },
         "pt": {
-          "title": "Rastrear tubarões-martelo grávidas revela rotas de migração e lacunas na proteção dos oceanos",
-          "summary": "Cientistas acompanharam dezenas de tubarões-martelo-recortados provavelmente grávidas pelo Pacífico tropical oriental e mapearam por onde elas viajam. Os resultados também apontam locais onde os tubarões não têm proteção, o que pode ajudar a orientar a conservação."
+          "title": "Rastrear tubarões-martelo grávidas revela rotas de migração e lacunas na proteção do oceano",
+          "summary": "Um novo estudo acompanhou dezenas de tubarões-martelo-recortados que provavelmente estavam grávidas, mapeando suas rotas de viagem pelo Pacífico tropical oriental. O estudo também encontrou, ao longo dessas rotas, locais sem proteção oceânica, o que pode ajudar a orientar melhores medidas de proteção."
         },
         "ja": {
-          "title": "妊娠中とみられるシュモクザメの追跡で回遊ルートと海洋保護の空白が明らかに",
-          "summary": "科学者たちは、東部熱帯太平洋で妊娠しているとみられるアカシュモクザメ数十匹を追跡し、その移動先を地図にまとめました。結果は、サメが保護されていない場所も示しており、保全の方針づくりに役立つ可能性があります。"
+          "title": "妊娠中とみられるシュモクザメの追跡で、回遊ルートと海洋保護の空白が明らかに",
+          "summary": "新しい研究では、妊娠していたとみられる数十匹のアカシュモクザメを追跡し、東部熱帯太平洋にわたる移動ルートを描き出しました。また、そのルート沿いに海洋保護が欠けている場所も見つかり、より良い保護策の検討に役立つ可能性があります。"
         },
         "es": {
-          "title": "Rastrear tiburones martillo preñados revela rutas migratorias y vacíos en la protección del océano",
-          "summary": "Los científicos siguieron a decenas de tiburones martillo común probablemente preñados por el Pacífico tropical oriental y trazaron por dónde viajan. Los resultados también señalan lugares donde los tiburones carecen de protección, lo que podría ayudar a orientar la conservación."
+          "title": "El seguimiento de tiburones martillo preñados revela rutas migratorias y lagunas en la protección del océano",
+          "summary": "Un nuevo estudio siguió a decenas de tiburones martillo común que probablemente estaban preñados y trazó sus rutas de viaje por el Pacífico tropical oriental. También encontró lugares a lo largo de esas rutas donde falta protección oceánica, algo que podría ayudar a orientar mejores medidas de protección."
         },
         "ru": {
-          "title": "Отслеживание беременных рыб-молотов раскрыло маршруты миграции и пробелы в защите океана",
-          "summary": "Учёные проследили за десятками, вероятно, беременных обыкновенных молот-рыб в восточной тропической части Тихого океана и составили карту их путей. Результаты также указывают на места, где акулы не защищены, что может помочь в планировании охраны природы."
+          "title": "Слежение за беременными акулами-молотами раскрывает маршруты миграции и пробелы в защите океана",
+          "summary": "Новое исследование отследило десятки, вероятно, беременных зубчатых молотоголовых акул и составило карту их маршрутов в восточной тропической части Тихого океана. Оно также выявило места на этих маршрутах, где океан остаётся без защиты, что может помочь выработать более надёжные меры охраны."
         },
         "it": {
-          "title": "Seguire gli squali martello gravidi rivela le rotte migratorie e le lacune nella protezione degli oceani",
-          "summary": "Gli scienziati hanno seguito decine di squali martello smerlato probabilmente gravidi attraverso il Pacifico tropicale orientale e hanno tracciato i loro spostamenti. I risultati indicano anche i luoghi in cui gli squali non sono protetti, il che potrebbe aiutare a orientare la conservazione."
+          "title": "Il tracciamento di squali martello gravidi rivela le rotte migratorie e le lacune nella protezione degli oceani",
+          "summary": "Un nuovo studio ha seguito decine di squali martello smerlati probabilmente gravidi, tracciando le loro rotte di viaggio nel Pacifico tropicale orientale. Ha inoltre individuato lungo quelle rotte dei punti in cui manca la protezione degli oceani, un dato che potrebbe aiutare a orientare tutele migliori."
         },
         "ar": {
-          "title": "تتبّع أسماك القرش المطرقة الحوامل يكشف مسارات هجرتها، وثغرات في حماية المحيط",
-          "summary": "تتبّع العلماء عشرات من أسماك القرش المطرقة المسننة التي يُرجّح أنها حوامل عبر شرق المحيط الهادئ الاستوائي، ورسموا خريطة لأماكن تنقلها. كما تشير النتائج إلى أماكن تفتقر فيها هذه الأسماك إلى الحماية، مما قد يساعد في توجيه جهود الحفاظ عليها."
+          "title": "تتبّع أسماك القرش المطرقة الحوامل يكشف مسارات الهجرة، وثغرات في حماية المحيط",
+          "summary": "تابعت دراسة جديدة العشرات من أسماك القرش المطرقة المحدبة التي كانت حاملاً على الأرجح، ورسمت مسارات تنقلها عبر شرق المحيط الهادئ الاستوائي. ووجدت أيضاً أماكن على هذه المسارات تفتقر إلى حماية المحيط، مما قد يساعد في توجيه حماية أفضل."
         },
         "id": {
-          "title": "Pelacakan hiu martil yang sedang hamil ungkap rute migrasi dan celah perlindungan laut",
-          "summary": "Para ilmuwan mengikuti puluhan hiu martil scalloped yang diduga sedang hamil di Samudra Pasifik tropis bagian timur dan memetakan jalur perjalanan mereka. Hasilnya juga menunjukkan tempat-tempat yang belum melindungi hiu tersebut, sehingga dapat membantu mengarahkan upaya konservasi."
+          "title": "Melacak hiu martil hamil mengungkap rute migrasi dan celah perlindungan laut",
+          "summary": "Sebuah studi baru mengikuti puluhan hiu martil bergerigi yang kemungkinan sedang hamil, dan memetakan rute perjalanan mereka di Pasifik tropis bagian timur. Studi itu juga menemukan tempat-tempat di sepanjang rute tersebut yang belum memiliki perlindungan laut, yang dapat membantu mengarahkan perlindungan yang lebih baik."
         },
         "fr": {
-          "title": "Le suivi de requins marteaux gestantes révèle leurs routes migratoires et les lacunes de la protection des océans",
-          "summary": "Des scientifiques ont suivi des dizaines de requins marteaux halicornes probablement gestantes à travers l'est de l'océan Pacifique tropical et ont cartographié leurs déplacements. Les résultats indiquent aussi des endroits où les requins ne sont pas protégés, ce qui pourrait aider à orienter les efforts de conservation."
+          "title": "Le suivi de requins-marteaux gestantes révèle des routes migratoires et des lacunes dans la protection des océans",
+          "summary": "Une nouvelle étude a suivi des dizaines de requins-marteaux halicornes probablement gestantes et a retracé leurs trajets dans le Pacifique tropical oriental. Elle a aussi repéré, le long de ces routes, des endroits où la protection des océans fait défaut, ce qui pourrait aider à mieux orienter les mesures de protection."
         },
         "ur": {
-          "title": "حاملہ ہیمر ہیڈ شارکس کی نگرانی سے ان کے ہجرت کے راستے اور سمندری تحفظ کی کمیاں سامنے آ گئیں",
-          "summary": "سائنس دانوں نے مشرقی استوائی بحرالکاہل میں غالباً حاملہ درجنوں اسکالپڈ ہیمر ہیڈ شارکس کا پیچھا کیا اور ان کے سفر کا نقشہ بنایا۔ نتائج ان جگہوں کی بھی نشاندہی کرتے ہیں جہاں شارکس کو تحفظ حاصل نہیں، جس سے تحفظ کی کوششوں کی رہنمائی میں مدد مل سکتی ہے۔"
-        }
-      }
-    },
-    {
-      "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-      "summary": "Archaeologists in Northern Greece have uncovered a mosaic floor made of thousands of tiny pebbles, built 2,500-years ago. It lies in Mieza, in a royal school where Aristotle taught the young Alexander the Great.",
-      "source": "Good News Network",
-      "published": "2026-12-27",
-      "link": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
-      "translations": {
-        "zh": {
-          "title": "希腊人发现亚里士多德授课大厅中的古代马赛克地板，由数千颗卵石铺成",
-          "summary": "希腊北部的考古学家发现了一处由数千颗小卵石铺成的马赛克地板，建于2500年前。它位于米耶扎的一所皇家学校，亚里士多德曾在那里教导年轻的亚历山大大帝。"
-        },
-        "bn": {
-          "title": "অ্যারিস্টটলের পড়ানোর হলে গ্রিকরা খুঁজে পেলেন হাজার হাজার নুড়িপাথরে তৈরি প্রাচীন মোজাইক মেঝে",
-          "summary": "উত্তর গ্রিসের প্রত্নতত্ত্ববিদরা হাজার হাজার ছোট নুড়িপাথরে তৈরি একটি মোজাইক মেঝে আবিষ্কার করেছেন, যা ২,৫০০ বছর আগে নির্মিত। এটি মিয়েজায় একটি রাজকীয় বিদ্যালয়ে অবস্থিত, যেখানে অ্যারিস্টটল তরুণ আলেকজান্ডার দ্য গ্রেটকে পড়াতেন।"
-        },
-        "de": {
-          "title": "Griechen entdecken in der Halle, in der Aristoteles lehrte, einen antiken Mosaikboden aus Tausenden Kieselsteinen",
-          "summary": "Archäologen in Nordgriechenland haben einen Mosaikboden aus Tausenden winziger Kieselsteine freigelegt, der vor 2.500 Jahren angelegt wurde. Er befindet sich in Mieza, in einer königlichen Schule, in der Aristoteles den jungen Alexander den Großen unterrichtete."
-        },
-        "hi": {
-          "title": "यूनानी पुरातत्वविदों को उस हॉल में प्राचीन मोज़ेक फ़र्श मिला जहाँ अरस्तू पढ़ाते थे, हज़ारों कंकड़ों से बना",
-          "summary": "उत्तरी यूनान के पुरातत्वविदों को हज़ारों छोटे कंकड़ों से बना एक मोज़ेक फ़र्श मिला है, जो 2,500 साल पहले बनाया गया था। यह मिएज़ा में एक शाही विद्यालय में है, जहाँ अरस्तू ने युवा सिकंदर महान को पढ़ाया था।"
-        },
-        "pt": {
-          "title": "Gregos descobrem piso de mosaico antigo, feito de milhares de seixos, em salão onde Aristóteles ensinava",
-          "summary": "Arqueólogos do norte da Grécia descobriram um piso de mosaico feito de milhares de pequenos seixos, construído há 2.500 anos. Ele fica em Mieza, numa escola real onde Aristóteles ensinou o jovem Alexandre, o Grande."
-        },
-        "ja": {
-          "title": "アリストテレスが教えた広間で、数千の小石による古代のモザイク床をギリシャで発見",
-          "summary": "ギリシャ北部の考古学者たちが、2500年前に作られた、数千の小さな小石でできたモザイクの床を発見しました。場所はミエザにある王立の学び舎で、アリストテレスが若きアレクサンドロス大王を教えた所です。"
-        },
-        "es": {
-          "title": "En Grecia descubren un antiguo mosaico de miles de guijarros en el salón donde enseñó Aristóteles",
-          "summary": "Arqueólogos del norte de Grecia han descubierto un suelo de mosaico hecho con miles de pequeños guijarros, construido hace 2500 años. Se encuentra en Mieza, en una escuela real donde Aristóteles enseñó al joven Alejandro Magno."
-        },
-        "ru": {
-          "title": "В Греции обнаружили древний мозаичный пол из тысяч галек в зале, где преподавал Аристотель",
-          "summary": "Археологи на севере Греции обнаружили мозаичный пол из тысяч мелких галек, созданный 2500 лет назад. Он находится в Миезе, в царской школе, где Аристотель обучал юного Александра Македонского."
-        },
-        "it": {
-          "title": "In Grecia scoperto un antico mosaico di migliaia di ciottoli nella sala dove insegnava Aristotele",
-          "summary": "Archeologi della Grecia settentrionale hanno scoperto un pavimento a mosaico fatto di migliaia di minuscoli ciottoli, costruito 2500 anni fa. Si trova a Mieza, in una scuola reale dove Aristotele insegnò al giovane Alessandro Magno."
-        },
-        "ar": {
-          "title": "اليونانيون يكتشفون أرضية فسيفساء قديمة في قاعة كان يدرّس فيها أرسطو، مصنوعة من آلاف الحصى",
-          "summary": "اكتشف علماء آثار في شمال اليونان أرضية فسيفساء مصنوعة من آلاف الحصى الصغيرة، بُنيت قبل 2500 عام. وتقع في مييزا، داخل مدرسة ملكية كان أرسطو يعلّم فيها الإسكندر الأكبر وهو شاب."
-        },
-        "id": {
-          "title": "Warga Yunani Temukan Lantai Mosaik Kuno di Aula Tempat Aristoteles Mengajar, Tersusun dari Ribuan Kerikil",
-          "summary": "Para arkeolog di Yunani Utara menemukan lantai mosaik yang tersusun dari ribuan kerikil kecil, dibangun 2.500 tahun lalu. Lantai itu berada di Mieza, di sebuah sekolah kerajaan tempat Aristoteles mengajar Aleksander Agung yang masih muda."
-        },
-        "fr": {
-          "title": "Des archéologues grecs découvrent un ancien sol en mosaïque, fait de milliers de galets, dans la salle où Aristote enseignait",
-          "summary": "Des archéologues du nord de la Grèce ont mis au jour un sol en mosaïque composé de milliers de minuscules galets, réalisé il y a 2 500 ans. Il se trouve à Mieza, dans une école royale où Aristote enseignait au jeune Alexandre le Grand."
-        },
-        "ur": {
-          "title": "یونانی ماہرین نے اس ہال میں قدیم موزیک فرش دریافت کر لیا جہاں ارسطو پڑھاتے تھے، جو ہزاروں کنکریوں سے بنا ہے",
-          "summary": "شمالی یونان کے ماہرینِ آثارِ قدیمہ نے ہزاروں چھوٹی کنکریوں سے بنا ایک موزیک فرش دریافت کیا ہے، جو 2,500 سال پہلے تعمیر کیا گیا تھا۔ یہ میزا میں ایک شاہی مدرسے میں واقع ہے، جہاں ارسطو نوجوان سکندرِ اعظم کو پڑھاتے تھے۔"
-        }
-      }
-    },
-    {
-      "title": "The Moon may be hiding 100 million years of exploding stars",
-      "summary": "Researchers at the University of Hawai‘i built a mathematical model showing how meteorite impacts mix and bury stardust from distant supernovas on the Moon. It matched samples from the Apollo missions, hinting at a record reaching back 100 million years or more.",
-      "source": "ScienceDaily",
-      "published": "2026-12-27",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
-      "translations": {
-        "zh": {
-          "title": "月球上可能藏有1亿年的超新星爆发记录",
-          "summary": "夏威夷大学的研究人员建立了一个数学模型，展示陨石撞击如何在月球上混合并掩埋来自遥远超新星的星尘。该模型与阿波罗任务采集的样本相吻合，暗示月球上可能保存着可追溯到1亿年或更久以前的记录。"
-        },
-        "bn": {
-          "title": "চাঁদ হয়তো ১০ কোটি বছরের বিস্ফোরিত তারার ইতিহাস লুকিয়ে রেখেছে",
-          "summary": "হাওয়াই বিশ্ববিদ্যালয়ের গবেষকরা একটি গাণিতিক মডেল তৈরি করেছেন, যা দেখায় উল্কাপিণ্ডের আঘাত কীভাবে চাঁদে দূরের সুপারনোভার নক্ষত্রধূলিকে মিশিয়ে ও চাপা দিয়ে দেয়। এটি অ্যাপোলো অভিযানের নমুনার সঙ্গে মিলে গেছে, যা ১০ কোটি বছর বা তারও বেশি সময় পেছনে বিস্তৃত একটি নথির ইঙ্গিত দেয়।"
-        },
-        "de": {
-          "title": "Der Mond birgt womöglich 100 Millionen Jahre explodierender Sterne",
-          "summary": "Forschende der University of Hawaiʻi entwickelten ein mathematisches Modell, das zeigt, wie Meteoriteneinschläge auf dem Mond Sternenstaub ferner Supernovae vermischen und vergraben. Es stimmte mit Proben der Apollo-Missionen überein und deutet auf ein Archiv hin, das 100 Millionen Jahre oder mehr zurückreicht."
-        },
-        "hi": {
-          "title": "चंद्रमा शायद 10 करोड़ साल के तारों के विस्फोटों को छिपाए हुए है",
-          "summary": "हवाई विश्वविद्यालय के शोधकर्ताओं ने एक गणितीय मॉडल बनाया, जो दिखाता है कि उल्कापिंडों की टक्करें चंद्रमा पर दूर के सुपरनोवा की तारा-धूल को कैसे मिलाती और दबा देती हैं। यह अपोलो अभियानों के नमूनों से मेल खाता है, जो 10 करोड़ साल या उससे भी पुराने रिकॉर्ड का संकेत देता है।"
-        },
-        "pt": {
-          "title": "A Lua pode estar guardando 100 milhões de anos de estrelas que explodiram",
-          "summary": "Pesquisadores da Universidade do Havaí criaram um modelo matemático que mostra como impactos de meteoritos misturam e enterram na Lua a poeira estelar de supernovas distantes. O modelo coincidiu com amostras das missões Apollo, sugerindo um registro que remonta a 100 milhões de anos ou mais."
-        },
-        "ja": {
-          "title": "月には1億年分の星の爆発が隠れているかもしれない",
-          "summary": "ハワイ大学の研究者たちは、隕石の衝突が遠くの超新星の星くずを月面でどのように混ぜ、埋めていくかを示す数理モデルを作りました。このモデルはアポロ計画の試料と一致し、1億年以上前にさかのぼる記録があることを示唆しています。"
-        },
-        "es": {
-          "title": "La Luna podría esconder 100 millones de años de estrellas en explosión",
-          "summary": "Investigadores de la Universidad de Hawái crearon un modelo matemático que muestra cómo los impactos de meteoritos mezclan y entierran en la Luna el polvo estelar de supernovas lejanas. Coincidió con muestras de las misiones Apolo, lo que sugiere un registro que se remonta a 100 millones de años o más."
-        },
-        "ru": {
-          "title": "Луна может хранить следы взрывов звёзд за 100 миллионов лет",
-          "summary": "Исследователи из Гавайского университета построили математическую модель, показывающую, как падения метеоритов перемешивают и погребают на Луне звёздную пыль далёких сверхновых. Модель совпала с образцами миссий «Аполлон», что намекает на летопись, уходящую на 100 миллионов лет или больше."
-        },
-        "it": {
-          "title": "La Luna potrebbe nascondere 100 milioni di anni di stelle esplose",
-          "summary": "I ricercatori dell'Università delle Hawaii hanno creato un modello matematico che mostra come gli impatti di meteoriti mescolino e seppelliscano sulla Luna la polvere di stelle di supernove lontane. Il modello ha coinciso con i campioni delle missioni Apollo, suggerendo una testimonianza che risale a 100 milioni di anni fa o più."
-        },
-        "ar": {
-          "title": "قد يخفي القمر 100 مليون سنة من انفجارات النجوم",
-          "summary": "بنى باحثون في جامعة هاواي نموذجًا رياضيًا يوضح كيف تخلط ارتطامات النيازك غبار النجوم القادم من المستعرات العظمى البعيدة على القمر وتدفنه. وقد طابق النموذج عينات من بعثات أبولو، مما يوحي بسجل يمتد إلى 100 مليون سنة أو أكثر."
-        },
-        "id": {
-          "title": "Bulan mungkin menyimpan jejak 100 juta tahun ledakan bintang",
-          "summary": "Para peneliti di Universitas Hawai‘i membuat model matematika yang menunjukkan bagaimana tumbukan meteorit mengaduk dan mengubur debu bintang dari supernova yang jauh di Bulan. Model itu cocok dengan sampel dari misi Apollo, yang mengisyaratkan adanya catatan yang menjangkau 100 juta tahun atau lebih."
-        },
-        "fr": {
-          "title": "La Lune pourrait cacher 100 millions d'années d'étoiles en explosion",
-          "summary": "Des chercheurs de l'université d'Hawaï ont conçu un modèle mathématique montrant comment les impacts de météorites mélangent et enfouissent sur la Lune la poussière d'étoiles issue de supernovæ lointaines. Il correspondait aux échantillons des missions Apollo, ce qui laisse entrevoir un registre remontant à 100 millions d'années ou plus."
-        },
-        "ur": {
-          "title": "چاند شاید پھٹتے ستاروں کے 10 کروڑ سال چھپائے ہوئے ہو",
-          "summary": "یونیورسٹی آف ہوائی کے محققین نے ایک ریاضیاتی ماڈل بنایا جو دکھاتا ہے کہ شہابیوں کے ٹکراؤ چاند پر دور دراز سپرنووا کی ستارہ گرد کو کس طرح ملاتے اور دباتے ہیں۔ یہ ماڈل اپولو مشنوں کے نمونوں سے مطابقت رکھتا تھا، جو 10 کروڑ سال یا اس سے بھی پرانے ریکارڈ کی طرف اشارہ کرتا ہے۔"
+          "title": "حاملہ ہیمرہیڈ شارکس کا سراغ ہجرت کے راستے اور سمندری تحفظ کی خامیاں ظاہر کرتا ہے",
+          "summary": "ایک نئی تحقیق میں درجنوں اسکالپڈ ہیمرہیڈ شارکس کا پیچھا کیا گیا جو غالباً حاملہ تھیں، اور مشرقی اشنکٹبندیی بحرالکاہل میں ان کے سفری راستوں کا نقشہ بنایا گیا۔ اس میں ان راستوں پر ایسی جگہیں بھی ملیں جہاں سمندری تحفظ موجود نہیں، جو بہتر حفاظتی اقدامات کی رہنمائی میں مدد دے سکتا ہے۔"
         }
       }
     }
