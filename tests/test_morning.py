@@ -141,11 +141,15 @@ class Candidates(unittest.TestCase):
         cands, _, stats = m.select_candidates([short], history, [], NOW)
         self.assertEqual(cands, [])
 
-    def test_widens_to_48_hours(self):
+    def test_looks_further_back_on_quiet_days(self):
         articles = [article(HEADLINES[i], f"https://example.org/{i}", 30 + i) for i in range(3)]
-        cands, window, _ = m.select_candidates(articles, [], [], NOW)
-        self.assertEqual(window, 48)
-        self.assertEqual(len(cands), 3)
+        articles.append(article(HEADLINES[5], "https://example.org/old", 80))
+        articles.append(article(HEADLINES[6], "https://example.org/too-old", 120))
+        with mock.patch.object(m, "MIN_CANDIDATES", 3):  # enough after 48 hours
+            cands, window, _ = m.select_candidates(articles, [], [], NOW)
+        self.assertEqual((window, len(cands)), (48, 3))
+        cands, window, stats = m.select_candidates(articles, [], [], NOW)  # never enough: 4 days
+        self.assertEqual((window, len(cands), stats["too_old"]), (96, 4, 1))
 
     def test_per_feed_cap(self):
         articles = [article(HEADLINES[i], f"https://example.org/{i}", 1 + i / 10) for i in range(12)]
@@ -275,21 +279,51 @@ class AskingClaude(unittest.TestCase):
         return {"stories": [{"id": i, "summary": s, "reason": "Good."} for i, s in pairs],
                 "left_out": [], "none_reason": ""}
 
-    def test_no_second_call_when_most_stories_pass(self):
-        bad = GOOD_SUMMARY + " Nature is healing."
-        m.run_claude = fake_claude(self.answer(("c01", GOOD_SUMMARY), ("c02", SUMMARY_2), ("c03", bad)))
+    def test_one_call_when_every_story_passes(self):
+        m.run_claude = fake_claude(self.answer(("c01", GOOD_SUMMARY), ("c02", SUMMARY_2)))
         best = m.ask_for_stories("system", "user", self.cands)
         self.assertEqual(len(m.run_claude.calls), 1)
         self.assertEqual([s["id"] for s in best["passed"]], ["c01", "c02"])
 
-    def test_asks_again_when_most_stories_fail(self):
+    def test_failing_summary_is_fixed_not_dropped(self):
         bad = GOOD_SUMMARY + " Nature is healing."
-        m.run_claude = fake_claude(self.answer(("c01", bad), ("c02", bad), ("c03", SUMMARY_2)),
-                                   self.answer(("c01", GOOD_SUMMARY), ("c02", SUMMARY_2)))
+        m.run_claude = fake_claude(
+            self.answer(("c01", GOOD_SUMMARY), ("c02", bad), ("c03", SUMMARY_2)),
+            # The fix rewrites c02, but breaks c01 and adds a new story: both are ignored.
+            self.answer(("c01", bad), ("c02", SUMMARY_2), ("c03", bad), ("c04", GOOD_SUMMARY)))
         best = m.ask_for_stories("system", "user", self.cands)
         self.assertEqual(len(m.run_claude.calls), 2)
         self.assertIn("It had these problems", m.run_claude.calls[1])
-        self.assertEqual([s["id"] for s in best["passed"]], ["c01", "c02"])
+        self.assertIn("same stories in the same order", m.run_claude.calls[1])
+        self.assertEqual([(s["id"], s["summary"]) for s in best["passed"]],
+                         [("c01", GOOD_SUMMARY), ("c02", SUMMARY_2), ("c03", SUMMARY_2)])
+        self.assertEqual(best["problems"], [])
+        self.assertEqual(m.check_answer(best["answer"], self.cands)[1], best["passed"])  # apply agrees
+
+    def test_story_that_still_fails_is_left_out(self):
+        bad = GOOD_SUMMARY + " Nature is healing."
+        m.run_claude = fake_claude(self.answer(("c01", GOOD_SUMMARY), ("c02", bad)),
+                                   self.answer(("c01", GOOD_SUMMARY), ("c02", bad)))
+        best = m.ask_for_stories("system", "user", self.cands)
+        self.assertEqual(len(m.run_claude.calls), 2)
+        self.assertEqual([s["id"] for s in best["passed"]], ["c01"])
+
+    def test_broken_answer_is_asked_again_freely(self):
+        m.run_claude = fake_claude({"oops": True}, self.answer(("c02", SUMMARY_2)))
+        best = m.ask_for_stories("system", "user", self.cands)
+        self.assertEqual([s["id"] for s in best["passed"]], ["c02"])
+
+
+class Prompts(unittest.TestCase):
+    def test_recent_stories_leave_out_todays_own(self):
+        state = {"story_date": "2026-12-28", "window_hours": 24, "candidates": [CANDIDATE]}
+        history = [{"date": "2026-12-28", "title": "Being replaced today"},
+                   {"date": "2026-12-27", "title": "Shown yesterday"},
+                   {"date": "2026-12-20", "title": "Shown long ago"}]
+        _, user = m.build_prompts(state, history)
+        self.assertIn("Shown yesterday", user)
+        self.assertNotIn("Being replaced today", user)
+        self.assertNotIn("Shown long ago", user)
 
 
 class Safety(unittest.TestCase):
@@ -327,7 +361,7 @@ class StoryFile(unittest.TestCase):
 class RepositoryFiles(unittest.TestCase):
     def test_config_files_load(self):
         feeds = m.load_feeds()
-        self.assertTrue(5 <= len(feeds) <= 10, "keep between 5 and 10 feeds switched on")
+        self.assertTrue(5 <= len(feeds) <= 20, "keep between 5 and 20 feeds switched on")
         self.assertTrue(m.RULES_FILE.read_text(encoding="utf-8").strip())
         self.assertIsInstance(m.load_skip_words(), list)
 

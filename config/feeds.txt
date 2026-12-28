@@ -3,7 +3,7 @@
 # One feed per line, written as:   Name | feed address
 #   - The name is shown on the website as the source.
 #   - To switch a feed off, put a # at the start of its line.
-#   - 5 to 10 feeds is plenty.
+#   - More feeds give Claude more stories to choose from (5 to 20 are allowed).
 #   - To try the list:  python3 scripts/morning.py test-feeds
 #
 # About reuse (checked 23 December 2026): the site shows only each article's
@@ -35,16 +35,40 @@ YES! Magazine | https://www.yesmagazine.org/feed
 
 # Science news. Its terms encourage using the feed on other sites, as long as
 # the full text isn't copied and "ScienceDaily" is credited with a link.
+# Three of its feeds: top science, top health and top environment news. They
+# share the name, so together they count as one source.
 ScienceDaily | https://www.sciencedaily.com/rss/top/science.xml
+ScienceDaily | https://www.sciencedaily.com/rss/top/health.xml
+ScienceDaily | https://www.sciencedaily.com/rss/top/environment.xml
 
 # Articles by researchers, published under a Creative Commons licence (CC BY-ND).
 The Conversation | https://theconversation.com/global/environment/articles.atom
+
+# Added 28 December 2026, to have more stories to choose from:
+
+# Nature and conservation news. Its articles are published under a Creative
+# Commons licence (CC BY-ND) and it encourages republishing.
+Mongabay | https://news.mongabay.com/feed/
+
+# The United Nations' news service. Mostly hard news, but also big steps such as
+# a country ending a disease. The UN welcomes the use of its news articles
+# with credit and a link back.
+UN News | https://news.un.org/feed/subscribe/en/news/all/rss.xml
+
+# Environmental good news. No terms page found.
+Happy Eco News | https://happyeconews.com/feed/
+
+# Stories from citizen journalists around the world. Everything is published
+# under a Creative Commons licence (CC BY).
+Global Voices | https://globalvoices.org/feed/
 
 # --- Switched off -----------------------------------------------------------
 # Grist's terms limit its feed to "private, non-commercial use".
 # Grist | https://grist.org/solutions/feed/
 # Anthropocene says all content needs permission "before being reused in any way".
 # Anthropocene Magazine | https://www.anthropocenemagazine.org/feed/
+# Canary Media (clean energy) forbids "automated syndication" of its stories.
+# Canary Media | https://www.canarymedia.com/rss.rss
 # These block automated readers (they answered "403 Forbidden"):
 # Positive News | https://www.positive.news/feed/
 # The Guardian, The Upside | https://www.theguardian.com/world/series/the-upside/rss

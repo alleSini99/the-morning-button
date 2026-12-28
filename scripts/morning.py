@@ -44,18 +44,17 @@ from zoneinfo import ZoneInfo
 # Settings you may want to change
 # ---------------------------------------------------------------------------
 TIMEZONE = ZoneInfo("Europe/Rome")  # decides what "today" means
-FIRST_WINDOW_HOURS = 24             # look at articles from the last 24 hours...
-SECOND_WINDOW_HOURS = 48            # ...or 48 hours if there are too few
-MIN_CANDIDATES = 15                 # "too few" means fewer than this
+WINDOW_HOURS = (24, 48, 72, 96)     # look at the last 24 hours; on quiet days, look further back
+MIN_CANDIDATES = 30                 # "quiet" means fewer articles than this
 MAX_STORIES = 10                    # the most stories shown in one day
 MAX_PER_FEED = 8                    # so one busy feed can't crowd out the rest
-MAX_CANDIDATES = 40                 # how many articles Claude sees at most
+MAX_CANDIDATES = 60                 # how many articles Claude sees at most
 CLAUDE_MODEL = "sonnet"
 CLAUDE_MAX_TURNS = 3                # a normal answer takes 2
 CLAUDE_TIMEOUT_SECONDS = 300        # per attempt (writing up to 10 summaries)
 CLAUDE_TRANSLATE_TIMEOUT_SECONDS = 300  # per part of the translations
 LANGUAGES_PER_CALL = 3              # translations are split into parts of this many languages, run at the same time
-CLAUDE_ATTEMPTS = 2                 # one retry if the answer fails the checks
+CLAUDE_ATTEMPTS = 2                 # one more call to fix the summaries that failed the checks
 TOKEN_WARNING_DAYS = 30             # warn this long before the Claude token expires
 
 # ---------------------------------------------------------------------------
@@ -533,11 +532,10 @@ def select_candidates(articles: list[dict], history: list[dict], skip_words: lis
             continue
         usable.append(item)
 
-    window = FIRST_WINDOW_HOURS
-    fresh = [a for a in usable if a["published"] >= now - timedelta(hours=window)]
-    if len(fresh) < MIN_CANDIDATES:
-        window = SECOND_WINDOW_HOURS
+    for window in WINDOW_HOURS:  # good news keeps: on quiet days, look a little further back
         fresh = [a for a in usable if a["published"] >= now - timedelta(hours=window)]
+        if len(fresh) >= MIN_CANDIDATES:
+            break
     stats["too_old"] = len(usable) - len(fresh)
 
     # Articles with real text first, then newest first.
@@ -600,6 +598,8 @@ def cmd_collect(replace_today: bool = False) -> None:
     feeds = load_feeds()
     skip_words = load_skip_words()
     history = read_json(HISTORY_FILE, {"stories": []}).get("stories", [])
+    if replace_today:  # the stories being replaced may be chosen again
+        history = [h for h in history if h.get("date") != today]
     articles, reports = read_all_feeds(feeds)
     state["feeds"] = reports
 
@@ -677,7 +677,7 @@ SYSTEM_PROMPT = """You are the editor of "The Morning Button", a calm, cheerful 
 
 Your task:
 1. Read the candidate articles in the user message. Each has an id (like "c07"), a source, a title, a publication time and a short text taken from the publisher's news feed.
-2. Choose the stories that meet the editorial rules below, up to {max}, and put them in order, best first: the first story is the one every visitor sees. Choose fewer, even just one, rather than add a story that does not clearly meet the rules. If no candidate meets them, choose none: an empty day is better than a weak or misleading story.
+2. Choose the stories that meet the editorial rules below, up to {max}, and put them in order, best first: the first story is the one every visitor sees. Readers want several stories, so give a place to every candidate that meets the rules, until the {max} places are full; the lower priority groups are there to fill the later places. Leave places empty rather than add a story that breaks a "Never pick" rule or is weak, vague or misleading. If no candidate meets the rules, choose none.
 3. Never choose two stories about the same news. If two candidates report the same news, use only the version with more detail.
 4. For each chosen story, write an original summary of exactly two sentences, and say in one sentence why it fits the rules.
 5. Name up to three candidates you left out that came closest, and say briefly why each one was left out.
@@ -720,7 +720,7 @@ def build_prompts(state: dict, history: list[dict]) -> tuple[str, str]:
     day = datetime.fromisoformat(state["story_date"])
     since = (day - timedelta(days=3)).date().isoformat()
     recent = [{"date": h.get("date"), "title": h.get("title")} for h in history
-              if h.get("date", "") >= since][:3 * MAX_STORIES]
+              if since <= h.get("date", "") < state["story_date"]][:3 * MAX_STORIES]
     user = (
         f"Today is {day:%A} {day.day} {day:%B %Y}. Here are {len(shown)} candidate articles "
         f"published in the last {state['window_hours']} hours, as JSON.\n\n"
@@ -1169,8 +1169,19 @@ def translate_stories(stories: dict) -> tuple[dict, list[str]]:
     return result, missing
 
 
+def merge_fixes(previous: dict, fixed, kept: set) -> dict:
+    """The previous answer's stories, in the same order. Those in `kept` (they passed the
+    checks) stay as they were; each of the others is replaced by the fixed answer's version."""
+    new_by_id = {}
+    if isinstance(fixed, dict) and isinstance(fixed.get("stories"), list):
+        new_by_id = {s.get("id"): s for s in fixed["stories"] if isinstance(s, dict)}
+    stories = [s if not isinstance(s, dict) or s.get("id") in kept else new_by_id.get(s.get("id"), s)
+               for s in previous["stories"]]
+    return {**previous, "stories": stories}
+
+
 def ask_for_stories(system: str, user: str, candidates: list[dict]) -> dict:
-    """Ask Claude to choose. Ask once more only if the answer is broken or most summaries fail."""
+    """Ask Claude to choose. If some summaries fail the checks, ask once more to fix just those."""
     message, best = user, None
     for attempt in range(1, CLAUDE_ATTEMPTS + 1):
         print(f"Asking Claude ({CLAUDE_MODEL}), attempt {attempt} of {CLAUDE_ATTEMPTS}, "
@@ -1178,22 +1189,24 @@ def ask_for_stories(system: str, user: str, candidates: list[dict]) -> dict:
         reply = run_claude(system, message)
         print(f"  Claude answered in {reply['turns']} turns using "
               f"{', '.join(reply['models']) or 'an unknown model'}.")
-        problems, passed = check_answer(reply["answer"], candidates)
-        result = {"answer": reply["answer"], "passed": passed, "problems": problems,
+        answer = reply["answer"]
+        if best is not None and best["passed"]:
+            # Keep the stories that already passed; take the new version of the others.
+            answer = merge_fixes(best["answer"], answer, {s["id"] for s in best["passed"]})
+        problems, passed = check_answer(answer, candidates)
+        result = {"answer": answer, "passed": passed, "problems": problems,
                   "models": reply["models"], "attempts": attempt}
         if best is None or len(passed) >= len(best["passed"]):
             best = result
         if not problems:
             break
-        chosen = chosen_count(reply["answer"])
-        print(f"  {len(passed)} of {chosen} chosen stories passed the checks.")
+        print(f"  {len(passed)} of {chosen_count(answer)} chosen stories passed the checks.")
         warn(f"Some of Claude's answer did not pass the checks (attempt {attempt}): {'; '.join(problems)}")
-        if passed and len(passed) * 2 >= chosen:
-            break  # most stories passed: leave out the ones that did not, without asking again
         message = (
-            user + "\n\nYour previous answer was:\n" + _escape_for_tags(reply["answer"])
+            user + "\n\nYour previous answer was:\n" + _escape_for_tags(best["answer"])
             + "\n\nIt had these problems:\n- " + "\n- ".join(problems)
-            + "\n\nPlease answer again, fixing every problem."
+            + "\n\nPlease answer again with the same stories in the same order, rewriting only "
+              "what is needed to fix every problem."
         )
     return best
 
@@ -1373,7 +1386,9 @@ def cmd_apply() -> None:
         raise JobError("The new stories are not valid: " + "; ".join(problems_now))
 
     history = read_json(HISTORY_FILE, {"stories": []})
-    history.setdefault("stories", [])[0:0] = [
+    # If today's stories are being replaced, the new list takes the old one's place.
+    history["stories"] = [h for h in history.get("stories", []) if h.get("date") != today]
+    history["stories"][0:0] = [
         {"date": today, "title": s["title"], "source": s["source"], "link": s["link"]} for s in stories]
     write_json(STORY_FILE, data)
     write_json(HISTORY_FILE, history)

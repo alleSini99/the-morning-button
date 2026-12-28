@@ -14,8 +14,9 @@ the button shows the next one, so the first story is the one everybody sees.
   science discoveries or kindness stories, may fill the later places, as long
   as they are real, specific and uplifting and break none of the "Never pick"
   rules.
-- Choose fewer rather than add stories that are weak, vague, misleading or on
-  the "Never pick" list.
+- Fill the places: readers enjoy several stories, so every candidate that meets
+  these rules deserves a place, up to 10. Leave places empty rather than add
+  stories that are weak, vague, misleading or on the "Never pick" list.
 - Never two stories about the same news.
 - Mix the topics: social problems, health, environment and the rest, rather
   than ten stories about the same subject.
