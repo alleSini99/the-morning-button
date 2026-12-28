@@ -8,6 +8,7 @@ Commands (the GitHub workflow runs each one as its own step):
               summary for each and translate them into the languages in config/languages.txt
   apply       check Claude's answer, then save the stories, the history and the log
   verify      check that site/story.json and data/history.json are well-formed
+  check-site  check that the website shows the stories saved in site/story.json
   all         collect + pick + apply in one go (handy on your own computer)
   translate   translate the stories that are online now (after adding a language)
   test-feeds  try every feed in config/feeds.txt and report what came back
@@ -1395,6 +1396,39 @@ def cmd_apply() -> None:
 # ---------------------------------------------------------------------------
 # Other commands
 # ---------------------------------------------------------------------------
+def site_address() -> str:
+    """The website's address, taken from the canonical link in site/index.html."""
+    page = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+    found = re.search(r'<link rel="canonical" href="(https://[^"]+)">', page)
+    if not found:
+        raise JobError('site/index.html has no <link rel="canonical" href="https://..."> address.')
+    return found.group(1).rstrip("/") + "/"
+
+
+def cmd_check_site() -> None:
+    """Check that the website shows the stories saved in site/story.json.
+
+    If a run saved new stories but GitHub could not publish them, the next
+    run sees the difference and asks the workflow to publish the site again.
+    """
+    saved = read_json(STORY_FILE, None)
+    url = f"{site_address()}story.json?check={int(now_utc().timestamp())}"  # skip any cached copy
+    try:
+        live = json.loads(fetch(url))
+    except Exception as exc:
+        warn(f"Could not read the stories on the website ({safe(exc, 160)}), so the site is published again.")
+        set_output("publish", "true")
+        return
+    if live == saved:
+        print(f"The website already shows the saved stories for {safe(saved.get('date'))}: nothing to publish.")
+        set_output("publish", "false")
+        return
+    live_date = live.get("date") if isinstance(live, dict) else None
+    notice(f"The website still shows the stories for {safe(live_date)}, not the saved ones for "
+           f"{safe(saved.get('date') if isinstance(saved, dict) else None)}, so the site is published again.")
+    set_output("publish", "true")
+
+
 def cmd_verify() -> None:
     data = read_json(STORY_FILE, None)
     problems = check_story(data)
@@ -1444,7 +1478,8 @@ def cmd_test_feeds() -> None:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="The Morning Button daily job")
-    parser.add_argument("command", choices=["collect", "pick", "apply", "verify", "all", "translate", "test-feeds"])
+    parser.add_argument("command", choices=["collect", "pick", "apply", "verify", "check-site", "all", "translate",
+                                                     "test-feeds"])
     parser.add_argument("--replace", action="store_true", help="pick new stories even if today's exist")
     args = parser.parse_args(argv)
     replace = args.replace or os.environ.get("REPLACE_TODAY", "").lower() == "true"
@@ -1457,6 +1492,8 @@ def main(argv: list[str] | None = None) -> int:
             cmd_apply()
         if args.command == "verify":
             cmd_verify()
+        if args.command == "check-site":
+            cmd_check_site()
         if args.command == "translate":
             cmd_translate()
         if args.command == "test-feeds":

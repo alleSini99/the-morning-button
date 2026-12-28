@@ -5,6 +5,8 @@
 #   2. save    commits the new stories, history and log (may write to the repository)
 #   3. deploy  publishes the site to GitHub Pages (may publish, cannot change code)
 # If any job fails, the site keeps showing the previous stories and GitHub emails you.
+# If the stories were saved but could not be published, the next backup run
+# notices that the website is behind and publishes it again.
 #
 # GitHub often starts scheduled runs late, sometimes by hours, so the job is
 # started several times each night. The first run that actually starts picks the
@@ -47,6 +49,7 @@ jobs:
       contents: read
     outputs:
       changed: ${{ steps.apply.outputs.changed }}
+      publish: ${{ steps.site.outputs.publish }}
     env:
       CLAUDE_CODE_VERSION: '2.1.352'  # the Claude Code version to install
     steps:
@@ -93,6 +96,11 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
+      - name: Check that the website shows the saved stories
+        id: site
+        if: steps.apply.outputs.changed != 'true' && github.event_name == 'schedule'
+        run: python3 scripts/morning.py check-site
+
   save:
     name: Save the stories in the repository
     needs: pick
@@ -138,17 +146,18 @@ jobs:
   deploy:
     name: Publish the website
     needs: [pick, save]
-    # Publish when there are new stories, or when the run was started by hand.
-    if: ${{ !cancelled() && needs.pick.result == 'success' && needs.save.result != 'failure' && (needs.pick.outputs.changed == 'true' || github.event_name != 'schedule') }}
+    # Publish when there are new stories, when the website does not show the saved
+    # stories yet (an earlier publish failed), or when the run was started by hand.
+    if: ${{ !cancelled() && needs.pick.result == 'success' && needs.save.result != 'failure' && (needs.pick.outputs.changed == 'true' || needs.pick.outputs.publish == 'true' || github.event_name != 'schedule') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     permissions:
       contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url || steps.deployment3.outputs.page_url }}
     steps:
       - name: Get the files (including today's story)
         uses: actions/checkout@v7
@@ -159,11 +168,46 @@ jobs:
       - name: Set up GitHub Pages
         uses: actions/configure-pages@v6
 
+      # Each attempt of a run gets its own package name, so "Re-run" works too.
       - name: Package the site folder
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
+          name: github-pages-${{ github.run_attempt }}
+
+      # GitHub sometimes cannot find a package for a few seconds, or even a minute,
+      # after receiving it (https://github.com/actions/deploy-pages/issues/451).
+      # So wait a little, publish, and if that fails, wait longer and try twice more.
+      # A failed first try leaves a red note on the run, but the run stays green.
+      - name: Give GitHub a moment to register the package
+        run: sleep 15
 
       - name: Publish
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+
+      - name: Wait one minute before trying again
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Publish (second try)
+        id: deployment2
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+
+      - name: Wait two more minutes before the last try
+        if: steps.deployment2.outcome == 'failure'
+        run: sleep 120
+
+      - name: Publish (last try)
+        id: deployment3
+        if: steps.deployment2.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

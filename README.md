@@ -120,7 +120,8 @@ GitHub emails you when a run fails. If the site already shows today's stories, a
 | "Claude did not answer within 300 seconds" | Claude was busy. Run it again later. |
 | "translations are still missing" (yellow warning) | Some translations failed the checks twice, so those stories show in English in those languages. Nothing to do if it happens now and then. If one language keeps failing, switch it off for a while in `config/languages.txt`. |
 | The **Self-check** step failed | A recent edit broke something. Look at what changed last, or undo that edit. |
-| The **Publish** step failed | Check **Settings** → **Pages**: the source must be **GitHub Actions**. |
+| The **Publish** step failed | GitHub sometimes cannot find the site package for a moment. The job tries three times, and the next backup run publishes the site if the website still shows older stories, so usually there is nothing to do. If it keeps failing, check **Settings** → **Pages**: the source must be **GitHub Actions**. |
+| A red note "No artifacts named github-pages" on a green run | The first publish attempt hit the same GitHub hiccup, and a later attempt worked. Nothing to do. |
 | The daily run stopped happening | GitHub pauses scheduled jobs in repositories with no activity for 60 days. Go to **Actions** → **Daily good news** and click **Enable workflow**. |
 
 To try again, open the failed run and click **Re-run all jobs**, or start a new run (see "Run it now").

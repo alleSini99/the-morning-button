@@ -524,6 +524,43 @@ class SiteAddress(unittest.TestCase):
         self.assertEqual(robots, canonical + "sitemap.xml")
 
 
+class CheckSite(unittest.TestCase):
+    """A run that saves nothing new publishes again if the website is behind."""
+
+    def run_check(self, fetch_result):
+        import os, tempfile
+        saved = {"version": 2, "date": "2026-12-28", "stories": [{"title": "A"}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "output"
+            fake_fetch = mock.Mock(side_effect=fetch_result) if isinstance(fetch_result, Exception) \
+                else mock.Mock(return_value=json.dumps(fetch_result).encode())
+            with mock.patch.object(m, "read_json", return_value=saved), \
+                 mock.patch.object(m, "fetch", fake_fetch), \
+                 mock.patch.dict(os.environ, {"GITHUB_OUTPUT": str(out)}), \
+                 mock.patch("sys.stdout"):
+                m.cmd_check_site()
+            url = fake_fetch.call_args[0][0]
+            self.assertTrue(url.startswith(m.site_address() + "story.json?check="), url)
+            return out.read_text(encoding="utf-8").strip()
+
+    def test_up_to_date_site_is_not_published_again(self):
+        self.assertEqual(self.run_check({"version": 2, "date": "2026-12-28", "stories": [{"title": "A"}]}),
+                         "publish=false")
+
+    def test_older_site_is_published_again(self):
+        self.assertEqual(self.run_check({"version": 2, "date": "2026-12-27", "stories": [{"title": "B"}]}),
+                         "publish=true")
+
+    def test_unreadable_site_is_published_again(self):
+        self.assertEqual(self.run_check(RuntimeError("HTTP 503")), "publish=true")
+
+    def test_publish_tries_use_this_attempts_package(self):
+        workflow = (ROOT / ".github" / "workflows" / "daily.yml").read_text(encoding="utf-8")
+        names = re.findall(r"^\s*(?:name|artifact_name): (github-pages-.*)$", workflow, re.M)
+        self.assertEqual(names, ["github-pages-${{ github.run_attempt }}"] * 4)  # 1 package, 3 tries
+        self.assertRegex(workflow, r"environment:\n\s+name: github-pages\n")
+
+
 class Schedule(unittest.TestCase):
     """Every start time must use the same time zone as the script."""
 
