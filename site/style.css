@@ -264,6 +264,102 @@ body {
   content: "\00a0\2190";
 }
 
+/* Previous / 2 of 10 / Next, at the bottom of the story card. On narrow
+   phones the counter sits on its own line above the two buttons, so long
+   words such as "Предыдущая" still fit. */
+.story-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas: "position position" "prev next";
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  margin: 1rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--card-edge);
+}
+
+@media (min-width: 30rem) {
+  .story-nav {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    grid-template-areas: "prev position next";
+  }
+}
+
+.story-nav[hidden] {
+  display: none;
+}
+
+.nav-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.75rem;
+  max-width: 100%;
+  padding: 0.4rem 0.25rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: none;
+  text-align: start;
+  color: var(--link);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 650;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+#prev {
+  grid-area: prev;
+  justify-self: start;
+}
+
+#next {
+  grid-area: next;
+  justify-self: end;
+}
+
+.nav-button:hover:not([aria-disabled="true"]) {
+  background: var(--bg);
+}
+
+.nav-button[aria-disabled="true"] {
+  color: var(--muted);
+  opacity: 0.45;
+  cursor: default;
+}
+
+.nav-button:focus-visible {
+  outline: 0.2rem solid var(--focus);
+  outline-offset: 0.1rem;
+}
+
+.position {
+  grid-area: position;
+  justify-self: center;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* The arrows point the other way in right-to-left languages. */
+.prev-arrow::before {
+  content: "\2190";
+}
+
+.next-arrow::before {
+  content: "\2192";
+}
+
+[dir="rtl"] .prev-arrow::before {
+  content: "\2192";
+}
+
+[dir="rtl"] .next-arrow::before {
+  content: "\2190";
+}
+
 .read-link:focus-visible {
   outline: 0.2rem solid var(--focus);
   outline-offset: 0.2rem;

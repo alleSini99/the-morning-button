@@ -1,6 +1,6 @@
 # The Morning Button
 
-Up to ten good news stories a day, behind one big button, in 14 languages: **https://themorningbutton.com**. Each press of the button shows the next story.
+Up to ten good news stories a day, behind one big button, in 14 languages: **https://themorningbutton.com**. Each press of the button shows the next story, and the **Previous** and **Next** buttons under each story go back and forth (so do the arrow keys, or a sideways swipe on a phone).
 
 Every night (Rome time), GitHub runs a small job that:
 

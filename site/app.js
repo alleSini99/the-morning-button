@@ -2,6 +2,8 @@
  * Reads story.json, which holds up to 10 stories for the day, best first. Every
  * visit starts with the button; each press shows the next story, in the reader's
  * language, and after the last one the page says to come back tomorrow.
+ * Below each story, Previous and Next go back and forth (also with the arrow
+ * keys, or by swiping the story sideways on a phone).
  * The only thing stored is the chosen language (in localStorage, on the device
  * itself). Nothing is sent anywhere.
  */
@@ -17,6 +19,9 @@
     press: "Press for today's good news",
     more: 'One more?',
     count: '{n} of {total}',
+    previous: 'Previous',
+    next: 'Next',
+    storiesNav: "Today's stories",
     comeBack: "That's all of today's good news. Come back tomorrow.",
     loadFailed: "Sorry, the good news didn't load. Please check your connection and try again.",
     today: 'Today',
@@ -33,6 +38,11 @@
   var article = byId('story');
   var picker = byId('lang');
   var pickerBox = byId('lang-picker');
+  var nav = byId('story-nav');
+  var prevButton = byId('prev');
+  var nextButton = byId('next');
+  var position = byId('position');
+  var navStatus = byId('nav-status');
 
   var stories = []; // today's stories, best first
   var shown = -1;   // which story is on screen; -1 before the first press
@@ -107,6 +117,8 @@
       if (text) nodes[i].textContent = text;
     }
     byId('lang-label').textContent = t('language');
+    nav.setAttribute('aria-label', t('storiesNav'));
+    navStatus.textContent = '';
     label.textContent = t(shown >= 0 ? 'more' : 'press');
     if (shown >= 0) render(stories[shown]);
     if (shownMessage) message.textContent = t(shownMessage);
@@ -199,12 +211,7 @@
     var isCurrent = s.date >= localToday(); // people west of Rome may still be on "yesterday"
     var title = byId('story-title');
     var summary = byId('story-summary');
-    var day = (isCurrent ? t('today') + ' · ' : '') + formatDate(s.date, true);
-    if (stories.length > 1) {
-      var count = t('count').replace('{n}', String(shown + 1)).replace('{total}', String(stories.length));
-      day += ' · ' + count.replace(/ /g, '\u00a0'); // keep "2 of 10" on one line
-    }
-    byId('story-day').textContent = day;
+    byId('story-day').textContent = (isCurrent ? t('today') + ' · ' : '') + formatDate(s.date, true);
     title.textContent = tr ? tr.title : s.title;
     title.lang = textLang;
     summary.textContent = tr ? tr.summary : s.summary;
@@ -215,9 +222,28 @@
     byId('story-link').href = s.link;
     byId('read-text').textContent = t('read');
     byId('read-hidden').textContent = ' ' + t('readHidden');
+    nav.hidden = stories.length < 2;
+    position.textContent = countText();
+    setEnabled(prevButton, shown > 0);
+    setEnabled(nextButton, shown < stories.length - 1);
   }
 
-  function show(index) {
+  function number(n) {
+    // In the language's own digits, like the dates (for example ২ in Bengali).
+    try { return n.toLocaleString(locale(lang)); } catch (e) { return String(n); }
+  }
+
+  function countText() {
+    return t('count').replace('{n}', number(shown + 1)).replace('{total}', number(stories.length));
+  }
+
+  function setEnabled(navButton, enabled) {
+    // aria-disabled instead of disabled, so the button keeps keyboard focus at either end.
+    if (enabled) navButton.removeAttribute('aria-disabled');
+    else navButton.setAttribute('aria-disabled', 'true');
+  }
+
+  function show(index, fromNav) {
     shown = index;
     render(stories[index]);
     article.hidden = false;
@@ -225,7 +251,21 @@
     void article.offsetWidth; // restart the fade-in for every new story
     article.classList.add('is-new');
     label.textContent = t('more');
-    byId('story-title').focus();
+    if (fromNav) {
+      // Focus stays on Previous or Next; screen readers hear which story is now shown.
+      navStatus.textContent = '';
+      var heard = countText() + ': ' + byId('story-title').textContent;
+      window.setTimeout(function () { navStatus.textContent = heard; }, 60);
+    } else {
+      byId('story-title').focus();
+    }
+  }
+
+  function go(step) {
+    var target = shown + step;
+    if (shown < 0 || target < 0 || target >= stories.length) return;
+    clearMessage();
+    show(target, true);
   }
 
   function clearMessage() {
@@ -261,6 +301,37 @@
     try { localStorage.setItem(LANG_KEY, picker.value); } catch (e) { /* private mode */ }
     applyLanguage(picker.value);
   });
+
+  prevButton.addEventListener('click', function () { go(-1); });
+  nextButton.addEventListener('click', function () { go(1); });
+
+  function forward(direction) {
+    // +1 for "towards the end of the line", in the reading direction of the page.
+    return document.documentElement.dir === 'rtl' ? -direction : direction;
+  }
+
+  document.addEventListener('keydown', function (event) {
+    if (shown < 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    var tag = event.target && event.target.tagName;
+    if (tag === 'SELECT' || tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (event.key === 'ArrowRight') go(forward(1));
+    else if (event.key === 'ArrowLeft') go(forward(-1));
+  });
+
+  var touchStart = null;
+  article.addEventListener('touchstart', function (event) {
+    var touch = event.changedTouches[0];
+    touchStart = event.touches.length === 1 ? { x: touch.clientX, y: touch.clientY } : null;
+  }, { passive: true });
+  article.addEventListener('touchend', function (event) {
+    if (!touchStart) return;
+    var touch = event.changedTouches[0];
+    var dx = touch.clientX - touchStart.x;
+    var dy = touch.clientY - touchStart.y;
+    touchStart = null;
+    // A clear sideways swipe: swipe left for the next story (right in right-to-left languages).
+    if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) go(forward(dx < 0 ? 1 : -1));
+  }, { passive: true });
 
   button.addEventListener('click', function () {
     if (shown >= 0) {

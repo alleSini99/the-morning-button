@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <title>The Morning Button</title>
-  <meta name="description" content="Up to ten good news stories a day: real progress on health, the environment and the big challenges of humankind. Each press of the button shows the next one. In 14 languages, with no ads and no tracking.">
+  <meta name="description" content="Up to ten good news stories a day: real progress on health, the environment and the big challenges of humankind. Each press of the button shows the next one, and you can go back and forth. In 14 languages, with no ads and no tracking.">
   <!-- The site's own address. If it changes, change it here, in robots.txt and in sitemap.xml. -->
   <link rel="canonical" href="https://themorningbutton.com/">
   <meta property="og:type" content="website">
@@ -48,6 +48,12 @@
       <p id="story-meta" class="story-meta"></p>
       <p id="story-note" class="story-note" hidden></p>
       <a id="story-link" class="read-link" href="#"><span id="read-text" class="read-text">Read the full story</span><span id="read-hidden" class="visually-hidden"> on the publisher's website</span><span class="read-arrow" aria-hidden="true"></span></a>
+      <nav id="story-nav" class="story-nav" hidden aria-label="Today's stories">
+        <button id="prev" class="nav-button" type="button"><span class="nav-arrow prev-arrow" aria-hidden="true"></span><span data-i18n="previous">Previous</span></button>
+        <span id="position" class="position"></span>
+        <button id="next" class="nav-button" type="button"><span data-i18n="next">Next</span><span class="nav-arrow next-arrow" aria-hidden="true"></span></button>
+      </nav>
+      <p id="nav-status" class="visually-hidden" role="status" aria-live="polite"></p>
     </article>
 
     <noscript>
