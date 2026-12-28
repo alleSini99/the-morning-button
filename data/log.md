@@ -5,6 +5,38 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2026-12-28: 6 stories
+
+1. [Hardly anyone uses this surprisingly simple way to lower blood pressure](https://www.sciencedaily.com/releases/2026/12/261221080327.htm) · ScienceDaily  
+   Why: A simple, practical health measure with a measured result, though it highlights an opportunity rather than a achieved gain.  
+   Summary: Swapping regular table salt for a substitute could help millions of people manage their blood pressure. Researchers found that use among US adults fell to just 2.5% by 2020, so a simple benefit is still largely untapped.
+2. [Fungi show low-cost, eco-friendly potential to boost tigernut yields](https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/) · Mongabay  
+   Why: Sustainable farming idea that could help small farmers, placed lower because the feed text gives few results.  
+   Summary: Researchers are exploring fungi as a low-cost, eco-friendly way to help smallholder farmers in West Africa grow more tigernut. The approach targets a deep soil that struggles to hold the nutrients crops need.
+3. [Eating Hard Cheeses Can be Good for Your heart, New Study Says](https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/) · Good News Network  
+   Why: A health finding based on a review of many studies, calm and reassuring.  
+   Summary: A review of dozens of earlier studies suggests that moderate amounts of hard cheese are not harmful to the heart. It can fit within a healthy diet, despite worries about calories, saturated fat and sodium.
+4. [Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection](https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/) · Mongabay  
+   Why: Nature research with a clear link to ocean protection.  
+   Summary: Scientists followed dozens of likely pregnant scalloped hammerhead sharks across the eastern tropical Pacific Ocean and charted where they travel. The results also point to places where the sharks lack protection, which could help guide conservation.
+5. [Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles](https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/) · Good News Network  
+   Why: A real, specific and uplifting discovery, placed late as pure history.  
+   Summary: Archaeologists in Northern Greece have uncovered a mosaic floor made of thousands of tiny pebbles, built 2,500-years ago. It lies in Mieza, in a royal school where Aristotle taught the young Alexander the Great.
+6. [The Moon may be hiding 100 million years of exploding stars](https://www.sciencedaily.com/releases/2026/12/261213035446.htm) · ScienceDaily  
+   Why: A tested pure-science discovery, so it fills a later place.  
+   Summary: Researchers at the University of Hawai‘i built a mathematical model showing how meteorite impacts mix and bury stardust from distant supernovas on the Moon. It matched samples from the Apollo missions, hinting at a record reaching back 100 million years or more.
+
+- **Removed by the automatic checks:** story 'c05': the summary copies 9 words in a row from the article; use your own words
+- **Left out:** [Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast](https://www.sciencedaily.com/releases/2026/12/261215010446.htm) · ScienceDaily  
+  Why: Pure archaeology with uncertain claims \('suspect'\); close but weaker than the other discoveries.
+- **Left out:** [Human skin inspires an ingenious new coating that fights fire and repels water](https://www.sciencedaily.com/releases/2026/12/261220235618.htm) · ScienceDaily  
+  Why: Laboratory coating with no proven real-world use yet.
+- **Left out:** [Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas](https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/) · Good News Network  
+  Why: Heartwarming but carries no lesson beyond one place and no progress on a big challenge.
+
+_24 candidates from 13 of 14 feeds, last 48 hours._
+
+
 ## 2026-12-28: 2 stories
 
 1. [Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles](https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/) · Good News Network  

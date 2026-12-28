@@ -1,127 +1,371 @@
 {
   "version": 2,
   "date": "2026-12-28",
-  "picked_at": "2026-12-28T03:19:37Z",
+  "picked_at": "2026-12-28T10:02:21Z",
   "stories": [
     {
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "summary": "Swapping regular table salt for a substitute could help millions of people manage their blood pressure. Researchers found that use among US adults fell to just 2.5% by 2020, so a simple benefit is still largely untapped.",
+      "source": "ScienceDaily",
+      "published": "2026-12-27",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "translations": {
+        "zh": {
+          "title": "几乎没人使用这种出人意料的简单降血压方法",
+          "summary": "用代盐替代普通食盐，可能帮助数百万人控制血压。研究人员发现，到2020年，美国成年人中的使用率已降至仅2.5%，因此这一简单的益处在很大程度上仍未被利用。"
+        },
+        "bn": {
+          "title": "রক্তচাপ কমানোর এই আশ্চর্যজনক সহজ উপায়টি প্রায় কেউই ব্যবহার করেন না",
+          "summary": "সাধারণ খাবার লবণের বদলে লবণের বিকল্প ব্যবহার করলে লক্ষ লক্ষ মানুষ রক্তচাপ নিয়ন্ত্রণে রাখতে পারেন। গবেষকরা দেখেছেন, ২০২০ সালের মধ্যে যুক্তরাষ্ট্রের প্রাপ্তবয়স্কদের মধ্যে এর ব্যবহার মাত্র ২.৫ শতাংশে নেমে এসেছে, তাই একটি সহজ উপকার এখনও অনেকাংশে কাজে লাগানো হয়নি।"
+        },
+        "de": {
+          "title": "Kaum jemand nutzt diesen überraschend einfachen Weg, den Blutdruck zu senken",
+          "summary": "Wer normales Speisesalz durch ein Salzersatzprodukt ersetzt, könnte Millionen Menschen helfen, ihren Blutdruck zu kontrollieren. Forschende stellten fest, dass die Nutzung unter Erwachsenen in den USA bis 2020 auf nur 2,5 % gesunken ist, sodass ein einfacher Nutzen weitgehend ungenutzt bleibt."
+        },
+        "hi": {
+          "title": "ब्लड प्रेशर घटाने का यह हैरानी भरा आसान तरीका लगभग कोई नहीं अपनाता",
+          "summary": "आम टेबल सॉल्ट की जगह नमक के विकल्प का इस्तेमाल करने से लाखों लोगों को अपना ब्लड प्रेशर संभालने में मदद मिल सकती है। शोधकर्ताओं ने पाया कि 2020 तक अमेरिकी वयस्कों में इसका उपयोग घटकर सिर्फ़ 2.5% रह गया था, इसलिए एक आसान फ़ायदा अब भी काफ़ी हद तक अनछुआ है।"
+        },
+        "pt": {
+          "title": "Quase ninguém usa esta forma surpreendentemente simples de baixar a pressão arterial",
+          "summary": "Trocar o sal de cozinha comum por um substituto pode ajudar milhões de pessoas a controlar a pressão arterial. Os pesquisadores descobriram que, em 2020, o uso entre adultos nos EUA havia caído para apenas 2,5%, e por isso um benefício simples ainda é, em grande parte, pouco aproveitado."
+        },
+        "ja": {
+          "title": "血圧を下げる意外なほど簡単な方法を、ほとんど誰も使っていない",
+          "summary": "普通の食卓塩を代替塩に替えることで、何百万人もの人が血圧を管理しやすくなる可能性があります。研究者によると、米国の成人での利用は2020年までにわずか2.5%まで減っており、この手軽な効果はまだほとんど活かされていません。"
+        },
+        "es": {
+          "title": "Casi nadie usa esta forma sorprendentemente sencilla de reducir la presión arterial",
+          "summary": "Cambiar la sal de mesa común por un sustituto podría ayudar a millones de personas a controlar su presión arterial. Los investigadores comprobaron que su uso entre los adultos de EE. UU. bajó hasta solo el 2,5 % en 2020, así que un beneficio sencillo sigue sin aprovecharse en gran medida."
+        },
+        "ru": {
+          "title": "Почти никто не пользуется этим на удивление простым способом снизить давление",
+          "summary": "Замена обычной поваренной соли заменителем могла бы помочь миллионам людей контролировать артериальное давление. Исследователи выяснили, что к 2020 году им пользовались лишь 2,5 % взрослых в США, так что простая польза по-прежнему в основном не используется."
+        },
+        "it": {
+          "title": "Quasi nessuno usa questo modo sorprendentemente semplice per abbassare la pressione",
+          "summary": "Sostituire il normale sale da cucina con un sostituto potrebbe aiutare milioni di persone a tenere sotto controllo la pressione sanguigna. I ricercatori hanno rilevato che l'uso tra gli adulti statunitensi è sceso ad appena il 2,5% nel 2020, quindi un beneficio semplice resta in gran parte inutilizzato."
+        },
+        "ar": {
+          "title": "قلّة من الناس يستخدمون هذه الطريقة البسيطة بشكل مدهش لخفض ضغط الدم",
+          "summary": "قد يساعد استبدال ملح الطعام العادي ببديل له ملايين الأشخاص على التحكم في ضغط الدم. ووجد الباحثون أن استخدامه بين البالغين في الولايات المتحدة انخفض إلى 2.5٪ فقط بحلول عام 2020، فما زالت فائدة بسيطة غير مستثمرة إلى حد كبير."
+        },
+        "id": {
+          "title": "Nyaris tak ada yang memakai cara sederhana ini untuk menurunkan tekanan darah",
+          "summary": "Mengganti garam dapur biasa dengan garam pengganti dapat membantu jutaan orang mengendalikan tekanan darah. Para peneliti menemukan bahwa penggunaannya di kalangan orang dewasa AS turun menjadi hanya 2,5% pada 2020, sehingga manfaat yang sederhana ini sebagian besar masih belum dimanfaatkan."
+        },
+        "fr": {
+          "title": "Presque personne n'utilise cette façon étonnamment simple de faire baisser la tension artérielle",
+          "summary": "Remplacer le sel de table ordinaire par un substitut pourrait aider des millions de personnes à maîtriser leur tension artérielle. Des chercheurs ont constaté que son usage chez les adultes américains était tombé à seulement 2,5 % en 2020, si bien qu'un bénéfice simple reste en grande partie inexploité."
+        },
+        "ur": {
+          "title": "بلڈ پریشر کم کرنے کا یہ حیرت انگیز طور پر آسان طریقہ شاید ہی کوئی اپناتا ہے",
+          "summary": "عام نمک کی جگہ نمک کا متبادل استعمال کرنے سے لاکھوں لوگوں کو اپنا بلڈ پریشر قابو میں رکھنے میں مدد مل سکتی ہے۔ محققین نے دیکھا کہ 2020 تک امریکی بالغوں میں اس کا استعمال گھٹ کر صرف 2.5 فیصد رہ گیا تھا، اس لیے ایک آسان فائدہ اب بھی بڑی حد تک استعمال نہیں ہوا۔"
+        }
+      }
+    },
+    {
+      "title": "Fungi show low-cost, eco-friendly potential to boost tigernut yields",
+      "summary": "Researchers are exploring fungi as a low-cost, eco-friendly way to help smallholder farmers in West Africa grow more tigernut. The approach targets a deep soil that struggles to hold the nutrients crops need.",
+      "source": "Mongabay",
+      "published": "2026-12-28",
+      "link": "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/",
+      "translations": {
+        "zh": {
+          "title": "真菌显示出低成本、环保的潜力，可提高油莎豆产量",
+          "summary": "研究人员正在探索利用真菌，以低成本、环保的方式帮助西非小农户种出更多油莎豆。这种方法针对的是难以保存作物所需养分的深层土壤。"
+        },
+        "bn": {
+          "title": "টাইগারনাটের ফলন বাড়াতে ছত্রাকের কম খরচের, পরিবেশবান্ধব সম্ভাবনা দেখা যাচ্ছে",
+          "summary": "পশ্চিম আফ্রিকার ক্ষুদ্র কৃষকদের আরও বেশি টাইগারনাট ফলাতে সাহায্য করার জন্য গবেষকরা কম খরচের ও পরিবেশবান্ধব উপায় হিসেবে ছত্রাক নিয়ে কাজ করছেন। এই পদ্ধতিটি এমন গভীর মাটিকে লক্ষ্য করে, যেখানে ফসলের প্রয়োজনীয় পুষ্টি ধরে রাখা কঠিন।"
+        },
+        "de": {
+          "title": "Pilze zeigen kostengünstiges, umweltfreundliches Potenzial für höhere Erträge bei Erdmandeln",
+          "summary": "Forschende untersuchen Pilze als kostengünstigen, umweltfreundlichen Weg, um Kleinbauern in Westafrika zu helfen, mehr Erdmandeln anzubauen. Der Ansatz richtet sich auf einen tiefgründigen Boden, der die Nährstoffe, die Nutzpflanzen brauchen, nur schwer halten kann."
+        },
+        "hi": {
+          "title": "फफूंद से टाइगरनट की पैदावार बढ़ाने की कम लागत वाली, पर्यावरण के अनुकूल संभावना",
+          "summary": "शोधकर्ता फफूंद को एक कम लागत वाले, पर्यावरण के अनुकूल तरीके के रूप में परख रहे हैं, ताकि पश्चिम अफ़्रीका के छोटे किसान ज़्यादा टाइगरनट उगा सकें। यह तरीका उस गहरी मिट्टी पर केंद्रित है जो फ़सलों के लिए ज़रूरी पोषक तत्वों को रोक नहीं पाती।"
+        },
+        "pt": {
+          "title": "Fungos mostram potencial econômico e ecológico para aumentar a produção de tiger nut",
+          "summary": "Pesquisadores estudam os fungos como uma forma barata e ecológica de ajudar pequenos agricultores da África Ocidental a cultivar mais tiger nut (chufa). A abordagem tem como alvo um solo profundo que tem dificuldade em reter os nutrientes de que as culturas precisam."
+        },
+        "ja": {
+          "title": "菌類がタイガーナッツの収量を上げる低コストで環境にやさしい可能性を示す",
+          "summary": "研究者たちは、西アフリカの小規模農家がより多くのタイガーナッツを育てられるよう、低コストで環境にやさしい方法として菌類を調べています。この方法は、作物に必要な養分を保ちにくい深い土壌を対象としています。"
+        },
+        "es": {
+          "title": "Los hongos muestran un potencial económico y ecológico para aumentar la cosecha de chufa",
+          "summary": "Los investigadores estudian los hongos como una forma económica y respetuosa con el medio ambiente de ayudar a los pequeños agricultores de África Occidental a cultivar más chufa. El enfoque se dirige a un suelo profundo que tiene dificultades para retener los nutrientes que necesitan los cultivos."
+        },
+        "ru": {
+          "title": "Грибы могут недорого и экологично повысить урожай чуфы",
+          "summary": "Исследователи изучают грибы как недорогой и экологичный способ помочь мелким фермерам Западной Африки выращивать больше чуфы. Этот подход направлен на глубокую почву, которая плохо удерживает питательные вещества, необходимые культурам."
+        },
+        "it": {
+          "title": "I funghi mostrano un potenziale economico ed ecologico per aumentare i raccolti di zigolo dolce",
+          "summary": "I ricercatori studiano i funghi come un modo economico ed ecologico per aiutare i piccoli agricoltori dell'Africa occidentale a coltivare più zigolo dolce. L'approccio riguarda un terreno profondo che fatica a trattenere i nutrienti di cui le colture hanno bisogno."
+        },
+        "ar": {
+          "title": "الفطريات تُظهر إمكانات منخفضة التكلفة وصديقة للبيئة لزيادة محصول حب العزيز",
+          "summary": "يستكشف الباحثون استخدام الفطريات وسيلةً منخفضة التكلفة وصديقة للبيئة لمساعدة صغار المزارعين في غرب أفريقيا على زراعة المزيد من حب العزيز. ويستهدف هذا النهج تربة عميقة يصعب عليها الاحتفاظ بالعناصر الغذائية التي تحتاجها المحاصيل."
+        },
+        "id": {
+          "title": "Jamur menunjukkan potensi murah dan ramah lingkungan untuk meningkatkan hasil panen tigernut",
+          "summary": "Para peneliti sedang menjajaki jamur sebagai cara murah dan ramah lingkungan untuk membantu petani kecil di Afrika Barat menanam lebih banyak tigernut. Pendekatan ini menyasar tanah dalam yang sulit menahan unsur hara yang dibutuhkan tanaman."
+        },
+        "fr": {
+          "title": "Les champignons offrent un potentiel économique et écologique pour accroître les rendements du souchet comestible",
+          "summary": "Des chercheurs étudient les champignons comme moyen économique et respectueux de l'environnement pour aider les petits exploitants d'Afrique de l'Ouest à produire davantage de souchet comestible. Cette approche vise un sol profond qui peine à retenir les nutriments dont les cultures ont besoin."
+        },
+        "ur": {
+          "title": "فطر چفا کی پیداوار بڑھانے کے لیے کم لاگت اور ماحول دوست صلاحیت رکھتے ہیں",
+          "summary": "محققین فطر کو ایک کم لاگت اور ماحول دوست طریقے کے طور پر دیکھ رہے ہیں تاکہ مغربی افریقہ کے چھوٹے کسان زیادہ چفا اگا سکیں۔ یہ طریقہ ایک گہری مٹی کو ہدف بناتا ہے جو فصلوں کے لیے درکار غذائی اجزا کو تھامے رکھنے میں مشکل محسوس کرتی ہے۔"
+        }
+      }
+    },
+    {
+      "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
+      "summary": "A review of dozens of earlier studies suggests that moderate amounts of hard cheese are not harmful to the heart. It can fit within a healthy diet, despite worries about calories, saturated fat and sodium.",
+      "source": "Good News Network",
+      "published": "2026-12-26",
+      "link": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+      "translations": {
+        "zh": {
+          "title": "新研究称，吃硬质奶酪可能对心脏有益",
+          "summary": "一项对数十项早期研究的综述表明，适量食用硬质奶酪不会损害心脏。尽管人们担心热量、饱和脂肪和钠，它仍可以成为健康饮食的一部分。"
+        },
+        "bn": {
+          "title": "নতুন গবেষণা বলছে, শক্ত চিজ খাওয়া হৃদ্‌যন্ত্রের জন্য ভালো হতে পারে",
+          "summary": "কয়েক ডজন আগের গবেষণার পর্যালোচনায় দেখা যাচ্ছে, পরিমিত পরিমাণে শক্ত চিজ খেলে হৃদ্‌যন্ত্রের ক্ষতি হয় না। ক্যালরি, স্যাচুরেটেড ফ্যাট ও সোডিয়াম নিয়ে উদ্বেগ থাকলেও এটি স্বাস্থ্যকর খাদ্যাভ্যাসের মধ্যে থাকতে পারে।"
+        },
+        "de": {
+          "title": "Hartkäse kann gut für das Herz sein, besagt eine neue Studie",
+          "summary": "Eine Auswertung von Dutzenden früheren Studien legt nahe, dass mäßige Mengen Hartkäse dem Herzen nicht schaden. Trotz der Sorgen um Kalorien, gesättigte Fette und Natrium kann er Teil einer gesunden Ernährung sein."
+        },
+        "hi": {
+          "title": "नई स्टडी के अनुसार हार्ड चीज़ खाना दिल के लिए अच्छा हो सकता है",
+          "summary": "पहले के दर्जनों अध्ययनों की समीक्षा बताती है कि हार्ड चीज़ की मध्यम मात्रा दिल के लिए हानिकारक नहीं है। कैलोरी, सैचुरेटेड फ़ैट और सोडियम को लेकर चिंताओं के बावजूद यह संतुलित और सेहतमंद आहार का हिस्सा हो सकती है।"
+        },
+        "pt": {
+          "title": "Comer queijos duros pode fazer bem ao coração, diz novo estudo",
+          "summary": "Uma revisão de dezenas de estudos anteriores sugere que quantidades moderadas de queijo duro não fazem mal ao coração. Ele pode fazer parte de uma alimentação saudável, apesar das preocupações com calorias, gordura saturada e sódio."
+        },
+        "ja": {
+          "title": "ハードチーズを食べることは心臓にgood、新たな研究が示す",
+          "summary": "これまでの数十件の研究を見直した結果、適度な量のハードチーズは心臓に害がないことが示唆されました。カロリーや飽和脂肪、ナトリウムへの心配はあるものの、健康的な食事の中に取り入れられます。"
+        },
+        "es": {
+          "title": "Comer quesos duros puede ser bueno para el corazón, según un nuevo estudio",
+          "summary": "Una revisión de decenas de estudios anteriores sugiere que cantidades moderadas de queso duro no son perjudiciales para el corazón. Puede formar parte de una dieta saludable, a pesar de las preocupaciones por las calorías, las grasas saturadas y el sodio."
+        },
+        "ru": {
+          "title": "Новое исследование: твёрдые сыры могут быть полезны для сердца",
+          "summary": "Обзор десятков предыдущих исследований показывает, что умеренное количество твёрдого сыра не вредит сердцу. Он может входить в здоровый рацион, несмотря на опасения из-за калорий, насыщенных жиров и натрия."
+        },
+        "it": {
+          "title": "Mangiare formaggi a pasta dura può far bene al cuore, secondo un nuovo studio",
+          "summary": "Una revisione di decine di studi precedenti suggerisce che quantità moderate di formaggio a pasta dura non fanno male al cuore. Può rientrare in una dieta sana, nonostante le preoccupazioni per calorie, grassi saturi e sodio."
+        },
+        "ar": {
+          "title": "دراسة جديدة: تناول الأجبان الصلبة قد يكون مفيدًا لقلبك",
+          "summary": "تشير مراجعة لعشرات الدراسات السابقة إلى أن تناول كميات معتدلة من الجبن الصلب لا يضر القلب. ويمكن أن يكون جزءًا من نظام غذائي صحي، على الرغم من المخاوف بشأن السعرات الحرارية والدهون المشبعة والصوديوم."
+        },
+        "id": {
+          "title": "Studi Baru: Makan Keju Keras Bisa Baik untuk Jantung Anda",
+          "summary": "Tinjauan terhadap puluhan studi sebelumnya menunjukkan bahwa keju keras dalam jumlah sedang tidak membahayakan jantung. Keju ini bisa menjadi bagian dari pola makan sehat, meskipun ada kekhawatiran soal kalori, lemak jenuh, dan natrium."
+        },
+        "fr": {
+          "title": "Manger des fromages à pâte dure peut être bon pour le cœur, selon une nouvelle étude",
+          "summary": "Une synthèse de dizaines d'études antérieures suggère que des quantités modérées de fromage à pâte dure ne nuisent pas au cœur. Il peut trouver sa place dans une alimentation saine, malgré les inquiétudes liées aux calories, aux graisses saturées et au sodium."
+        },
+        "ur": {
+          "title": "نئی تحقیق کے مطابق سخت پنیر کھانا دل کے لیے اچھا ہو سکتا ہے",
+          "summary": "درجنوں پچھلی تحقیقات کے جائزے سے معلوم ہوتا ہے کہ سخت پنیر کی معتدل مقدار دل کے لیے نقصان دہ نہیں ہے۔ کیلوریز، سیر شدہ چکنائی اور سوڈیم کے خدشات کے باوجود یہ صحت بخش غذا کا حصہ بن سکتا ہے۔"
+        }
+      }
+    },
+    {
+      "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
+      "summary": "Scientists followed dozens of likely pregnant scalloped hammerhead sharks across the eastern tropical Pacific Ocean and charted where they travel. The results also point to places where the sharks lack protection, which could help guide conservation.",
+      "source": "Mongabay",
+      "published": "2026-12-28",
+      "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
+      "translations": {
+        "zh": {
+          "title": "追踪怀孕的锤头鲨，揭示迁徙路线以及海洋保护的空白",
+          "summary": "科学家追踪了东热带太平洋中数十条可能怀孕的路氏双髻鲨，并绘制出它们的活动区域。研究结果还指出了这些鲨鱼缺乏保护的地方，这有助于指导保护工作。"
+        },
+        "bn": {
+          "title": "গর্ভবতী হ্যামারহেড হাঙরের গতিবিধি অনুসরণ করে মিলল তাদের চলাচলের পথ ও সাগর সুরক্ষার ফাঁক",
+          "summary": "বিজ্ঞানীরা পূর্ব ক্রান্তীয় প্রশান্ত মহাসাগরে সম্ভবত গর্ভবতী কয়েক ডজন স্ক্যালপড হ্যামারহেড হাঙরের গতিবিধি অনুসরণ করে তারা কোথায় যায় তা মানচিত্রে এঁকেছেন। ফলাফলে এমন কিছু জায়গাও চিহ্নিত হয়েছে যেখানে হাঙরগুলো সুরক্ষা পায় না, যা সংরক্ষণের কাজে দিকনির্দেশনা দিতে পারে।"
+        },
+        "de": {
+          "title": "Die Verfolgung trächtiger Hammerhaie zeigt Wanderrouten und Lücken im Schutz der Meere",
+          "summary": "Wissenschaftlerinnen und Wissenschaftler verfolgten Dutzende wahrscheinlich trächtige Bogenstirn-Hammerhaie durch den östlichen tropischen Pazifik und zeichneten auf, wohin sie wandern. Die Ergebnisse weisen außerdem auf Orte hin, an denen die Haie ungeschützt sind, was bei der Planung von Schutzmaßnahmen helfen könnte."
+        },
+        "hi": {
+          "title": "गर्भवती हैमरहेड शार्क पर नज़र से प्रवासी मार्गों का पता चला, साथ ही समुद्री सुरक्षा की कमियाँ भी सामने आईं",
+          "summary": "वैज्ञानिकों ने पूर्वी उष्णकटिबंधीय प्रशांत महासागर में संभवतः गर्भवती दर्जनों स्कैलप्ड हैमरहेड शार्क का पीछा किया और उनके सफ़र का नक्शा बनाया। नतीजे उन जगहों की ओर भी इशारा करते हैं जहाँ शार्क सुरक्षित नहीं हैं, जिससे संरक्षण की दिशा तय करने में मदद मिल सकती है।"
+        },
+        "pt": {
+          "title": "Rastrear tubarões-martelo grávidas revela rotas de migração e lacunas na proteção dos oceanos",
+          "summary": "Cientistas acompanharam dezenas de tubarões-martelo-recortados provavelmente grávidas pelo Pacífico tropical oriental e mapearam por onde elas viajam. Os resultados também apontam locais onde os tubarões não têm proteção, o que pode ajudar a orientar a conservação."
+        },
+        "ja": {
+          "title": "妊娠中とみられるシュモクザメの追跡で回遊ルートと海洋保護の空白が明らかに",
+          "summary": "科学者たちは、東部熱帯太平洋で妊娠しているとみられるアカシュモクザメ数十匹を追跡し、その移動先を地図にまとめました。結果は、サメが保護されていない場所も示しており、保全の方針づくりに役立つ可能性があります。"
+        },
+        "es": {
+          "title": "Rastrear tiburones martillo preñados revela rutas migratorias y vacíos en la protección del océano",
+          "summary": "Los científicos siguieron a decenas de tiburones martillo común probablemente preñados por el Pacífico tropical oriental y trazaron por dónde viajan. Los resultados también señalan lugares donde los tiburones carecen de protección, lo que podría ayudar a orientar la conservación."
+        },
+        "ru": {
+          "title": "Отслеживание беременных рыб-молотов раскрыло маршруты миграции и пробелы в защите океана",
+          "summary": "Учёные проследили за десятками, вероятно, беременных обыкновенных молот-рыб в восточной тропической части Тихого океана и составили карту их путей. Результаты также указывают на места, где акулы не защищены, что может помочь в планировании охраны природы."
+        },
+        "it": {
+          "title": "Seguire gli squali martello gravidi rivela le rotte migratorie e le lacune nella protezione degli oceani",
+          "summary": "Gli scienziati hanno seguito decine di squali martello smerlato probabilmente gravidi attraverso il Pacifico tropicale orientale e hanno tracciato i loro spostamenti. I risultati indicano anche i luoghi in cui gli squali non sono protetti, il che potrebbe aiutare a orientare la conservazione."
+        },
+        "ar": {
+          "title": "تتبّع أسماك القرش المطرقة الحوامل يكشف مسارات هجرتها، وثغرات في حماية المحيط",
+          "summary": "تتبّع العلماء عشرات من أسماك القرش المطرقة المسننة التي يُرجّح أنها حوامل عبر شرق المحيط الهادئ الاستوائي، ورسموا خريطة لأماكن تنقلها. كما تشير النتائج إلى أماكن تفتقر فيها هذه الأسماك إلى الحماية، مما قد يساعد في توجيه جهود الحفاظ عليها."
+        },
+        "id": {
+          "title": "Pelacakan hiu martil yang sedang hamil ungkap rute migrasi dan celah perlindungan laut",
+          "summary": "Para ilmuwan mengikuti puluhan hiu martil scalloped yang diduga sedang hamil di Samudra Pasifik tropis bagian timur dan memetakan jalur perjalanan mereka. Hasilnya juga menunjukkan tempat-tempat yang belum melindungi hiu tersebut, sehingga dapat membantu mengarahkan upaya konservasi."
+        },
+        "fr": {
+          "title": "Le suivi de requins marteaux gestantes révèle leurs routes migratoires et les lacunes de la protection des océans",
+          "summary": "Des scientifiques ont suivi des dizaines de requins marteaux halicornes probablement gestantes à travers l'est de l'océan Pacifique tropical et ont cartographié leurs déplacements. Les résultats indiquent aussi des endroits où les requins ne sont pas protégés, ce qui pourrait aider à orienter les efforts de conservation."
+        },
+        "ur": {
+          "title": "حاملہ ہیمر ہیڈ شارکس کی نگرانی سے ان کے ہجرت کے راستے اور سمندری تحفظ کی کمیاں سامنے آ گئیں",
+          "summary": "سائنس دانوں نے مشرقی استوائی بحرالکاہل میں غالباً حاملہ درجنوں اسکالپڈ ہیمر ہیڈ شارکس کا پیچھا کیا اور ان کے سفر کا نقشہ بنایا۔ نتائج ان جگہوں کی بھی نشاندہی کرتے ہیں جہاں شارکس کو تحفظ حاصل نہیں، جس سے تحفظ کی کوششوں کی رہنمائی میں مدد مل سکتی ہے۔"
+        }
+      }
+    },
+    {
       "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-      "summary": "Archaeologists in Northern Greece have uncovered a floor made of thousands of tiny pebbles, dating back 2,500-years. It lies in Mieza, inside a royal school where Aristotle taught the young Alexander the Great.",
+      "summary": "Archaeologists in Northern Greece have uncovered a mosaic floor made of thousands of tiny pebbles, built 2,500-years ago. It lies in Mieza, in a royal school where Aristotle taught the young Alexander the Great.",
       "source": "Good News Network",
       "published": "2026-12-27",
       "link": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
       "translations": {
         "zh": {
-          "title": "希腊人发现亚里士多德授课大厅的古代马赛克地面，由数千颗鹅卵石铺成",
-          "summary": "希腊北部的考古学家发现了一处由数千颗细小鹅卵石铺成的地面，可追溯到2500年前。它位于米埃扎的一所皇家学校内，亚里士多德曾在这里教导年轻的亚历山大大帝。"
+          "title": "希腊人发现亚里士多德授课大厅中的古代马赛克地板，由数千颗卵石铺成",
+          "summary": "希腊北部的考古学家发现了一处由数千颗小卵石铺成的马赛克地板，建于2500年前。它位于米耶扎的一所皇家学校，亚里士多德曾在那里教导年轻的亚历山大大帝。"
         },
         "bn": {
-          "title": "গ্রিসে অ্যারিস্টটলের পাঠদানের হলে হাজার হাজার নুড়িপাথরে গড়া প্রাচীন মোজাইক মেঝে আবিষ্কার",
-          "summary": "উত্তর গ্রিসের প্রত্নতাত্ত্বিকরা হাজার হাজার ছোট নুড়িপাথরে তৈরি একটি মেঝে আবিষ্কার করেছেন, যা ২,৫০০ বছর পুরোনো। এটি মিয়েজায় একটি রাজকীয় বিদ্যালয়ের ভেতরে অবস্থিত, যেখানে অ্যারিস্টটল তরুণ আলেকজান্ডার দ্য গ্রেটকে শিক্ষা দিয়েছিলেন।"
+          "title": "অ্যারিস্টটলের পড়ানোর হলে গ্রিকরা খুঁজে পেলেন হাজার হাজার নুড়িপাথরে তৈরি প্রাচীন মোজাইক মেঝে",
+          "summary": "উত্তর গ্রিসের প্রত্নতত্ত্ববিদরা হাজার হাজার ছোট নুড়িপাথরে তৈরি একটি মোজাইক মেঝে আবিষ্কার করেছেন, যা ২,৫০০ বছর আগে নির্মিত। এটি মিয়েজায় একটি রাজকীয় বিদ্যালয়ে অবস্থিত, যেখানে অ্যারিস্টটল তরুণ আলেকজান্ডার দ্য গ্রেটকে পড়াতেন।"
         },
         "de": {
-          "title": "Archäologen in Griechenland entdecken antiken Mosaikboden aus Tausenden Kieselsteinen in der Halle, in der Aristoteles lehrte",
-          "summary": "Archäologen in Nordgriechenland haben einen Boden aus Tausenden winziger Kieselsteine freigelegt, der 2.500 Jahre alt ist. Er befindet sich in Mieza, in einer königlichen Schule, in der Aristoteles den jungen Alexander den Großen unterrichtete."
+          "title": "Griechen entdecken in der Halle, in der Aristoteles lehrte, einen antiken Mosaikboden aus Tausenden Kieselsteinen",
+          "summary": "Archäologen in Nordgriechenland haben einen Mosaikboden aus Tausenden winziger Kieselsteine freigelegt, der vor 2.500 Jahren angelegt wurde. Er befindet sich in Mieza, in einer königlichen Schule, in der Aristoteles den jungen Alexander den Großen unterrichtete."
         },
         "hi": {
-          "title": "यूनानी पुरातत्वविदों को उस सभागार में प्राचीन मोज़ेक फर्श मिला, जहाँ अरस्तू पढ़ाते थे; यह हज़ारों कंकड़ों से बना है",
-          "summary": "उत्तरी यूनान के पुरातत्वविदों को हज़ारों छोटे कंकड़ों से बना एक फर्श मिला है, जो 2,500 साल पुराना है। यह मिएज़ा में एक शाही विद्यालय के भीतर स्थित है, जहाँ अरस्तू ने युवा सिकंदर महान को पढ़ाया था।"
+          "title": "यूनानी पुरातत्वविदों को उस हॉल में प्राचीन मोज़ेक फ़र्श मिला जहाँ अरस्तू पढ़ाते थे, हज़ारों कंकड़ों से बना",
+          "summary": "उत्तरी यूनान के पुरातत्वविदों को हज़ारों छोटे कंकड़ों से बना एक मोज़ेक फ़र्श मिला है, जो 2,500 साल पहले बनाया गया था। यह मिएज़ा में एक शाही विद्यालय में है, जहाँ अरस्तू ने युवा सिकंदर महान को पढ़ाया था।"
         },
         "pt": {
-          "title": "Gregos descobrem antigo piso de mosaico no salão onde Aristóteles ensinava, feito de milhares de seixos",
-          "summary": "Arqueólogos do norte da Grécia descobriram um piso feito de milhares de pequenos seixos, com 2.500 anos. Fica em Mieza, dentro de uma escola real onde Aristóteles ensinou o jovem Alexandre, o Grande."
+          "title": "Gregos descobrem piso de mosaico antigo, feito de milhares de seixos, em salão onde Aristóteles ensinava",
+          "summary": "Arqueólogos do norte da Grécia descobriram um piso de mosaico feito de milhares de pequenos seixos, construído há 2.500 anos. Ele fica em Mieza, numa escola real onde Aristóteles ensinou o jovem Alexandre, o Grande."
         },
         "ja": {
-          "title": "ギリシャで、アリストテレスが教えた広間から、数千個の小石でできた古代のモザイク床が見つかる",
-          "summary": "ギリシャ北部の考古学者たちが、数千個の小さな小石でできた、2500年前の床を発見しました。床はミエザにある王立の学校の中にあり、アリストテレスが若き日のアレクサンドロス大王を教えた場所です。"
+          "title": "アリストテレスが教えた広間で、数千の小石による古代のモザイク床をギリシャで発見",
+          "summary": "ギリシャ北部の考古学者たちが、2500年前に作られた、数千の小さな小石でできたモザイクの床を発見しました。場所はミエザにある王立の学び舎で、アリストテレスが若きアレクサンドロス大王を教えた所です。"
         },
         "es": {
-          "title": "Unos arqueólogos griegos descubren un antiguo suelo de mosaico, hecho de miles de guijarros, en la sala donde enseñó Aristóteles",
-          "summary": "Arqueólogos del norte de Grecia han descubierto un suelo hecho de miles de diminutos guijarros, que se remonta a hace 2500 años. Se encuentra en Mieza, dentro de una escuela real donde Aristóteles enseñó al joven Alejandro Magno."
+          "title": "En Grecia descubren un antiguo mosaico de miles de guijarros en el salón donde enseñó Aristóteles",
+          "summary": "Arqueólogos del norte de Grecia han descubierto un suelo de mosaico hecho con miles de pequeños guijarros, construido hace 2500 años. Se encuentra en Mieza, en una escuela real donde Aristóteles enseñó al joven Alejandro Magno."
         },
         "ru": {
-          "title": "В Греции нашли древний мозаичный пол из тысяч гальки в зале, где преподавал Аристотель",
-          "summary": "Археологи на севере Греции обнаружили пол из тысяч крошечных камешков возрастом 2500 лет. Он находится в Мьезе, в царской школе, где Аристотель обучал юного Александра Македонского."
+          "title": "В Греции обнаружили древний мозаичный пол из тысяч галек в зале, где преподавал Аристотель",
+          "summary": "Археологи на севере Греции обнаружили мозаичный пол из тысяч мелких галек, созданный 2500 лет назад. Он находится в Миезе, в царской школе, где Аристотель обучал юного Александра Македонского."
         },
         "it": {
-          "title": "In Grecia scoperto un antico pavimento a mosaico di migliaia di ciottoli nella sala dove insegnò Aristotele",
-          "summary": "Archeologi della Grecia settentrionale hanno scoperto un pavimento fatto di migliaia di minuscoli ciottoli, risalente a 2.500 anni fa. Si trova a Mieza, all'interno di una scuola reale dove Aristotele insegnò al giovane Alessandro Magno."
+          "title": "In Grecia scoperto un antico mosaico di migliaia di ciottoli nella sala dove insegnava Aristotele",
+          "summary": "Archeologi della Grecia settentrionale hanno scoperto un pavimento a mosaico fatto di migliaia di minuscoli ciottoli, costruito 2500 anni fa. Si trova a Mieza, in una scuola reale dove Aristotele insegnò al giovane Alessandro Magno."
         },
         "ar": {
-          "title": "يونانيون يكتشفون أرضية فسيفساء قديمة في القاعة التي درّس فيها أرسطو، مصنوعة من آلاف الحصى",
-          "summary": "اكتشف علماء الآثار في شمال اليونان أرضية مصنوعة من آلاف الحصى الصغيرة، يعود تاريخها إلى 2500 عام. وتقع في مدينة مييزا، داخل مدرسة ملكية علّم فيها أرسطو الإسكندر الأكبر وهو شاب."
+          "title": "اليونانيون يكتشفون أرضية فسيفساء قديمة في قاعة كان يدرّس فيها أرسطو، مصنوعة من آلاف الحصى",
+          "summary": "اكتشف علماء آثار في شمال اليونان أرضية فسيفساء مصنوعة من آلاف الحصى الصغيرة، بُنيت قبل 2500 عام. وتقع في مييزا، داخل مدرسة ملكية كان أرسطو يعلّم فيها الإسكندر الأكبر وهو شاب."
         },
         "id": {
-          "title": "Warga Yunani Temukan Lantai Mosaik Kuno di Aula Tempat Aristoteles Mengajar, Terbuat dari Ribuan Kerikil",
-          "summary": "Para arkeolog di Yunani Utara menemukan lantai yang terbuat dari ribuan kerikil kecil, berasal dari 2.500 tahun lalu. Lantai itu berada di Mieza, di dalam sebuah sekolah kerajaan tempat Aristoteles mengajar Alexander Agung yang masih muda."
+          "title": "Warga Yunani Temukan Lantai Mosaik Kuno di Aula Tempat Aristoteles Mengajar, Tersusun dari Ribuan Kerikil",
+          "summary": "Para arkeolog di Yunani Utara menemukan lantai mosaik yang tersusun dari ribuan kerikil kecil, dibangun 2.500 tahun lalu. Lantai itu berada di Mieza, di sebuah sekolah kerajaan tempat Aristoteles mengajar Aleksander Agung yang masih muda."
         },
         "fr": {
-          "title": "Des archéologues grecs découvrent un ancien sol en mosaïque, fait de milliers de galets, dans la salle où enseignait Aristote",
-          "summary": "Des archéologues du nord de la Grèce ont mis au jour un sol composé de milliers de minuscules galets, vieux de 2 500 ans. Il se trouve à Mieza, dans une école royale où Aristote enseignait au jeune Alexandre le Grand."
+          "title": "Des archéologues grecs découvrent un ancien sol en mosaïque, fait de milliers de galets, dans la salle où Aristote enseignait",
+          "summary": "Des archéologues du nord de la Grèce ont mis au jour un sol en mosaïque composé de milliers de minuscules galets, réalisé il y a 2 500 ans. Il se trouve à Mieza, dans une école royale où Aristote enseignait au jeune Alexandre le Grand."
         },
         "ur": {
-          "title": "یونانی ماہرین نے اس ہال میں قدیم موزیک فرش دریافت کر لیا جہاں ارسطو پڑھاتے تھے، ہزاروں کنکریوں سے بنا ہوا",
-          "summary": "شمالی یونان میں ماہرینِ آثارِ قدیمہ نے ہزاروں چھوٹی چھوٹی کنکریوں سے بنا ایک فرش دریافت کیا ہے، جو 2,500 سال پرانا ہے۔ یہ میزا میں ایک شاہی درسگاہ کے اندر واقع ہے، جہاں ارسطو نوجوان سکندرِ اعظم کو پڑھاتے تھے۔"
+          "title": "یونانی ماہرین نے اس ہال میں قدیم موزیک فرش دریافت کر لیا جہاں ارسطو پڑھاتے تھے، جو ہزاروں کنکریوں سے بنا ہے",
+          "summary": "شمالی یونان کے ماہرینِ آثارِ قدیمہ نے ہزاروں چھوٹی کنکریوں سے بنا ایک موزیک فرش دریافت کیا ہے، جو 2,500 سال پہلے تعمیر کیا گیا تھا۔ یہ میزا میں ایک شاہی مدرسے میں واقع ہے، جہاں ارسطو نوجوان سکندرِ اعظم کو پڑھاتے تھے۔"
         }
       }
     },
     {
       "title": "The Moon may be hiding 100 million years of exploding stars",
-      "summary": "Researchers at the University of Hawai‘i have built a mathematical model showing how meteorite impacts mix and bury stardust from distant supernovas on the Moon. It matched samples gathered during the Apollo missions, hinting that the surface holds a record of exploding stars going back 100 million years or more.",
+      "summary": "Researchers at the University of Hawai‘i built a mathematical model showing how meteorite impacts mix and bury stardust from distant supernovas on the Moon. It matched samples from the Apollo missions, hinting at a record reaching back 100 million years or more.",
       "source": "ScienceDaily",
       "published": "2026-12-27",
       "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
       "translations": {
         "zh": {
-          "title": "月球上可能藏着长达1亿年的恒星爆炸记录",
-          "summary": "夏威夷大学的研究人员建立了一个数学模型，展示了陨石撞击如何将来自遥远超新星的星尘混合并掩埋在月球上。该模型与阿波罗任务采集的样本相吻合，这表明月球表面保存着可追溯至1亿年或更久以前的恒星爆炸记录。"
+          "title": "月球上可能藏有1亿年的超新星爆发记录",
+          "summary": "夏威夷大学的研究人员建立了一个数学模型，展示陨石撞击如何在月球上混合并掩埋来自遥远超新星的星尘。该模型与阿波罗任务采集的样本相吻合，暗示月球上可能保存着可追溯到1亿年或更久以前的记录。"
         },
         "bn": {
-          "title": "চাঁদ হয়তো ১০ কোটি বছরের তারা বিস্ফোরণের ইতিহাস লুকিয়ে রেখেছে",
-          "summary": "হাওয়াই বিশ্ববিদ্যালয়ের গবেষকরা একটি গাণিতিক মডেল তৈরি করেছেন, যা দেখায় উল্কাপিণ্ডের আঘাতে দূরের সুপারনোভার নক্ষত্রধূলি কীভাবে চাঁদের ওপর মিশে যায় ও চাপা পড়ে। মডেলটি অ্যাপোলো অভিযানে সংগৃহীত নমুনার সঙ্গে মিলে গেছে, যা ইঙ্গিত দেয় যে চাঁদের পৃষ্ঠে ১০ কোটি বছর বা তারও বেশি সময় আগের তারা বিস্ফোরণের নথি রয়েছে।"
+          "title": "চাঁদ হয়তো ১০ কোটি বছরের বিস্ফোরিত তারার ইতিহাস লুকিয়ে রেখেছে",
+          "summary": "হাওয়াই বিশ্ববিদ্যালয়ের গবেষকরা একটি গাণিতিক মডেল তৈরি করেছেন, যা দেখায় উল্কাপিণ্ডের আঘাত কীভাবে চাঁদে দূরের সুপারনোভার নক্ষত্রধূলিকে মিশিয়ে ও চাপা দিয়ে দেয়। এটি অ্যাপোলো অভিযানের নমুনার সঙ্গে মিলে গেছে, যা ১০ কোটি বছর বা তারও বেশি সময় পেছনে বিস্তৃত একটি নথির ইঙ্গিত দেয়।"
         },
         "de": {
-          "title": "Der Mond birgt möglicherweise 100 Millionen Jahre explodierender Sterne",
-          "summary": "Forschende der University of Hawaiʻi haben ein mathematisches Modell entwickelt, das zeigt, wie Meteoriteneinschläge den Sternenstaub ferner Supernovae auf dem Mond vermischen und begraben. Es stimmte mit Proben der Apollo-Missionen überein, was darauf hindeutet, dass die Oberfläche eine Aufzeichnung explodierender Sterne aus 100 Millionen Jahren oder mehr enthält."
+          "title": "Der Mond birgt womöglich 100 Millionen Jahre explodierender Sterne",
+          "summary": "Forschende der University of Hawaiʻi entwickelten ein mathematisches Modell, das zeigt, wie Meteoriteneinschläge auf dem Mond Sternenstaub ferner Supernovae vermischen und vergraben. Es stimmte mit Proben der Apollo-Missionen überein und deutet auf ein Archiv hin, das 100 Millionen Jahre oder mehr zurückreicht."
         },
         "hi": {
-          "title": "चंद्रमा शायद 10 करोड़ साल के विस्फोटित तारों का रिकॉर्ड छिपाए हुए है",
-          "summary": "हवाई विश्वविद्यालय के शोधकर्ताओं ने एक गणितीय मॉडल बनाया है, जो दिखाता है कि उल्कापिंडों की टक्कर दूर के सुपरनोवा की तारा-धूल को चंद्रमा पर कैसे मिलाती और दबाती है। यह मॉडल अपोलो अभियानों में जुटाए गए नमूनों से मेल खाया, जो संकेत देता है कि चंद्रमा की सतह पर 10 करोड़ साल या उससे भी पहले तक के विस्फोटित तारों का रिकॉर्ड मौजूद है।"
+          "title": "चंद्रमा शायद 10 करोड़ साल के तारों के विस्फोटों को छिपाए हुए है",
+          "summary": "हवाई विश्वविद्यालय के शोधकर्ताओं ने एक गणितीय मॉडल बनाया, जो दिखाता है कि उल्कापिंडों की टक्करें चंद्रमा पर दूर के सुपरनोवा की तारा-धूल को कैसे मिलाती और दबा देती हैं। यह अपोलो अभियानों के नमूनों से मेल खाता है, जो 10 करोड़ साल या उससे भी पुराने रिकॉर्ड का संकेत देता है।"
         },
         "pt": {
           "title": "A Lua pode estar guardando 100 milhões de anos de estrelas que explodiram",
-          "summary": "Pesquisadores da Universidade do Havaí criaram um modelo matemático que mostra como impactos de meteoritos misturam e enterram na Lua a poeira estelar de supernovas distantes. O modelo coincidiu com amostras coletadas nas missões Apollo, sugerindo que a superfície guarda um registro de estrelas que explodiram há 100 milhões de anos ou mais."
+          "summary": "Pesquisadores da Universidade do Havaí criaram um modelo matemático que mostra como impactos de meteoritos misturam e enterram na Lua a poeira estelar de supernovas distantes. O modelo coincidiu com amostras das missões Apollo, sugerindo um registro que remonta a 100 milhões de anos ou mais."
         },
         "ja": {
-          "title": "月は1億年分の星の爆発の記録を隠しているかもしれない",
-          "summary": "ハワイ大学の研究者たちは、隕石の衝突によって遠い超新星の星のちりが月でどのように混ざり、埋もれていくかを示す数理モデルを作りました。このモデルはアポロ計画で集められた試料と一致し、月の表面に1億年以上前までさかのぼる星の爆発の記録が残っている可能性を示しています。"
+          "title": "月には1億年分の星の爆発が隠れているかもしれない",
+          "summary": "ハワイ大学の研究者たちは、隕石の衝突が遠くの超新星の星くずを月面でどのように混ぜ、埋めていくかを示す数理モデルを作りました。このモデルはアポロ計画の試料と一致し、1億年以上前にさかのぼる記録があることを示唆しています。"
         },
         "es": {
-          "title": "La Luna podría estar guardando 100 millones de años de estrellas que explotaron",
-          "summary": "Investigadores de la Universidad de Hawái han creado un modelo matemático que muestra cómo los impactos de meteoritos mezclan y entierran en la Luna polvo estelar de supernovas lejanas. El modelo coincidió con las muestras recogidas durante las misiones Apolo, lo que sugiere que la superficie conserva un registro de estrellas que explotaron hace 100 millones de años o más."
+          "title": "La Luna podría esconder 100 millones de años de estrellas en explosión",
+          "summary": "Investigadores de la Universidad de Hawái crearon un modelo matemático que muestra cómo los impactos de meteoritos mezclan y entierran en la Luna el polvo estelar de supernovas lejanas. Coincidió con muestras de las misiones Apolo, lo que sugiere un registro que se remonta a 100 millones de años o más."
         },
         "ru": {
           "title": "Луна может хранить следы взрывов звёзд за 100 миллионов лет",
-          "summary": "Исследователи из Гавайского университета построили математическую модель, показывающую, как падения метеоритов перемешивают и погребают на Луне звёздную пыль далёких сверхновых. Модель совпала с образцами, собранными во время миссий «Аполлон», что говорит о том, что поверхность хранит летопись взрывов звёзд за 100 миллионов лет и более."
+          "summary": "Исследователи из Гавайского университета построили математическую модель, показывающую, как падения метеоритов перемешивают и погребают на Луне звёздную пыль далёких сверхновых. Модель совпала с образцами миссий «Аполлон», что намекает на летопись, уходящую на 100 миллионов лет или больше."
         },
         "it": {
-          "title": "La Luna potrebbe custodire 100 milioni di anni di stelle esplose",
-          "summary": "Alcuni ricercatori dell'Università delle Hawaii hanno creato un modello matematico che mostra come gli impatti dei meteoriti mescolino e seppelliscano sulla Luna la polvere di stelle di supernove lontane. Il modello ha corrisposto ai campioni raccolti durante le missioni Apollo, suggerendo che la superficie conservi la traccia di stelle esplose fino a 100 milioni di anni fa o più."
+          "title": "La Luna potrebbe nascondere 100 milioni di anni di stelle esplose",
+          "summary": "I ricercatori dell'Università delle Hawaii hanno creato un modello matematico che mostra come gli impatti di meteoriti mescolino e seppelliscano sulla Luna la polvere di stelle di supernove lontane. Il modello ha coinciso con i campioni delle missioni Apollo, suggerendo una testimonianza che risale a 100 milioni di anni fa o più."
         },
         "ar": {
-          "title": "قد يخفي القمر 100 مليون عام من النجوم المنفجرة",
-          "summary": "بنى باحثون في جامعة هاواي نموذجًا رياضيًا يوضح كيف تخلط اصطدامات النيازك غبار النجوم القادم من مستعرات عظمى بعيدة وتدفنه على سطح القمر. وقد تطابق النموذج مع عينات جُمعت خلال بعثات أبولو، ما يلمح إلى أن السطح يحتفظ بسجل للنجوم المنفجرة يعود إلى 100 مليون عام أو أكثر."
+          "title": "قد يخفي القمر 100 مليون سنة من انفجارات النجوم",
+          "summary": "بنى باحثون في جامعة هاواي نموذجًا رياضيًا يوضح كيف تخلط ارتطامات النيازك غبار النجوم القادم من المستعرات العظمى البعيدة على القمر وتدفنه. وقد طابق النموذج عينات من بعثات أبولو، مما يوحي بسجل يمتد إلى 100 مليون سنة أو أكثر."
         },
         "id": {
-          "title": "Bulan Mungkin Menyimpan Jejak 100 Juta Tahun Bintang yang Meledak",
-          "summary": "Para peneliti di Universitas Hawai‘i membuat model matematika yang menunjukkan bagaimana tumbukan meteorit mencampur dan mengubur debu bintang dari supernova yang jauh di Bulan. Model itu cocok dengan sampel yang dikumpulkan selama misi Apollo, dan mengisyaratkan bahwa permukaan Bulan menyimpan catatan bintang meledak hingga 100 juta tahun atau lebih."
+          "title": "Bulan mungkin menyimpan jejak 100 juta tahun ledakan bintang",
+          "summary": "Para peneliti di Universitas Hawai‘i membuat model matematika yang menunjukkan bagaimana tumbukan meteorit mengaduk dan mengubur debu bintang dari supernova yang jauh di Bulan. Model itu cocok dengan sampel dari misi Apollo, yang mengisyaratkan adanya catatan yang menjangkau 100 juta tahun atau lebih."
         },
         "fr": {
-          "title": "La Lune cache peut-être 100 millions d'années d'étoiles qui explosent",
-          "summary": "Des chercheurs de l'Université d'Hawaï ont élaboré un modèle mathématique qui montre comment les impacts de météorites mélangent et enfouissent sur la Lune la poussière d'étoiles issue de supernovas lointaines. Ce modèle correspond aux échantillons rapportés par les missions Apollo, ce qui laisse penser que la surface conserve la trace d'étoiles explosées depuis 100 millions d'années ou plus."
+          "title": "La Lune pourrait cacher 100 millions d'années d'étoiles en explosion",
+          "summary": "Des chercheurs de l'université d'Hawaï ont conçu un modèle mathématique montrant comment les impacts de météorites mélangent et enfouissent sur la Lune la poussière d'étoiles issue de supernovæ lointaines. Il correspondait aux échantillons des missions Apollo, ce qui laisse entrevoir un registre remontant à 100 millions d'années ou plus."
         },
         "ur": {
-          "title": "چاند شاید 100 ملین سال کے پھٹتے ستاروں کا ریکارڈ چھپائے ہوئے ہے",
-          "summary": "یونیورسٹی آف ہوائی کے محققین نے ایک ریاضیاتی ماڈل بنایا ہے جو دکھاتا ہے کہ شہابیوں کے ٹکراؤ دور دراز سپرنووا کی ستاروں کی گرد کو چاند پر کیسے ملاتے اور دباتے ہیں۔ یہ ماڈل اپولو مشنوں کے دوران جمع کیے گئے نمونوں سے مطابقت رکھتا ہے، جس سے اشارہ ملتا ہے کہ چاند کی سطح میں 100 ملین سال یا اس سے زیادہ عرصے کے پھٹتے ستاروں کا ریکارڈ محفوظ ہے۔"
+          "title": "چاند شاید پھٹتے ستاروں کے 10 کروڑ سال چھپائے ہوئے ہو",
+          "summary": "یونیورسٹی آف ہوائی کے محققین نے ایک ریاضیاتی ماڈل بنایا جو دکھاتا ہے کہ شہابیوں کے ٹکراؤ چاند پر دور دراز سپرنووا کی ستارہ گرد کو کس طرح ملاتے اور دباتے ہیں۔ یہ ماڈل اپولو مشنوں کے نمونوں سے مطابقت رکھتا تھا، جو 10 کروڑ سال یا اس سے بھی پرانے ریکارڈ کی طرف اشارہ کرتا ہے۔"
         }
       }
     }
