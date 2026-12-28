@@ -485,13 +485,35 @@ def fetch(url: str, timeout: int = 20) -> bytes:
     raise RuntimeError(last_problem or "could not download")
 
 
+def fresh_address(url: str, now: datetime) -> str:
+    """The feed address with a small extra parameter that changes every hour.
+
+    Some sites serve their feed through a cache that keeps an old copy for many
+    hours, and which copy you get depends on where you are: GitHub's servers were
+    shown a copy of The Optimist Daily's feed without the day's new articles. A
+    slightly different address gets a fresh copy, and the hourly value means the
+    site still sees at most one fresh request an hour.
+    """
+    parts = urllib.parse.urlsplit(url)
+    query = parts.query + ("&" if parts.query else "") + f"mb={now:%Y%m%d%H}"
+    return urllib.parse.urlunsplit(parts._replace(query=query))
+
+
+def fetch_feed(url: str) -> bytes:
+    """Download a feed, fresh if possible; if the site refuses the changed address, use the plain one."""
+    try:
+        return fetch(fresh_address(url, now_utc()))
+    except RuntimeError:
+        return fetch(url)
+
+
 def read_all_feeds(feeds: list[dict]) -> tuple[list[dict], list[dict]]:
     """Return (articles, feed reports)."""
     articles, reports = [], []
     for feed in feeds:
         report = {"name": feed["name"], "url": feed["url"], "ok": False, "items": 0, "problem": ""}
         try:
-            items = parse_feed(fetch(feed["url"]))
+            items = parse_feed(fetch_feed(feed["url"]))
             report.update(ok=True, items=len(items))
             for item in items:
                 item["source"] = feed["name"]
@@ -1478,7 +1500,7 @@ def cmd_test_feeds() -> None:
     now = now_utc()
     for feed in load_feeds():
         try:
-            items = parse_feed(fetch(feed["url"]))
+            items = parse_feed(fetch_feed(feed["url"]))
         except Exception as exc:
             print(f"FAILED  {feed['name']}: {safe(exc, 160)}")
             continue

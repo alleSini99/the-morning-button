@@ -39,6 +39,7 @@ Open `config/feeds.txt`. Each line is `Name | feed address`. The name is what th
 - Keep between 5 and 20 feeds switched on (the self-check complains otherwise). More feeds mean more stories to choose from.
 - Feeds with the same name (like the three ScienceDaily feeds) count as one source, which may give Claude at most 8 articles a day.
 - Before adding a site, look at its terms of use. Some sites only allow personal use of their feeds.
+- The job asks each site for a fresh copy of its feed (it adds `mb=` and the current hour to the address), because some sites keep old copies in a cache for many hours. If a site refuses that address, the plain one is used.
 
 ## Change the rules
 

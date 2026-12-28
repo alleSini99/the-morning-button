@@ -105,6 +105,26 @@ class Links(unittest.TestCase):
         self.assertFalse(m.matches_skip_word({"title": "Shopping street turns green", "categories": []}, words))
 
 
+class FreshFeeds(unittest.TestCase):
+    def test_address_changes_every_hour(self):
+        self.assertEqual(m.fresh_address("https://www.example.org/feed/", NOW),
+                         "https://www.example.org/feed/?mb=2026122305")
+        self.assertEqual(m.fresh_address("https://www.example.org/rss?level=green", NOW),
+                         "https://www.example.org/rss?level=green&mb=2026122305")
+
+    def test_plain_address_if_the_fresh_one_fails(self):
+        calls = []
+        def fake_fetch(url, timeout=20):
+            calls.append(url)
+            if "mb=" in url:
+                raise RuntimeError("HTTP 400")
+            return b"<rss/>"
+        with mock.patch.object(m, "fetch", fake_fetch):
+            self.assertEqual(m.fetch_feed("https://www.example.org/feed/"), b"<rss/>")
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(calls[1], "https://www.example.org/feed/")
+
+
 class Candidates(unittest.TestCase):
     def test_filters_and_ids(self):
         history = [{"date": "2026-12-20", "title": "Old story about otters", "link": "https://example.org/otters"}]
