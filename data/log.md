@@ -5,6 +5,40 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2026-12-29: 7 stories
+
+1. [Women farmers in India revive threatened Himalayan medicinal plants](https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/) · Mongabay  
+   Why: A community farming solution that helps threatened plants recover and could be copied elsewhere.  
+   Summary: Some women farmers in the Indian Himalayas are growing rare medicinal herbs that are declining in the wild. By cultivating them in Uttarakhand, they are helping restore high-elevation species such as kutki.
+2. [New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%](https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/) · Good News Network  
+   Why: A health technology already in hospital use with a measured benefit for patients.  
+   Summary: Hospitals in China have begun using a new kind of CT scanner that counts individual photons. It can lower a patient's radiation exposure by up to 90%, after a decade of development by Neusoft Medical Systems.
+3. [A wireless eye implant is helping people with macular degeneration read again](https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/) · The Optimist Daily  
+   Why: A medical technology helping people see and read, though the feed gives few details.  
+   Summary: A wireless implant placed in the eye is helping people with macular degeneration read again. It was named among the notable science breakthroughs of 2026 by one editorial team.
+4. [Volunteering in America Surges to Highest Rate on Record According to Two-Year Study](https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/) · Good News Network  
+   Why: A measured community story about people helping each other.  
+   Summary: A survey covering two years found that 83.8 million Americans gave time through an organization in 2025. Researchers say it was the strongest year for formal volunteering ever recorded, with nearly 1 in 3 people taking part.
+5. [99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate](https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/) · Good News Network  
+   Why: A warm education story with a lesson that travels widely.  
+   Summary: Ed Cerni, aged 99, has become the oldest graduate in the history of the University of Central Florida. He reached this goal after decades, showing that dreams can be pursued at any age.
+6. [Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees](https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/) · Mongabay  
+   Why: A practical research step supporting forest growth in two countries.  
+   Summary: A study in Rwanda and Tanzania has come up with a fairer method of counting trees. The two countries look quite different from above, yet both hope to grow their tree cover.
+7. [Rare 140,000-year-old bone reveals new secrets of a mysterious human relative](https://www.sciencedaily.com/releases/2026/12/261220235624.htm) · ScienceDaily  
+   Why: A real and interesting discovery, placed last as pure science.  
+   Summary: In a cave in Southwest China, scientists have found the first known Denisovan forearm bone, plus four other fossils. Its features combine Neanderthal-like and modern human traits, offering new hints about how these ancient people lived.
+
+- **Left out:** [Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again](https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/) · Good News Network  
+  Why: Mainly a city plan for future work, and local in scope.
+- **Left out:** [Vitamin D could cut cancer deaths by 13%, but only for certain people](https://www.sciencedaily.com/releases/2026/12/261220235612.htm) · ScienceDaily  
+  Why: Based on an observational analysis with a conditional claim, so it is too uncertain.
+- **Left out:** [12 reasons to be optimistic about global health in 2027](https://news.un.org/feed/view/en/story/2026/12/1169075) · UN News  
+  Why: A round-up of many items rather than one specific story.
+
+_35 candidates from 14 of 14 feeds, last 24 hours._
+
+
 ## 2026-12-28: 9 stories
 
 1. [How Niger restored 5 million hectares without planting a single tree](https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/) · The Optimist Daily  

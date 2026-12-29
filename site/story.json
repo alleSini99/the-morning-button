@@ -1,554 +1,432 @@
 {
   "version": 2,
-  "date": "2026-12-28",
-  "picked_at": "2026-12-28T10:19:03Z",
+  "date": "2026-12-29",
+  "picked_at": "2026-12-29T04:58:47Z",
   "stories": [
     {
-      "title": "How Niger restored 5 million hectares without planting a single tree",
-      "summary": "Niger has restored 5 million hectares of land, and it did so without planting any trees. The result points to a way that large damaged landscapes can recover, which other countries might study and learn from.",
-      "source": "The Optimist Daily",
-      "published": "2026-12-28",
-      "link": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
-      "translations": {
-        "zh": {
-          "title": "尼日尔如何在不种一棵树的情况下恢复了500万公顷土地",
-          "summary": "尼日尔已经恢复了500万公顷的土地，而且没有种植任何树木。这一成果为大片受损地貌的恢复指出了一条路径，其他国家也许可以研究和借鉴。"
-        },
-        "bn": {
-          "title": "নাইজার কীভাবে একটি গাছও না লাগিয়ে ৫০ লক্ষ হেক্টর জমি পুনরুদ্ধার করল",
-          "summary": "নাইজার ৫০ লক্ষ হেক্টর জমি পুনরুদ্ধার করেছে, আর এটি করতে গিয়ে তারা কোনো গাছ লাগায়নি। এই ফলাফল দেখায় বড় ক্ষতিগ্রস্ত ভূখণ্ড কীভাবে আবার সেরে উঠতে পারে, যা অন্যান্য দেশ অধ্যয়ন করে শিখতে পারে।"
-        },
-        "de": {
-          "title": "Wie Niger 5 Millionen Hektar Land wiederherstellte, ohne einen einzigen Baum zu pflanzen",
-          "summary": "Niger hat 5 Millionen Hektar Land wiederhergestellt, und zwar ohne einen einzigen Baum zu pflanzen. Das Ergebnis zeigt einen Weg, wie sich große geschädigte Landschaften erholen können, den andere Länder untersuchen und von dem sie lernen könnten."
-        },
-        "hi": {
-          "title": "नाइजर ने एक भी पेड़ लगाए बिना 50 लाख हेक्टेयर भूमि को कैसे बहाल किया",
-          "summary": "नाइजर ने 50 लाख हेक्टेयर भूमि को बहाल किया है, और यह काम उसने कोई पेड़ लगाए बिना किया। यह नतीजा दिखाता है कि बड़े बिगड़े हुए भू-भाग कैसे फिर से ठीक हो सकते हैं, जिससे दूसरे देश भी सीख ले सकते हैं।"
-        },
-        "pt": {
-          "title": "Como o Níger recuperou 5 milhões de hectares sem plantar uma única árvore",
-          "summary": "O Níger recuperou 5 milhões de hectares de terra, e fez isso sem plantar nenhuma árvore. O resultado aponta um caminho para a recuperação de grandes paisagens degradadas, que outros países podem estudar e aprender."
-        },
-        "ja": {
-          "title": "ニジェールは木を一本も植えずに500万ヘクタールをどう回復させたのか",
-          "summary": "ニジェールは500万ヘクタールの土地を回復させましたが、木は一本も植えませんでした。この成果は、傷んだ広大な土地が回復しうる道筋を示しており、ほかの国々も学べるかもしれません。"
-        },
-        "es": {
-          "title": "Cómo Níger recuperó 5 millones de hectáreas sin plantar un solo árbol",
-          "summary": "Níger ha recuperado 5 millones de hectáreas de tierra, y lo ha hecho sin plantar ningún árbol. El resultado apunta a una forma en que grandes paisajes dañados pueden recuperarse, y otros países podrían estudiarla y aprender de ella."
-        },
-        "ru": {
-          "title": "Как Нигер восстановил 5 миллионов гектаров, не посадив ни одного дерева",
-          "summary": "Нигер восстановил 5 миллионов гектаров земли, и сделал это, не посадив ни одного дерева. Этот результат показывает, как могут восстанавливаться большие повреждённые ландшафты, и другие страны могли бы изучить этот опыт и поучиться у него."
-        },
-        "it": {
-          "title": "Come il Niger ha ripristinato 5 milioni di ettari senza piantare un solo albero",
-          "summary": "Il Niger ha ripristinato 5 milioni di ettari di terreno, e lo ha fatto senza piantare alcun albero. Il risultato indica un modo in cui grandi paesaggi danneggiati possono riprendersi, che altri Paesi potrebbero studiare e da cui potrebbero imparare."
-        },
-        "ar": {
-          "title": "كيف استعادت النيجر 5 ملايين هكتار دون أن تزرع شجرة واحدة",
-          "summary": "استعادت النيجر 5 ملايين هكتار من أراضيها، وفعلت ذلك دون زراعة أي أشجار. وتشير هذه النتيجة إلى طريقة يمكن بها للمساحات الكبيرة المتضررة أن تتعافى، وقد تدرسها دول أخرى وتتعلم منها."
-        },
-        "id": {
-          "title": "Bagaimana Niger memulihkan 5 juta hektare tanpa menanam sebatang pun pohon",
-          "summary": "Niger telah memulihkan 5 juta hektare lahan, dan melakukannya tanpa menanam pohon sama sekali. Hasil ini menunjukkan satu cara agar lanskap luas yang rusak bisa pulih, yang mungkin dipelajari dan dipetik pelajarannya oleh negara lain."
-        },
-        "fr": {
-          "title": "Comment le Niger a restauré 5 millions d'hectares sans planter un seul arbre",
-          "summary": "Le Niger a restauré 5 millions d'hectares de terres, et il l'a fait sans planter le moindre arbre. Ce résultat montre comment de vastes paysages dégradés peuvent se rétablir, une piste que d'autres pays pourraient étudier et dont ils pourraient s'inspirer."
-        },
-        "ur": {
-          "title": "نائجر نے ایک بھی درخت لگائے بغیر 50 لاکھ ہیکٹر زمین کیسے بحال کی",
-          "summary": "نائجر نے 50 لاکھ ہیکٹر زمین بحال کی ہے، اور یہ کام اس نے کوئی درخت لگائے بغیر کیا۔ یہ نتیجہ بتاتا ہے کہ بڑے تباہ حال علاقے کس طرح دوبارہ سنبھل سکتے ہیں، جس کا دوسرے ممالک مطالعہ کر کے سبق سیکھ سکتے ہیں۔"
-        }
-      }
-    },
-    {
-      "title": "The Great Bubble Barrier: bubble curtains are intercepting 86 percent of river plastic",
-      "summary": "Bubble curtains placed in rivers are catching 86 percent of the plastic that drifts down them toward the sea. The Great Bubble Barrier shows a practical way to stop plastic waste before it reaches the ocean.",
-      "source": "The Optimist Daily",
-      "published": "2026-12-28",
-      "link": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/",
-      "translations": {
-        "zh": {
-          "title": "“大气泡屏障”：气泡幕拦截了86%的河流塑料",
-          "summary": "设置在河流中的气泡幕，能拦截顺流而下、飘向大海的86%的塑料。“大气泡屏障”展示了一种切实可行的办法，可以在塑料垃圾进入海洋之前将其拦住。"
-        },
-        "bn": {
-          "title": "গ্রেট বাবল ব্যারিয়ার: বুদবুদের পর্দা নদীর ৮৬ শতাংশ প্লাস্টিক আটকে দিচ্ছে",
-          "summary": "নদীতে বসানো বুদবুদের পর্দা সমুদ্রের দিকে ভেসে যাওয়া প্লাস্টিকের ৮৬ শতাংশ আটকে দিচ্ছে। গ্রেট বাবল ব্যারিয়ার দেখায় যে প্লাস্টিক বর্জ্য সাগরে পৌঁছানোর আগেই থামানোর একটি বাস্তব উপায় আছে।"
-        },
-        "de": {
-          "title": "Die Great Bubble Barrier: Blasenvorhänge fangen 86 Prozent des Plastiks in Flüssen ab",
-          "summary": "In Flüssen platzierte Blasenvorhänge fangen 86 Prozent des Plastiks auf, das flussabwärts Richtung Meer treibt. Die Great Bubble Barrier zeigt einen praktischen Weg, Plastikmüll aufzuhalten, bevor er den Ozean erreicht."
-        },
-        "hi": {
-          "title": "द ग्रेट बबल बैरियर: बुलबुलों के पर्दे नदियों के 86 प्रतिशत प्लास्टिक को रोक रहे हैं",
-          "summary": "नदियों में लगाए गए बुलबुलों के पर्दे समुद्र की ओर बहने वाले 86 प्रतिशत प्लास्टिक को पकड़ रहे हैं। द ग्रेट बबल बैरियर दिखाता है कि प्लास्टिक कचरे को महासागर तक पहुँचने से पहले रोकने का एक व्यावहारिक तरीका मौजूद है।"
-        },
-        "pt": {
-          "title": "The Great Bubble Barrier: cortinas de bolhas interceptam 86% do plástico dos rios",
-          "summary": "Cortinas de bolhas instaladas em rios estão capturando 86% do plástico que desce com a correnteza em direção ao mar. A Great Bubble Barrier mostra uma forma prática de deter o lixo plástico antes que ele chegue ao oceano."
-        },
-        "ja": {
-          "title": "グレート・バブル・バリア:泡のカーテンが川のプラスチックの86パーセントを捕集",
-          "summary": "川に設置された泡のカーテンが、海へ流れ下るプラスチックの86パーセントを捕らえています。グレート・バブル・バリアは、プラスチックごみが海に届く前に止める現実的な方法を示しています。"
-        },
-        "es": {
-          "title": "The Great Bubble Barrier: las cortinas de burbujas interceptan el 86 por ciento del plástico de los ríos",
-          "summary": "Las cortinas de burbujas colocadas en los ríos atrapan el 86 por ciento del plástico que arrastra la corriente hacia el mar. The Great Bubble Barrier muestra una forma práctica de detener los residuos plásticos antes de que lleguen al océano."
-        },
-        "ru": {
-          "title": "The Great Bubble Barrier: пузырьковые завесы перехватывают 86 процентов речного пластика",
-          "summary": "Пузырьковые завесы, установленные в реках, задерживают 86 процентов пластика, который течение несёт к морю. The Great Bubble Barrier показывает практичный способ остановить пластиковые отходы до того, как они попадут в океан."
-        },
-        "it": {
-          "title": "The Great Bubble Barrier: le barriere di bolle intercettano l'86 per cento della plastica dei fiumi",
-          "summary": "Le barriere di bolle collocate nei fiumi catturano l'86 per cento della plastica che scende con la corrente verso il mare. The Great Bubble Barrier mostra un modo pratico per fermare i rifiuti di plastica prima che raggiungano l'oceano."
-        },
-        "ar": {
-          "title": "حاجز الفقاعات العظيم: ستائر الفقاعات تعترض 86 في المئة من البلاستيك في الأنهار",
-          "summary": "تلتقط ستائر الفقاعات الموضوعة في الأنهار 86 في المئة من البلاستيك الذي يجرفه التيار نحو البحر. ويُظهر حاجز الفقاعات العظيم طريقة عملية لوقف النفايات البلاستيكية قبل أن تصل إلى المحيط."
-        },
-        "id": {
-          "title": "Great Bubble Barrier: tirai gelembung menahan 86 persen plastik di sungai",
-          "summary": "Tirai gelembung yang dipasang di sungai berhasil menangkap 86 persen plastik yang hanyut menuju laut. Great Bubble Barrier menunjukkan cara praktis untuk menghentikan sampah plastik sebelum mencapai samudra."
-        },
-        "fr": {
-          "title": "La Great Bubble Barrier : des rideaux de bulles interceptent 86 % du plastique des rivières",
-          "summary": "Des rideaux de bulles installés dans les rivières retiennent 86 % du plastique qui descend le courant vers la mer. La Great Bubble Barrier montre une façon concrète d'arrêter les déchets plastiques avant qu'ils n'atteignent l'océan."
-        },
-        "ur": {
-          "title": "گریٹ ببل بیریئر: بلبلوں کے پردے دریاؤں کے 86 فیصد پلاسٹک کو روک رہے ہیں",
-          "summary": "دریاؤں میں لگائے گئے بلبلوں کے پردے سمندر کی طرف بہنے والے 86 فیصد پلاسٹک کو پکڑ لیتے ہیں۔ گریٹ ببل بیریئر ظاہر کرتا ہے کہ پلاسٹک کے کچرے کو سمندر تک پہنچنے سے پہلے روکنے کا ایک عملی طریقہ موجود ہے۔"
-        }
-      }
-    },
-    {
-      "title": "LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
-      "summary": "Los Angeles captured and stored 3.3 billion gallons of stormwater during heavy December rains. That amount matches over 5,000 Olympic-sized pools, an example of how a city can hold on to rain from storms.",
-      "source": "Good News Network",
-      "published": "2026-12-27",
-      "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
-      "translations": {
-        "zh": {
-          "title": "洛杉矶在近期风暴中收集了33亿加仑雨水，相当于5000个奥运会标准游泳池",
-          "summary": "洛杉矶在12月的强降雨期间收集并储存了33亿加仑雨水。这一水量相当于5000多个奥运会标准游泳池，说明一座城市可以留住风暴带来的雨水。"
-        },
-        "bn": {
-          "title": "সাম্প্রতিক ঝড়ে লস অ্যাঞ্জেলেস ৩৩০ কোটি গ্যালন পানি সংগ্রহ করেছে—যা ৫,০০০ অলিম্পিক আকারের সুইমিং পুলের সমান",
-          "summary": "ডিসেম্বরের ভারী বৃষ্টির সময় লস অ্যাঞ্জেলেস ৩৩০ কোটি গ্যালন বৃষ্টির পানি ধরে রেখে সংরক্ষণ করেছে। এই পরিমাণ ৫,০০০-এরও বেশি অলিম্পিক আকারের সুইমিং পুলের সমান, যা দেখায় একটি শহর কীভাবে ঝড়ের বৃষ্টি ধরে রাখতে পারে।"
-        },
-        "de": {
-          "title": "Los Angeles sammelt bei den jüngsten Stürmen 3,3 Milliarden Gallonen Wasser – so viel wie 5.000 olympische Schwimmbecken",
-          "summary": "Los Angeles hat bei den starken Regenfällen im Dezember 3,3 Milliarden Gallonen Regenwasser aufgefangen und gespeichert. Diese Menge entspricht mehr als 5.000 olympischen Schwimmbecken und ist ein Beispiel dafür, wie eine Stadt den Regen von Stürmen festhalten kann."
-        },
-        "hi": {
-          "title": "हाल के तूफ़ानों में लॉस एंजिलिस ने 3.3 अरब गैलन पानी जमा किया, जो 5,000 ओलंपिक आकार के स्विमिंग पूल के बराबर है",
-          "summary": "लॉस एंजिलिस ने दिसंबर की भारी बारिश के दौरान 3.3 अरब गैलन वर्षा जल को रोककर जमा किया। यह मात्रा 5,000 से अधिक ओलंपिक आकार के स्विमिंग पूलों के बराबर है, और यह दिखाती है कि एक शहर तूफ़ानों की बारिश को कैसे सहेज सकता है।"
-        },
-        "pt": {
-          "title": "Los Angeles coleta 3,3 bilhões de galões de água nas tempestades recentes, o equivalente a 5.000 piscinas olímpicas",
-          "summary": "Los Angeles captou e armazenou 3,3 bilhões de galões de água da chuva durante as fortes chuvas de dezembro. Esse volume equivale a mais de 5.000 piscinas olímpicas, um exemplo de como uma cidade pode reter a água das tempestades."
-        },
-        "ja": {
-          "title": "ロサンゼルス、最近の嵐で33億ガロンの水を確保、オリンピックプール5,000杯分に相当",
-          "summary": "ロサンゼルスは12月の大雨の間に、33億ガロンの雨水を集めて貯めました。この量はオリンピックサイズのプール5,000杯以上に相当し、都市が嵐の雨をためておける一例です。"
-        },
-        "es": {
-          "title": "Los Ángeles recoge 3300 millones de galones de agua durante las tormentas recientes, el equivalente a 5000 piscinas olímpicas",
-          "summary": "Los Ángeles captó y almacenó 3300 millones de galones de agua de lluvia durante las fuertes lluvias de diciembre. Esa cantidad equivale a más de 5000 piscinas olímpicas, un ejemplo de cómo una ciudad puede retener el agua de las tormentas."
-        },
-        "ru": {
-          "title": "Лос-Анджелес собрал 3,3 миллиарда галлонов воды во время недавних штормов — столько же, сколько вмещают 5000 олимпийских бассейнов",
-          "summary": "Лос-Анджелес собрал и сохранил 3,3 миллиарда галлонов ливневой воды во время сильных декабрьских дождей. Этого хватило бы, чтобы наполнить более 5000 олимпийских бассейнов, и это пример того, как город может удерживать воду от штормовых дождей."
-        },
-        "it": {
-          "title": "Los Angeles raccoglie 3,3 miliardi di galloni d'acqua durante le recenti tempeste, l'equivalente di 5000 piscine olimpioniche",
-          "summary": "Los Angeles ha raccolto e immagazzinato 3,3 miliardi di galloni di acqua piovana durante le forti piogge di dicembre. Questa quantità corrisponde a più di 5000 piscine olimpioniche, un esempio di come una città possa trattenere la pioggia delle tempeste."
-        },
-        "ar": {
-          "title": "لوس أنجلوس تجمع 3.3 مليار غالون من المياه خلال العواصف الأخيرة، أي ما يعادل 5000 حوض أولمبي",
-          "summary": "التقطت لوس أنجلوس وخزّنت 3.3 مليار غالون من مياه الأمطار خلال هطول غزير في ديسمبر. وتعادل هذه الكمية أكثر من 5000 حوض سباحة أولمبي، وهي مثال على كيفية احتفاظ مدينة بمياه أمطار العواصف."
-        },
-        "id": {
-          "title": "Los Angeles menampung 3,3 miliar galon air selama badai baru-baru ini, setara 5.000 kolam renang ukuran Olimpiade",
-          "summary": "Los Angeles menangkap dan menyimpan 3,3 miliar galon air hujan selama hujan deras di bulan Desember. Jumlah itu setara dengan lebih dari 5.000 kolam renang ukuran Olimpiade, contoh bagaimana sebuah kota dapat menahan air hujan dari badai."
-        },
-        "fr": {
-          "title": "Los Angeles recueille 3,3 milliards de gallons d'eau lors des récentes tempêtes, soit l'équivalent de 5 000 piscines olympiques",
-          "summary": "Los Angeles a capté et stocké 3,3 milliards de gallons d'eaux pluviales lors des fortes pluies de décembre. Cela équivaut à plus de 5 000 piscines olympiques, un exemple de la façon dont une ville peut conserver la pluie des tempêtes."
-        },
-        "ur": {
-          "title": "لاس اینجلس نے حالیہ طوفانوں میں 3.3 ارب گیلن پانی جمع کیا، جو 5,000 اولمپک سائز کے تالابوں کے برابر ہے",
-          "summary": "لاس اینجلس نے دسمبر کی تیز بارشوں کے دوران 3.3 ارب گیلن بارشی پانی جمع کر کے محفوظ کیا۔ یہ مقدار 5,000 سے زیادہ اولمپک سائز کے تالابوں کے برابر ہے، اور اس سے پتا چلتا ہے کہ ایک شہر طوفانی بارشوں کا پانی کیسے سنبھال سکتا ہے۔"
-        }
-      }
-    },
-    {
-      "title": "The Ocean Cleanup removed a record 25 million kilos of plastic in 2025 (and they’re just getting started)",
-      "summary": "The Ocean Cleanup pulled a record 25 million kilos of plastic from the water in 2025. The group says it is just getting started, so the total may keep growing.",
-      "source": "The Optimist Daily",
-      "published": "2026-12-28",
-      "link": "https://www.optimistdaily.com/2026/12/the-ocean-cleanup-removed-a-record-25-million-kilos-of-plastic-in-2025-and-theyre-just-getting-started-2/",
-      "translations": {
-        "zh": {
-          "title": "海洋清理组织2025年清除了创纪录的2500万公斤塑料（而这只是开始）",
-          "summary": "海洋清理组织（The Ocean Cleanup）在2025年从水中清除了创纪录的2500万公斤塑料。该组织表示这只是个开始，所以总量可能会继续增长。"
-        },
-        "de": {
-          "title": "The Ocean Cleanup hat 2025 Rekordmenge von 25 Millionen Kilo Plastik entfernt (und fängt gerade erst an)",
-          "summary": "The Ocean Cleanup hat 2025 mit 25 Millionen Kilo einen Rekordwert an Plastik aus dem Wasser geholt. Die Organisation sagt, sie fange gerade erst an, daher könnte die Gesamtmenge weiter wachsen."
-        },
-        "hi": {
-          "title": "द ओशन क्लीनअप ने 2025 में रिकॉर्ड 2.5 करोड़ किलो प्लास्टिक हटाया (और यह तो बस शुरुआत है)",
-          "summary": "द ओशन क्लीनअप ने 2025 में पानी से रिकॉर्ड 2.5 करोड़ किलो प्लास्टिक निकाला। संस्था का कहना है कि यह बस शुरुआत है, इसलिए यह कुल मात्रा आगे और बढ़ सकती है।"
-        },
-        "pt": {
-          "title": "A The Ocean Cleanup removeu um recorde de 25 milhões de quilos de plástico em 2025 (e está só começando)",
-          "summary": "A The Ocean Cleanup retirou da água um recorde de 25 milhões de quilos de plástico em 2025. O grupo diz que está só começando, então o total pode continuar crescendo."
-        },
-        "ja": {
-          "title": "オーシャン・クリーンアップ、2025年に過去最高の2,500万キロのプラスチックを回収(まだ始まったばかり)",
-          "summary": "オーシャン・クリーンアップは2025年に、過去最高となる2,500万キロのプラスチックを水中から回収しました。団体はまだ始まったばかりだとしており、この総量はさらに増えるかもしれません。"
-        },
-        "es": {
-          "title": "The Ocean Cleanup retiró un récord de 25 millones de kilos de plástico en 2025 (y solo están empezando)",
-          "summary": "The Ocean Cleanup sacó del agua un récord de 25 millones de kilos de plástico en 2025. La organización dice que solo está empezando, así que la cifra total podría seguir creciendo."
-        },
-        "ru": {
-          "title": "The Ocean Cleanup убрала рекордные 25 миллионов килограммов пластика в 2025 году (и это только начало)",
-          "summary": "В 2025 году The Ocean Cleanup извлекла из воды рекордные 25 миллионов килограммов пластика. Организация говорит, что это только начало, так что общий объём может продолжать расти."
-        },
-        "it": {
-          "title": "The Ocean Cleanup ha rimosso un record di 25 milioni di chili di plastica nel 2025 (e hanno appena cominciato)",
-          "summary": "Nel 2025 The Ocean Cleanup ha tolto dall'acqua un record di 25 milioni di chili di plastica. Il gruppo dice di essere solo all'inizio, quindi il totale potrebbe continuare a crescere."
-        },
-        "ar": {
-          "title": "The Ocean Cleanup تزيل رقماً قياسياً بلغ 25 مليون كيلوغرام من البلاستيك في 2025، وما زالت في البداية",
-          "summary": "انتشلت منظمة The Ocean Cleanup رقماً قياسياً بلغ 25 مليون كيلوغرام من البلاستيك من المياه في عام 2025. وتقول المنظمة إنها ما زالت في بداية الطريق، لذا قد يواصل الإجمالي النمو."
-        },
-        "id": {
-          "title": "The Ocean Cleanup mengangkat rekor 25 juta kilogram plastik pada 2025, dan baru memulai",
-          "summary": "The Ocean Cleanup mengangkat rekor 25 juta kilogram plastik dari perairan pada 2025. Kelompok ini mengatakan mereka baru memulai, sehingga jumlahnya mungkin terus bertambah."
-        },
-        "fr": {
-          "title": "The Ocean Cleanup a retiré un record de 25 millions de kilos de plastique en 2025 (et ce n'est que le début)",
-          "summary": "The Ocean Cleanup a retiré de l'eau un record de 25 millions de kilos de plastique en 2025. L'organisation affirme que ce n'est que le début, donc le total pourrait continuer d'augmenter."
-        },
-        "ur": {
-          "title": "دی اوشن کلین اپ نے 2025 میں ریکارڈ 2.5 کروڑ کلو پلاسٹک نکالا (اور یہ ابھی آغاز ہے)",
-          "summary": "دی اوشن کلین اپ نے 2025 میں پانی سے ریکارڈ 2.5 کروڑ کلو پلاسٹک نکالا۔ تنظیم کا کہنا ہے کہ یہ ابھی صرف آغاز ہے، اس لیے یہ مقدار آگے بھی بڑھ سکتی ہے۔"
-        },
-        "bn": {
-          "title": "দ্য ওশান ক্লিনআপ ২০২৫ সালে রেকর্ড ২৫ মিলিয়ন কিলো প্লাস্টিক সরিয়েছে (আর তারা সবে শুরু করেছে)",
-          "summary": "দ্য ওশান ক্লিনআপ ২০২৫ সালে জল থেকে রেকর্ড ২৫ মিলিয়ন কিলো প্লাস্টিক তুলেছে। সংগঠনটি বলছে, তারা সবে শুরু করেছে, তাই মোট পরিমাণ আরও বাড়তে পারে।"
-        }
-      }
-    },
-    {
-      "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
-      "summary": "The Great Green Wall in China is turning the Taklamakan desert into a carbon sink that keeps growing. It shows that even a vast desert can start to help the climate instead of being written off.",
-      "source": "The Optimist Daily",
-      "published": "2026-12-28",
-      "link": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
-      "translations": {
-        "zh": {
-          "title": "中国的“绿色长城”正把塔克拉玛干沙漠变成不断扩大的碳汇",
-          "summary": "中国的绿色长城正在把塔克拉玛干沙漠变成一个不断扩大的碳汇。这表明，即使是广袤的沙漠，也可以开始帮助气候，而不是被轻易放弃。"
-        },
-        "bn": {
-          "title": "চীনের গ্রেট গ্রিন ওয়াল তাকলামাকান মরুভূমিকে ক্রমবর্ধমান কার্বন শোষকে পরিণত করছে",
-          "summary": "চীনের গ্রেট গ্রিন ওয়াল তাকলামাকান মরুভূমিকে একটি ক্রমবর্ধমান কার্বন শোষকে পরিণত করছে। এটি দেখায় যে বিশাল মরুভূমিকেও বাতিল করে না দিয়ে জলবায়ুর সহায়ক করে তোলা শুরু করা যায়।"
-        },
-        "de": {
-          "title": "Chinas Grüne Mauer verwandelt die Wüste Taklamakan in eine wachsende Kohlenstoffsenke",
-          "summary": "Die Grüne Mauer in China verwandelt die Wüste Taklamakan in eine Kohlenstoffsenke, die weiter wächst. Sie zeigt, dass selbst eine riesige Wüste beginnen kann, dem Klima zu helfen, statt abgeschrieben zu werden."
-        },
-        "hi": {
-          "title": "चीन की ग्रेट ग्रीन वॉल तकलामाकान रेगिस्तान को बढ़ते कार्बन सोख्ते में बदल रही है",
-          "summary": "चीन की ग्रेट ग्रीन वॉल तकलामाकान रेगिस्तान को एक ऐसे कार्बन सिंक में बदल रही है जो लगातार बढ़ रहा है। यह दिखाता है कि इतना विशाल रेगिस्तान भी बेकार मान लिए जाने के बजाय जलवायु की मदद करना शुरू कर सकता है।"
-        },
-        "pt": {
-          "title": "A Grande Muralha Verde da China transforma o deserto de Taklamakan em um sumidouro de carbono em expansão",
-          "summary": "A Grande Muralha Verde da China está transformando o deserto de Taklamakan em um sumidouro de carbono que não para de crescer. Isso mostra que até um deserto imenso pode começar a ajudar o clima, em vez de ser dado como perdido."
-        },
-        "ja": {
-          "title": "中国の緑の長城、タクラマカン砂漠を拡大する炭素吸収源に変える",
-          "summary": "中国の緑の長城は、タクラマカン砂漠を拡大を続ける炭素吸収源に変えつつあります。広大な砂漠でも、見捨てられるのではなく気候の助けになり始められることを示しています。"
-        },
-        "es": {
-          "title": "La Gran Muralla Verde de China convierte el desierto de Taklamakán en un sumidero de carbono cada vez mayor",
-          "summary": "La Gran Muralla Verde de China está convirtiendo el desierto de Taklamakán en un sumidero de carbono que sigue creciendo. Demuestra que incluso un desierto inmenso puede empezar a ayudar al clima en lugar de darse por perdido."
-        },
-        "ru": {
-          "title": "Великая зелёная стена Китая превращает пустыню Такла-Макан в растущий поглотитель углерода",
-          "summary": "Великая зелёная стена в Китае превращает пустыню Такла-Макан в поглотитель углерода, который продолжает расти. Это показывает, что даже огромная пустыня может начать помогать климату, а не считаться потерянной."
-        },
-        "it": {
-          "title": "La Grande Muraglia Verde cinese trasforma il deserto del Taklamakan in un serbatoio di carbonio in crescita",
-          "summary": "La Grande Muraglia Verde in Cina sta trasformando il deserto del Taklamakan in un serbatoio di carbonio che continua a crescere. Dimostra che anche un vasto deserto può iniziare ad aiutare il clima invece di essere data per persa."
-        },
-        "ar": {
-          "title": "سور الصين العظيم الأخضر يحوّل صحراء تكلامكان إلى مخزن كربون متنامٍ",
-          "summary": "يحوّل السور الأخضر العظيم في الصين صحراء تكلامكان إلى مخزن للكربون يواصل النمو. ويُظهر ذلك أن حتى الصحراء الشاسعة يمكن أن تبدأ في مساعدة المناخ بدلاً من أن يُتخلى عنها."
-        },
-        "id": {
-          "title": "Tembok Hijau Besar Tiongkok mengubah Gurun Taklamakan menjadi penyerap karbon yang terus bertambah",
-          "summary": "Tembok Hijau Besar di Tiongkok mengubah Gurun Taklamakan menjadi penyerap karbon yang terus bertambah. Hal ini menunjukkan bahwa gurun yang luas pun bisa mulai membantu iklim, bukan sekadar dianggap tak berguna."
-        },
-        "fr": {
-          "title": "La Grande Muraille verte de Chine transforme le désert du Taklamakan en puits de carbone en expansion",
-          "summary": "La Grande Muraille verte de Chine transforme le désert du Taklamakan en un puits de carbone qui ne cesse de s'étendre. Elle montre que même un immense désert peut commencer à aider le climat au lieu d'être abandonné."
-        },
-        "ur": {
-          "title": "چین کی گریٹ گرین وال تکلا مکان صحرا کو بڑھتے ہوئے کاربن ذخیرے میں بدل رہی ہے",
-          "summary": "چین کی گریٹ گرین وال تکلا مکان صحرا کو ایک ایسے کاربن ذخیرے میں بدل رہی ہے جو بڑھتا جا رہا ہے۔ اس سے ظاہر ہوتا ہے کہ ایک وسیع صحرا کو بھی نظرانداز کرنے کے بجائے موسم کی مدد کے قابل بنایا جا سکتا ہے۔"
-        }
-      }
-    },
-    {
-      "title": "Mexico’s desert ecosystem is healing months after bison reintroduction",
-      "summary": "A desert ecosystem in Mexico is healing only months after bison were reintroduced there. It is an encouraging sign that bringing back a lost animal can help damaged land recover.",
-      "source": "The Optimist Daily",
-      "published": "2026-12-28",
-      "link": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
-      "translations": {
-        "zh": {
-          "title": "墨西哥沙漠生态系统在野牛重新引入数月后开始恢复",
-          "summary": "墨西哥的一处沙漠生态系统在野牛被重新引入仅数月后便开始恢复。这是一个令人鼓舞的迹象，说明让消失的动物重返家园，可以帮助受损的土地恢复。"
-        },
-        "bn": {
-          "title": "বাইসন পুনরায় আনার কয়েক মাসের মধ্যেই মেক্সিকোর মরুভূমির বাস্তুতন্ত্র সেরে উঠছে",
-          "summary": "মেক্সিকোর একটি মরুভূমির বাস্তুতন্ত্র সেখানে বাইসন পুনরায় আনার মাত্র কয়েক মাসের মধ্যেই সেরে উঠছে। এটি একটি উৎসাহজনক ইঙ্গিত যে হারিয়ে যাওয়া প্রাণীকে ফিরিয়ে আনলে ক্ষতিগ্রস্ত জমি সেরে উঠতে সাহায্য পেতে পারে।"
-        },
-        "de": {
-          "title": "Mexikos Wüstenökosystem erholt sich Monate nach der Wiederansiedlung von Bisons",
-          "summary": "Ein Wüstenökosystem in Mexiko erholt sich nur wenige Monate nach der Wiederansiedlung von Bisons. Das ist ein ermutigendes Zeichen dafür, dass die Rückkehr eines verschwundenen Tieres geschädigtem Land bei der Erholung helfen kann."
-        },
-        "hi": {
-          "title": "बाइसन को दोबारा बसाने के कुछ महीनों बाद मेक्सिको का रेगिस्तानी पारिस्थितिकी तंत्र ठीक हो रहा है",
-          "summary": "मेक्सिको में बाइसन को दोबारा बसाए जाने के केवल कुछ महीनों बाद वहाँ का एक रेगिस्तानी पारिस्थितिकी तंत्र ठीक हो रहा है। यह एक उत्साहजनक संकेत है कि किसी खोए हुए जानवर को वापस लाने से बिगड़ी हुई भूमि को उबरने में मदद मिल सकती है।"
-        },
-        "pt": {
-          "title": "O ecossistema desértico do México se recupera meses após a reintrodução dos bisões",
-          "summary": "Um ecossistema desértico no México está se recuperando apenas meses depois da reintrodução de bisões na região. É um sinal animador de que trazer de volta um animal perdido pode ajudar a terra degradada a se recuperar."
-        },
-        "ja": {
-          "title": "バイソンの再導入から数か月、メキシコの砂漠の生態系が回復中",
-          "summary": "メキシコの砂漠の生態系が、バイソンが再導入されてわずか数か月で回復しつつあります。いなくなった動物を呼び戻すことが、傷んだ土地の回復を助けうるという心強い兆しです。"
-        },
-        "es": {
-          "title": "El ecosistema desértico de México se recupera a los pocos meses de la reintroducción del bisonte",
-          "summary": "Un ecosistema desértico de México se está recuperando apenas unos meses después de que se reintrodujeran allí los bisontes. Es una señal alentadora de que devolver un animal perdido puede ayudar a que la tierra dañada se recupere."
-        },
-        "ru": {
-          "title": "Пустынная экосистема Мексики восстанавливается спустя месяцы после возвращения бизонов",
-          "summary": "Пустынная экосистема в Мексике восстанавливается всего через несколько месяцев после того, как туда вернули бизонов. Это обнадёживающий знак: возвращение исчезнувшего животного может помочь повреждённой земле прийти в себя."
-        },
-        "it": {
-          "title": "L'ecosistema desertico del Messico si sta riprendendo a pochi mesi dalla reintroduzione dei bisonti",
-          "summary": "Un ecosistema desertico del Messico si sta riprendendo a pochi mesi dalla reintroduzione dei bisonti. È un segnale incoraggiante: riportare un animale scomparso può aiutare la terra danneggiata a riprendersi."
-        },
-        "ar": {
-          "title": "النظام البيئي الصحراوي في المكسيك يتعافى بعد أشهر من إعادة إدخال البيسون",
-          "summary": "يتعافى نظام بيئي صحراوي في المكسيك بعد أشهر فقط من إعادة إدخال البيسون إليه. وهذه علامة مشجعة على أن إعادة حيوان فُقد يمكن أن تساعد الأراضي المتضررة على التعافي."
-        },
-        "id": {
-          "title": "Ekosistem gurun di Meksiko pulih hanya beberapa bulan setelah bison diperkenalkan kembali",
-          "summary": "Ekosistem gurun di Meksiko mulai pulih hanya beberapa bulan setelah bison diperkenalkan kembali ke sana. Ini pertanda menggembirakan bahwa mengembalikan satwa yang hilang dapat membantu lahan rusak untuk pulih."
-        },
-        "fr": {
-          "title": "L'écosystème désertique du Mexique se rétablit quelques mois après la réintroduction des bisons",
-          "summary": "Un écosystème désertique du Mexique se rétablit à peine quelques mois après la réintroduction de bisons. C'est un signe encourageant : faire revenir un animal disparu peut aider une terre abîmée à se régénérer."
-        },
-        "ur": {
-          "title": "بائسن کی دوبارہ آبادکاری کے چند ماہ بعد میکسیکو کا صحرائی ماحولیاتی نظام بحال ہو رہا ہے",
-          "summary": "میکسیکو میں بائسن کو دوبارہ لانے کے صرف چند ماہ بعد ایک صحرائی ماحولیاتی نظام بحال ہو رہا ہے۔ یہ ایک حوصلہ افزا علامت ہے کہ کسی کھوئے ہوئے جانور کی واپسی تباہ حال زمین کو سنبھلنے میں مدد دے سکتی ہے۔"
-        }
-      }
-    },
-    {
-      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-      "summary": "Researchers found that swapping regular table salt for a substitute could help millions of people control their blood pressure. Yet use among US adults fell to just 2.5% by 2020, so this simple step remains largely untapped.",
-      "source": "ScienceDaily",
-      "published": "2026-12-27",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-      "translations": {
-        "zh": {
-          "title": "这个出人意料的简单降血压方法，几乎没人使用",
-          "summary": "研究人员发现，用代用盐替换普通食盐，可以帮助数百万人控制血压。然而到2020年，美国成年人的使用率仅降至2.5%，所以这一简单的做法在很大程度上仍未被利用。"
-        },
-        "bn": {
-          "title": "রক্তচাপ কমানোর এই আশ্চর্য সহজ উপায়টি প্রায় কেউই ব্যবহার করে না",
-          "summary": "গবেষকরা দেখেছেন, সাধারণ খাওয়ার লবণের বদলে বিকল্প লবণ ব্যবহার করলে লক্ষ লক্ষ মানুষ রক্তচাপ নিয়ন্ত্রণে রাখতে পারেন। তবু ২০২০ সালের মধ্যে মার্কিন প্রাপ্তবয়স্কদের মধ্যে এর ব্যবহার মাত্র ২.৫ শতাংশে নেমে এসেছে, তাই এই সহজ পদক্ষেপটি এখনও অনেকাংশে কাজে লাগানো হয়নি।"
-        },
-        "de": {
-          "title": "Kaum jemand nutzt diesen überraschend einfachen Weg, den Blutdruck zu senken",
-          "summary": "Forschende fanden heraus, dass der Ersatz von normalem Speisesalz durch ein Salzersatzprodukt Millionen Menschen helfen könnte, ihren Blutdruck zu kontrollieren. Doch die Nutzung unter US-Erwachsenen sank bis 2020 auf nur 2,5 Prozent, sodass dieser einfache Schritt weitgehend ungenutzt bleibt."
-        },
-        "hi": {
-          "title": "रक्तचाप घटाने के इस हैरानी भरे आसान तरीके का उपयोग शायद ही कोई करता है",
-          "summary": "शोधकर्ताओं ने पाया कि सामान्य टेबल सॉल्ट की जगह उसका विकल्प इस्तेमाल करने से लाखों लोगों को अपना रक्तचाप नियंत्रित करने में मदद मिल सकती है। फिर भी 2020 तक अमेरिकी वयस्कों में इसका उपयोग घटकर केवल 2.5% रह गया, इसलिए यह आसान कदम काफ़ी हद तक अनछुआ ही है।"
-        },
-        "pt": {
-          "title": "Quase ninguém usa esta forma surpreendentemente simples de reduzir a pressão arterial",
-          "summary": "Pesquisadores descobriram que trocar o sal de cozinha comum por um substituto poderia ajudar milhões de pessoas a controlar a pressão arterial. Mesmo assim, o uso entre adultos nos EUA caiu para apenas 2,5% em 2020, e esse passo simples continua em grande parte inexplorado."
-        },
-        "ja": {
-          "title": "血圧を下げる驚くほど簡単なこの方法を、ほとんど誰も使っていない",
-          "summary": "研究者らは、通常の食卓塩を代替品に替えれば、何百万人もの人が血圧を管理しやすくなる可能性があると明らかにしました。ところが米国の成人での利用は2020年までにわずか2.5%に落ち込み、この簡単な一歩はほとんど活用されていません。"
-        },
-        "es": {
-          "title": "Casi nadie usa esta forma sorprendentemente sencilla de bajar la presión arterial",
-          "summary": "Los investigadores descubrieron que sustituir la sal de mesa común por un sustituto podría ayudar a millones de personas a controlar su presión arterial. Sin embargo, su uso entre los adultos de EE. UU. cayó hasta solo el 2,5 % en 2020, así que este sencillo paso sigue estando en gran parte sin aprovechar."
-        },
-        "ru": {
-          "title": "Почти никто не пользуется этим удивительно простым способом снизить давление",
-          "summary": "Исследователи выяснили, что замена обычной поваренной соли заменителем может помочь миллионам людей контролировать артериальное давление. Однако к 2020 году доля взрослых американцев, которые им пользуются, упала до 2,5 %, так что этот простой шаг по-прежнему почти не используется."
-        },
-        "it": {
-          "title": "Quasi nessuno usa questo modo sorprendentemente semplice per abbassare la pressione",
-          "summary": "I ricercatori hanno scoperto che sostituire il normale sale da cucina con un sostituto potrebbe aiutare milioni di persone a tenere sotto controllo la pressione sanguigna. Eppure il suo uso tra gli adulti statunitensi è sceso a un misero 2,5% entro il 2020, quindi questo semplice passo resta in gran parte inutilizzato."
-        },
-        "ar": {
-          "title": "بالكاد يستخدم أحد هذه الطريقة البسيطة بشكل مدهش لخفض ضغط الدم",
-          "summary": "وجد باحثون أن استبدال ملح الطعام العادي ببديل عنه قد يساعد millions من الناس على التحكم في ضغط الدم. ومع ذلك انخفض استخدامه بين البالغين في الولايات المتحدة إلى 2.5% فقط بحلول عام 2020، لذا ما زالت هذه الخطوة البسيطة غير مستغلة إلى حد كبير."
-        },
-        "id": {
-          "title": "Hampir tak ada yang memakai cara yang sangat sederhana ini untuk menurunkan tekanan darah",
-          "summary": "Para peneliti menemukan bahwa mengganti garam meja biasa dengan garam pengganti dapat membantu jutaan orang mengendalikan tekanan darah mereka. Namun penggunaannya di kalangan orang dewasa AS turun menjadi hanya 2,5 persen pada 2020, sehingga langkah sederhana ini masih sangat jarang dimanfaatkan."
-        },
-        "fr": {
-          "title": "Presque personne n'utilise cette façon étonnamment simple de faire baisser la tension artérielle",
-          "summary": "Des chercheurs ont constaté que remplacer le sel de table ordinaire par un substitut pourrait aider des millions de personnes à maîtriser leur tension artérielle. Pourtant, son usage chez les adultes américains n'était plus que de 2,5 % en 2020, si bien que ce geste simple reste largement inexploité."
-        },
-        "ur": {
-          "title": "بلڈ پریشر کم کرنے کا یہ حیرت انگیز طور پر آسان طریقہ شاید ہی کوئی استعمال کرتا ہے",
-          "summary": "محققین نے پایا کہ عام کھانے کے نمک کی جگہ متبادل نمک استعمال کرنے سے لاکھوں لوگوں کو اپنا بلڈ پریشر قابو میں رکھنے میں مدد مل سکتی ہے۔ اس کے باوجود 2020 تک امریکی بالغوں میں اس کا استعمال گھٹ کر صرف 2.5 فیصد رہ گیا، اس لیے یہ آسان قدم زیادہ تر بے استعمال ہی ہے۔"
-        }
-      }
-    },
-    {
-      "title": "EU LIFE Program Funding for Nature and Climate Reaches €390 Million Across Europe",
-      "summary": "EU LIFE programme funding for nature and climate has reached €390 million across Europe. The money supports 135 projects working to shield wildlife, lower emissions and expand clean energy.",
-      "source": "Happy Eco News",
-      "published": "2026-12-28",
-      "link": "https://happyeconews.com/eu-life-program-funding-for-nature-and-climate/",
-      "translations": {
-        "zh": {
-          "title": "欧盟LIFE计划为欧洲自然与气候项目提供的资金达到3.9亿欧元",
-          "summary": "欧盟LIFE计划为自然与气候提供的资金已在整个欧洲达到3.9亿欧元。这笔资金支持135个项目，致力于保护野生动物、减少排放并扩大清洁能源。"
-        },
-        "bn": {
-          "title": "প্রকৃতি ও জলবায়ুর জন্য ইইউ লাইফ কর্মসূচির তহবিল ইউরোপজুড়ে ৩৯ কোটি ইউরোতে পৌঁছেছে",
-          "summary": "প্রকৃতি ও জলবায়ুর জন্য ইইউ লাইফ কর্মসূচির তহবিল ইউরোপজুড়ে ৩৯ কোটি ইউরোতে পৌঁছেছে। এই অর্থ ১৩৫টি প্রকল্পকে সহায়তা করছে, যেগুলো বন্যপ্রাণী রক্ষা, নিঃসরণ কমানো এবং পরিচ্ছন্ন শক্তি বাড়ানোর কাজ করছে।"
-        },
-        "de": {
-          "title": "Mittel des EU-LIFE-Programms für Natur und Klima erreichen in ganz Europa 390 Millionen Euro",
-          "summary": "Die Mittel des EU-Programms LIFE für Natur und Klima haben in ganz Europa 390 Millionen Euro erreicht. Das Geld unterstützt 135 Projekte, die Wildtiere schützen, Emissionen senken und saubere Energie ausbauen."
-        },
-        "hi": {
-          "title": "प्रकृति और जलवायु के लिए EU LIFE कार्यक्रम की निधि पूरे यूरोप में 39 करोड़ यूरो तक पहुँची",
-          "summary": "प्रकृति और जलवायु के लिए EU LIFE कार्यक्रम की निधि पूरे यूरोप में 39 करोड़ यूरो तक पहुँच गई है। यह धन 135 परियोजनाओं को सहारा देता है, जो वन्यजीवों की रक्षा, उत्सर्जन घटाने और स्वच्छ ऊर्जा बढ़ाने पर काम कर रही हैं।"
-        },
-        "pt": {
-          "title": "Financiamento do programa LIFE da UE para natureza e clima chega a 390 milhões de euros em toda a Europa",
-          "summary": "O financiamento do programa LIFE da UE para natureza e clima chegou a 390 milhões de euros em toda a Europa. O dinheiro apoia 135 projetos que trabalham para proteger a vida selvagem, reduzir emissões e ampliar a energia limpa."
-        },
-        "es": {
-          "title": "La financiación del programa LIFE de la UE para la naturaleza y el clima alcanza los 390 millones de euros en toda Europa",
-          "summary": "La financiación del programa LIFE de la UE para la naturaleza y el clima ha alcanzado los 390 millones de euros en toda Europa. El dinero apoya 135 proyectos que trabajan para proteger la fauna, reducir las emisiones y ampliar la energía limpia."
-        },
-        "ru": {
-          "title": "Финансирование программы ЕС LIFE в поддержку природы и климата достигло 390 миллионов евро по всей Европе",
-          "summary": "Финансирование программы ЕС LIFE в поддержку природы и климата достигло 390 миллионов евро по всей Европе. Эти средства поддерживают 135 проектов, направленных на защиту диких животных, сокращение выбросов и расширение использования чистой энергии."
-        },
-        "it": {
-          "title": "I fondi del programma LIFE dell'UE per natura e clima raggiungono i 390 milioni di euro in tutta Europa",
-          "summary": "I finanziamenti del programma LIFE dell'UE per la natura e il clima hanno raggiunto i 390 milioni di euro in tutta Europa. Il denaro sostiene 135 progetti che lavorano per proteggere la fauna selvatica, ridurre le emissioni e ampliare l'energia pulita."
-        },
-        "ar": {
-          "title": "تمويل برنامج LIFE الأوروبي للطبيعة والمناخ يبلغ 390 مليون يورو في أنحاء أوروبا",
-          "summary": "بلغ تمويل برنامج LIFE التابع للاتحاد الأوروبي للطبيعة والمناخ 390 مليون يورو في أنحاء أوروبا. ويدعم المال 135 مشروعاً تعمل على حماية الحياة البرية وخفض الانبعاثات وتوسيع الطاقة النظيفة."
-        },
-        "id": {
-          "title": "Dana Program LIFE Uni Eropa untuk Alam dan Iklim Capai 390 Juta Euro di Seluruh Eropa",
-          "summary": "Pendanaan program LIFE Uni Eropa untuk alam dan iklim telah mencapai 390 juta euro di seluruh Eropa. Dana ini mendukung 135 proyek yang bekerja melindungi satwa liar, menurunkan emisi, dan memperluas energi bersih."
-        },
-        "fr": {
-          "title": "Le programme européen LIFE consacre 390 millions d'euros à la nature et au climat en Europe",
-          "summary": "Le financement du programme LIFE de l'UE pour la nature et le climat atteint 390 millions d'euros à travers l'Europe. Cet argent soutient 135 projets qui œuvrent à protéger la faune, réduire les émissions et développer les énergies propres."
-        },
-        "ur": {
-          "title": "یورپ بھر میں فطرت اور موسم کے لیے ای یو لائف پروگرام کی فنڈنگ 39 کروڑ یورو تک پہنچ گئی",
-          "summary": "یورپ بھر میں فطرت اور موسم کے لیے یورپی یونین کے لائف پروگرام کی فنڈنگ 39 کروڑ یورو تک پہنچ گئی ہے۔ یہ رقم 135 منصوبوں کی مدد کرتی ہے جو جنگلی حیات کے تحفظ، اخراج میں کمی اور صاف توانائی کے فروغ کے لیے کام کر رہے ہیں۔"
-        },
-        "ja": {
-          "title": "EUのLIFEプログラム、自然と気候への資金が欧州全体で390百万ユーロに",
-          "summary": "自然と気候のためのEUのLIFEプログラムの資金が、欧州全体で390百万ユーロに達しました。この資金は、野生生物の保護、排出量の削減、クリーンエネルギーの拡大に取り組む135件のプロジェクトを支えています。"
-        }
-      }
-    },
-    {
-      "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
-      "summary": "A new study followed dozens of scalloped hammerhead sharks that were probably pregnant, charting their travel routes across the eastern tropical Pacific. It also found places along those routes where ocean protection is missing, which could help guide better safeguards.",
+      "title": "Women farmers in India revive threatened Himalayan medicinal plants",
+      "summary": "Some women farmers in the Indian Himalayas are growing rare medicinal herbs that are declining in the wild. By cultivating them in Uttarakhand, they are helping restore high-elevation species such as kutki.",
       "source": "Mongabay",
       "published": "2026-12-28",
-      "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
+      "link": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
       "translations": {
         "zh": {
-          "title": "追踪怀孕的锤头鲨，揭示迁徙路线以及海洋保护的空白",
-          "summary": "一项新研究追踪了几十条可能怀有身孕的路氏双髻鲨，绘出了它们穿越东热带太平洋的行进路线。研究还发现，这些路线上存在缺少海洋保护的地方，这有助于指引更好的保护措施。"
+          "title": "印度女性农民让喜马拉雅濒危药用植物重获新生",
+          "summary": "印度喜马拉雅地区的一些女性农民正在种植野外数量不断减少的珍稀药草。她们在北阿坎德邦进行栽培，帮助恢复胡黄连等高海拔物种。"
         },
         "bn": {
-          "title": "গর্ভবতী হ্যামারহেড হাঙরের গতিবিধি অনুসরণ করে মিলল চলাচলের পথ—এবং সাগর সুরক্ষার ফাঁক",
-          "summary": "একটি নতুন গবেষণায় সম্ভবত গর্ভবতী কয়েক ডজন স্ক্যালপড হ্যামারহেড হাঙরের গতিবিধি অনুসরণ করে পূর্ব ক্রান্তীয় প্রশান্ত মহাসাগরজুড়ে তাদের চলাচলের পথ চিহ্নিত করা হয়েছে। গবেষণায় সেই পথের কিছু জায়গাও পাওয়া গেছে যেখানে সাগর সুরক্ষা নেই, যা আরও ভালো সুরক্ষা ব্যবস্থা গড়তে সাহায্য করতে পারে।"
+          "title": "ভারতের নারী কৃষকেরা হিমালয়ের বিপন্ন ঔষধি উদ্ভিদ ফিরিয়ে আনছেন",
+          "summary": "ভারতীয় হিমালয়ের কিছু নারী কৃষক এমন দুর্লভ ঔষধি গাছ চাষ করছেন, যেগুলো প্রকৃতিতে কমে যাচ্ছে। উত্তরাখণ্ডে এসব গাছের চাষ করে তাঁরা কুটকির মতো উঁচু এলাকার প্রজাতি পুনরুদ্ধারে সাহায্য করছেন।"
         },
         "de": {
-          "title": "Die Verfolgung trächtiger Hammerhaie zeigt Wanderrouten – und Lücken im Schutz der Meere",
-          "summary": "Eine neue Studie verfolgte Dutzende Bogenstirn-Hammerhaie, die wahrscheinlich trächtig waren, und zeichnete ihre Wanderrouten durch den östlichen tropischen Pazifik auf. Sie fand außerdem Stellen entlang dieser Routen, an denen Meeresschutz fehlt, was helfen könnte, bessere Schutzmaßnahmen zu planen."
+          "title": "Bäuerinnen in Indien beleben bedrohte Heilpflanzen des Himalaya wieder",
+          "summary": "Einige Bäuerinnen im indischen Himalaya bauen seltene Heilkräuter an, deren Bestände in der Natur zurückgehen. Durch den Anbau in Uttarakhand helfen sie dabei, Arten der Hochlagen wie Kutki wieder anzusiedeln."
         },
         "hi": {
-          "title": "गर्भवती हैमरहेड शार्क की ट्रैकिंग से प्रवास मार्गों और समुद्री संरक्षण की कमियों का पता चला",
-          "summary": "एक नए अध्ययन में संभवतः गर्भवती दर्जनों स्कैलप्ड हैमरहेड शार्क का पीछा किया गया और पूर्वी उष्णकटिबंधीय प्रशांत में उनके यात्रा मार्गों का नक्शा बनाया गया। इसमें उन मार्गों पर ऐसी जगहें भी मिलीं जहाँ समुद्री संरक्षण नहीं है, जिससे बेहतर सुरक्षा के उपाय तय करने में मदद मिल सकती है।"
+          "title": "भारत की महिला किसान हिमालय के संकटग्रस्त औषधीय पौधों को फिर से जीवित कर रही हैं",
+          "summary": "भारतीय हिमालय की कुछ महिला किसान दुर्लभ औषधीय जड़ी-बूटियाँ उगा रही हैं, जो जंगलों में कम होती जा रही हैं। उत्तराखंड में इन्हें उगाकर वे कुटकी जैसी ऊँचाई पर पाई जाने वाली प्रजातियों को दोबारा बढ़ाने में मदद कर रही हैं।"
         },
         "pt": {
-          "title": "Rastrear tubarões-martelo grávidas revela rotas de migração e lacunas na proteção do oceano",
-          "summary": "Um novo estudo acompanhou dezenas de tubarões-martelo-recortados que provavelmente estavam grávidas, mapeando suas rotas de viagem pelo Pacífico tropical oriental. O estudo também encontrou, ao longo dessas rotas, locais sem proteção oceânica, o que pode ajudar a orientar melhores medidas de proteção."
+          "title": "Agricultoras da Índia recuperam plantas medicinais ameaçadas do Himalaia",
+          "summary": "Algumas agricultoras do Himalaia indiano estão cultivando ervas medicinais raras que estão diminuindo na natureza. Ao cultivá-las em Uttarakhand, elas ajudam a recuperar espécies de grandes altitudes, como a kutki."
         },
         "ja": {
-          "title": "妊娠中とみられるシュモクザメの追跡で、回遊ルートと海洋保護の空白が明らかに",
-          "summary": "新しい研究では、妊娠していたとみられる数十匹のアカシュモクザメを追跡し、東部熱帯太平洋にわたる移動ルートを描き出しました。また、そのルート沿いに海洋保護が欠けている場所も見つかり、より良い保護策の検討に役立つ可能性があります。"
+          "title": "インドの女性農家が、絶滅の危機にあるヒマラヤの薬用植物をよみがえらせている",
+          "summary": "インド・ヒマラヤ地方の一部の女性農家が、野生で減りつつある希少な薬用ハーブを育てています。ウッタラーカンド州で栽培することで、クトキのような高地の植物種の回復を支えています。"
         },
         "es": {
-          "title": "El seguimiento de tiburones martillo preñados revela rutas migratorias y lagunas en la protección del océano",
-          "summary": "Un nuevo estudio siguió a decenas de tiburones martillo común que probablemente estaban preñados y trazó sus rutas de viaje por el Pacífico tropical oriental. También encontró lugares a lo largo de esas rutas donde falta protección oceánica, algo que podría ayudar a orientar mejores medidas de protección."
+          "title": "Agricultoras de la India recuperan plantas medicinales amenazadas del Himalaya",
+          "summary": "Algunas agricultoras del Himalaya indio cultivan hierbas medicinales poco comunes que están disminuyendo en estado silvestre. Al cultivarlas en Uttarakhand, ayudan a recuperar especies de gran altitud como la kutki."
         },
         "ru": {
-          "title": "Слежение за беременными акулами-молотами раскрывает маршруты миграции и пробелы в защите океана",
-          "summary": "Новое исследование отследило десятки, вероятно, беременных зубчатых молотоголовых акул и составило карту их маршрутов в восточной тропической части Тихого океана. Оно также выявило места на этих маршрутах, где океан остаётся без защиты, что может помочь выработать более надёжные меры охраны."
+          "title": "Индийские фермерши возрождают находящиеся под угрозой лекарственные растения Гималаев",
+          "summary": "Некоторые женщины-фермеры в индийских Гималаях выращивают редкие лекарственные травы, которых становится всё меньше в дикой природе. Возделывая их в Уттаракханде, они помогают восстановить высокогорные виды, например куткý."
         },
         "it": {
-          "title": "Il tracciamento di squali martello gravidi rivela le rotte migratorie e le lacune nella protezione degli oceani",
-          "summary": "Un nuovo studio ha seguito decine di squali martello smerlati probabilmente gravidi, tracciando le loro rotte di viaggio nel Pacifico tropicale orientale. Ha inoltre individuato lungo quelle rotte dei punti in cui manca la protezione degli oceani, un dato che potrebbe aiutare a orientare tutele migliori."
+          "title": "Le agricoltrici indiane fanno rivivere le piante medicinali minacciate dell'Himalaya",
+          "summary": "Alcune agricoltrici dell'Himalaya indiano coltivano rare erbe medicinali che stanno diminuendo in natura. Coltivandole in Uttarakhand, contribuiscono a ripristinare specie d'alta quota come la kutki."
         },
         "ar": {
-          "title": "تتبّع أسماك القرش المطرقة الحوامل يكشف مسارات الهجرة، وثغرات في حماية المحيط",
-          "summary": "تابعت دراسة جديدة العشرات من أسماك القرش المطرقة المحدبة التي كانت حاملاً على الأرجح، ورسمت مسارات تنقلها عبر شرق المحيط الهادئ الاستوائي. ووجدت أيضاً أماكن على هذه المسارات تفتقر إلى حماية المحيط، مما قد يساعد في توجيه حماية أفضل."
+          "title": "مزارعات في الهند يُحيين نباتات طبية مهددة في الهيمالايا",
+          "summary": "تزرع بعض المزارعات في هيمالايا الهندية أعشابًا طبية نادرة تتراجع في البرية. ومن خلال زراعتها في أوتاراخاند، يساعدن في استعادة أنواع المرتفعات العالية مثل الكوتكي."
         },
         "id": {
-          "title": "Melacak hiu martil hamil mengungkap rute migrasi dan celah perlindungan laut",
-          "summary": "Sebuah studi baru mengikuti puluhan hiu martil bergerigi yang kemungkinan sedang hamil, dan memetakan rute perjalanan mereka di Pasifik tropis bagian timur. Studi itu juga menemukan tempat-tempat di sepanjang rute tersebut yang belum memiliki perlindungan laut, yang dapat membantu mengarahkan perlindungan yang lebih baik."
+          "title": "Petani perempuan di India menghidupkan kembali tanaman obat Himalaya yang terancam",
+          "summary": "Sejumlah petani perempuan di Himalaya India menanam herba obat langka yang populasinya menurun di alam liar. Dengan membudidayakannya di Uttarakhand, mereka membantu memulihkan spesies dataran tinggi seperti kutki."
         },
         "fr": {
-          "title": "Le suivi de requins-marteaux gestantes révèle des routes migratoires et des lacunes dans la protection des océans",
-          "summary": "Une nouvelle étude a suivi des dizaines de requins-marteaux halicornes probablement gestantes et a retracé leurs trajets dans le Pacifique tropical oriental. Elle a aussi repéré, le long de ces routes, des endroits où la protection des océans fait défaut, ce qui pourrait aider à mieux orienter les mesures de protection."
+          "title": "Des agricultrices indiennes font renaître des plantes médicinales menacées de l'Himalaya",
+          "summary": "Certaines agricultrices de l'Himalaya indien cultivent des plantes médicinales rares, qui se raréfient à l'état sauvage. En les cultivant en Uttarakhand, elles contribuent à restaurer des espèces de haute altitude, comme le kutki."
         },
         "ur": {
-          "title": "حاملہ ہیمرہیڈ شارکس کا سراغ ہجرت کے راستے اور سمندری تحفظ کی خامیاں ظاہر کرتا ہے",
-          "summary": "ایک نئی تحقیق میں درجنوں اسکالپڈ ہیمرہیڈ شارکس کا پیچھا کیا گیا جو غالباً حاملہ تھیں، اور مشرقی اشنکٹبندیی بحرالکاہل میں ان کے سفری راستوں کا نقشہ بنایا گیا۔ اس میں ان راستوں پر ایسی جگہیں بھی ملیں جہاں سمندری تحفظ موجود نہیں، جو بہتر حفاظتی اقدامات کی رہنمائی میں مدد دے سکتا ہے۔"
+          "title": "بھارت کی خاتون کسان ہمالیہ کی خطرے سے دوچار دواؤں والی جڑی بوٹیاں دوبارہ اگا رہی ہیں",
+          "summary": "بھارتی ہمالیہ کی کچھ خاتون کسان نایاب دواؤں والی جڑی بوٹیاں اگا رہی ہیں، جو جنگل میں کم ہوتی جا رہی ہیں۔ اتراکھنڈ میں انہیں کاشت کر کے وہ کٹکی جیسی بلند مقامات کی اقسام کو بحال کرنے میں مدد دے رہی ہیں۔"
+        }
+      }
+    },
+    {
+      "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+      "summary": "Hospitals in China have begun using a new kind of CT scanner that counts individual photons. It can lower a patient's radiation exposure by up to 90%, after a decade of development by Neusoft Medical Systems.",
+      "source": "Good News Network",
+      "published": "2026-12-28",
+      "link": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+      "translations": {
+        "zh": {
+          "title": "新型商用CT扫描仪设计将患者辐射暴露降低90%",
+          "summary": "中国的医院已开始使用一种能够逐个计数光子的新型CT扫描仪。经过东软医疗十年的研发，它最多可将患者的辐射暴露降低90%。"
+        },
+        "bn": {
+          "title": "নতুন বাণিজ্যিক সিটি স্ক্যানারের নকশায় রোগীর বিকিরণ ৯০% কমছে",
+          "summary": "চীনের হাসপাতালগুলো এমন এক নতুন ধরনের সিটি স্ক্যানার ব্যবহার শুরু করেছে, যা আলাদা আলাদা ফোটন গণনা করে। নিউসফট মেডিকেল সিস্টেমসের এক দশকের উন্নয়নের পর এটি রোগীর বিকিরণ ৯০% পর্যন্ত কমাতে পারে।"
+        },
+        "de": {
+          "title": "Neues kommerzielles CT-Gerät senkt die Strahlenbelastung für Patienten um 90 Prozent",
+          "summary": "Krankenhäuser in China setzen nun eine neue Art von CT-Scanner ein, der einzelne Photonen zählt. Nach zehn Jahren Entwicklung durch Neusoft Medical Systems kann er die Strahlenbelastung eines Patienten um bis zu 90 Prozent senken."
+        },
+        "hi": {
+          "title": "नए व्यावसायिक सीटी स्कैनर डिज़ाइन से मरीज़ के रेडिएशन में 90% तक की कमी",
+          "summary": "चीन के अस्पतालों ने एक नए प्रकार के सीटी स्कैनर का उपयोग शुरू किया है, जो अलग-अलग फोटॉनों को गिनता है। न्यूसॉफ्ट मेडिकल सिस्टम्स के एक दशक के विकास के बाद यह मरीज़ के रेडिएशन को 90% तक घटा सकता है।"
+        },
+        "pt": {
+          "title": "Novo modelo comercial de tomógrafo reduz em 90% a exposição do paciente à radiação",
+          "summary": "Hospitais da China começaram a usar um novo tipo de tomógrafo que conta fótons individuais. Ele pode reduzir em até 90% a exposição do paciente à radiação, após uma década de desenvolvimento pela Neusoft Medical Systems."
+        },
+        "ja": {
+          "title": "新しい商用CTスキャナーの設計で、患者の被ばく量を90%削減",
+          "summary": "中国の病院で、光子を1つずつ数える新しいタイプのCTスキャナーの使用が始まりました。東軟医療システムズによる10年の開発を経て、患者の被ばく量を最大90%減らせます。"
+        },
+        "es": {
+          "title": "Un nuevo diseño comercial de tomógrafo reduce hasta un 90 % la radiación que recibe el paciente",
+          "summary": "Hospitales de China han empezado a usar un nuevo tipo de tomógrafo que cuenta fotones individuales. Puede reducir hasta un 90 % la exposición del paciente a la radiación, tras una década de desarrollo por parte de Neusoft Medical Systems."
+        },
+        "ru": {
+          "title": "Новая коммерческая конструкция КТ-сканера снижает лучевую нагрузку на пациента на 90%",
+          "summary": "Больницы Китая начали использовать КТ-сканер нового типа, который считает отдельные фотоны. Он может снизить лучевую нагрузку на пациента до 90% — после десяти лет разработки компанией Neusoft Medical Systems."
+        },
+        "it": {
+          "title": "Un nuovo modello commerciale di TC riduce del 90% l'esposizione dei pazienti alle radiazioni",
+          "summary": "Gli ospedali in Cina hanno iniziato a usare un nuovo tipo di TC che conta i singoli fotoni. Può ridurre fino al 90% l'esposizione del paziente alle radiazioni, dopo dieci anni di sviluppo da parte di Neusoft Medical Systems."
+        },
+        "ar": {
+          "title": "تصميم جديد لجهاز التصوير المقطعي المحوسب التجاري يقلل تعرض المرضى للإشعاع بنسبة 90%",
+          "summary": "بدأت مستشفيات في الصين باستخدام نوع جديد من أجهزة التصوير المقطعي المحوسب يحصي الفوتونات فرادى. ويمكنه خفض تعرّض المريض للإشعاع بنسبة تصل إلى 90%، بعد عقد من التطوير قامت به شركة نيوسوفت ميديكال سيستمز."
+        },
+        "id": {
+          "title": "Desain Baru Pemindai CT Komersial Kurangi Paparan Radiasi Pasien hingga 90%",
+          "summary": "Rumah sakit di Tiongkok mulai menggunakan jenis pemindai CT baru yang menghitung foton satu per satu. Alat ini dapat menurunkan paparan radiasi pasien hingga 90%, setelah satu dekade dikembangkan oleh Neusoft Medical Systems."
+        },
+        "fr": {
+          "title": "Un nouveau scanner CT commercial réduit de 90 % l'exposition des patients aux radiations",
+          "summary": "Des hôpitaux en Chine ont commencé à utiliser un nouveau type de scanner CT qui compte les photons un par un. Il peut réduire jusqu'à 90 % l'exposition d'un patient aux radiations, après dix ans de développement par Neusoft Medical Systems."
+        },
+        "ur": {
+          "title": "سی ٹی اسکینر کے نئے تجارتی ڈیزائن سے مریض کو تابکاری کا سامنا 90 فیصد کم ہو گیا",
+          "summary": "چین کے اسپتالوں نے ایک نئی قسم کا سی ٹی اسکینر استعمال کرنا شروع کیا ہے جو ایک ایک فوٹون کو گنتا ہے۔ نیوسافٹ میڈیکل سسٹمز کی دس سال کی محنت کے بعد بننے والا یہ اسکینر مریض کی تابکاری کا سامنا 90 فیصد تک کم کر سکتا ہے۔"
+        }
+      }
+    },
+    {
+      "title": "A wireless eye implant is helping people with macular degeneration read again",
+      "summary": "A wireless implant placed in the eye is helping people with macular degeneration read again. It was named among the notable science breakthroughs of 2026 by one editorial team.",
+      "source": "The Optimist Daily",
+      "published": "2026-12-29",
+      "link": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
+      "translations": {
+        "zh": {
+          "title": "无线眼部植入物帮助黄斑变性患者重新阅读",
+          "summary": "一种植入眼内的无线装置正在帮助黄斑变性患者重新阅读。一个编辑团队将它列为2026年值得关注的科学突破之一。"
+        },
+        "bn": {
+          "title": "চোখে বসানো বেতার ইমপ্ল্যান্ট ম্যাকুলার ডিজেনারেশনে আক্রান্তদের আবার পড়তে সাহায্য করছে",
+          "summary": "চোখে বসানো একটি বেতার ইমপ্ল্যান্ট ম্যাকুলার ডিজেনারেশনে আক্রান্ত মানুষদের আবার পড়তে সাহায্য করছে। একটি সম্পাদকীয় দল এটিকে ২০২৬ সালের উল্লেখযোগ্য বৈজ্ঞানিক সাফল্যের মধ্যে রেখেছে।"
+        },
+        "de": {
+          "title": "Drahtloses Augenimplantat hilft Menschen mit Makuladegeneration, wieder zu lesen",
+          "summary": "Ein drahtloses Implantat im Auge hilft Menschen mit Makuladegeneration, wieder zu lesen. Ein Redaktionsteam zählte es zu den bemerkenswerten wissenschaftlichen Durchbrüchen des Jahres 2026."
+        },
+        "hi": {
+          "title": "आँख में लगाया गया वायरलेस इम्प्लांट मैक्यूलर डिजनरेशन वाले लोगों को फिर से पढ़ने में मदद कर रहा है",
+          "summary": "आँख में लगाया गया एक वायरलेस इम्प्लांट मैक्यूलर डिजनरेशन से पीड़ित लोगों को फिर से पढ़ने में मदद कर रहा है। एक संपादकीय टीम ने इसे 2026 की उल्लेखनीय वैज्ञानिक उपलब्धियों में गिना।"
+        },
+        "pt": {
+          "title": "Implante ocular sem fio ajuda pessoas com degeneração macular a voltar a ler",
+          "summary": "Um implante sem fio colocado no olho está ajudando pessoas com degeneração macular a voltar a ler. Ele foi incluído entre os avanços científicos notáveis de 2026 por uma equipe editorial."
+        },
+        "ja": {
+          "title": "ワイヤレスの眼内インプラントが、黄斑変性の人々の読書を助けている",
+          "summary": "目に埋め込むワイヤレスのインプラントが、黄斑変性の人々が再び文字を読めるようになる助けとなっています。ある編集チームによって、2026年の注目すべき科学的躍進の一つに選ばれました。"
+        },
+        "es": {
+          "title": "Un implante ocular inalámbrico ayuda a personas con degeneración macular a volver a leer",
+          "summary": "Un implante inalámbrico colocado en el ojo está ayudando a personas con degeneración macular a volver a leer. Un equipo editorial lo incluyó entre los avances científicos destacados de 2026."
+        },
+        "ru": {
+          "title": "Беспроводной глазной имплант помогает людям с макулярной дегенерацией снова читать",
+          "summary": "Беспроводной имплант, помещённый в глаз, помогает людям с макулярной дегенерацией снова читать. Одна из редакций включила его в число заметных научных прорывов 2026 года."
+        },
+        "it": {
+          "title": "Un impianto oculare wireless aiuta le persone con degenerazione maculare a tornare a leggere",
+          "summary": "Un impianto wireless posizionato nell'occhio sta aiutando le persone con degenerazione maculare a tornare a leggere. Una redazione l'ha inserito tra le importanti scoperte scientifiche del 2026."
+        },
+        "ar": {
+          "title": "غرسة لاسلكية في العين تساعد المصابين بالتنكس البقعي على القراءة من جديد",
+          "summary": "تساعد غرسة لاسلكية توضع في العين المصابين بالتنكس البقعي على القراءة مجددًا. وقد اختارها أحد الفرق التحريرية ضمن أبرز الإنجازات العلمية لعام 2026."
+        },
+        "id": {
+          "title": "Implan mata nirkabel membantu penderita degenerasi makula membaca lagi",
+          "summary": "Implan nirkabel yang dipasang di mata membantu penderita degenerasi makula membaca lagi. Implan ini dinobatkan sebagai salah satu terobosan sains penting tahun 2026 oleh sebuah tim editorial."
+        },
+        "fr": {
+          "title": "Un implant oculaire sans fil aide des personnes atteintes de DMLA à relire",
+          "summary": "Un implant sans fil placé dans l'œil aide des personnes atteintes de dégénérescence maculaire à lire de nouveau. Une équipe éditoriale l'a classé parmi les avancées scientifiques notables de 2026."
+        },
+        "ur": {
+          "title": "آنکھ میں لگایا گیا وائرلیس امپلانٹ میکیولر ڈیجنریشن کے مریضوں کو دوبارہ پڑھنے میں مدد دے رہا ہے",
+          "summary": "آنکھ میں لگایا گیا ایک وائرلیس امپلانٹ میکیولر ڈیجنریشن کے مریضوں کو دوبارہ پڑھنے میں مدد دے رہا ہے۔ ایک ادارتی ٹیم نے اسے 2026 کی قابلِ ذکر سائنسی کامیابیوں میں شامل کیا۔"
+        }
+      }
+    },
+    {
+      "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+      "summary": "A survey covering two years found that 83.8 million Americans gave time through an organization in 2025. Researchers say it was the strongest year for formal volunteering ever recorded, with nearly 1 in 3 people taking part.",
+      "source": "Good News Network",
+      "published": "2026-12-28",
+      "link": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+      "translations": {
+        "zh": {
+          "title": "两年期研究显示，美国志愿服务参与率升至有记录以来最高",
+          "summary": "一项涵盖两年的调查发现，2025年有8380万美国人通过组织奉献了时间。研究人员表示，这是有记录以来正式志愿服务最活跃的一年，参与者接近三分之一。"
+        },
+        "de": {
+          "title": "Ehrenamt in den USA erreicht laut Zwei-Jahres-Studie höchste jemals erfasste Quote",
+          "summary": "Eine Umfrage über zwei Jahre ergab, dass 2025 in den USA 83,8 Millionen Menschen über eine Organisation ihre Zeit verschenkt haben. Forschende sagen, es sei das stärkste Jahr für organisiertes Ehrenamt seit Beginn der Aufzeichnungen gewesen, fast jeder Dritte habe sich beteiligt."
+        },
+        "hi": {
+          "title": "दो साल के अध्ययन के अनुसार अमेरिका में स्वयंसेवा रिकॉर्ड स्तर पर पहुँची",
+          "summary": "दो वर्षों को कवर करने वाले एक सर्वेक्षण में पाया गया कि 2025 में 8.38 करोड़ अमेरिकियों ने किसी संगठन के माध्यम से अपना समय दिया। शोधकर्ताओं के अनुसार औपचारिक स्वयंसेवा के लिए यह अब तक का सबसे मज़बूत वर्ष था, जिसमें लगभग हर 3 में से 1 व्यक्ति शामिल हुआ।"
+        },
+        "pt": {
+          "title": "Voluntariado nos EUA atinge a maior taxa já registrada, segundo estudo de dois anos",
+          "summary": "Uma pesquisa que abrangeu dois anos constatou que 83,8 milhões de americanos dedicaram tempo a uma organização em 2025. Os pesquisadores afirmam que foi o melhor ano já registrado para o voluntariado formal, com quase 1 em cada 3 pessoas participando."
+        },
+        "ja": {
+          "title": "2年間の調査で、アメリカのボランティア参加率が過去最高に",
+          "summary": "2年間にわたる調査で、2025年に団体を通じて時間を提供したアメリカ人は8380万人にのぼることがわかりました。研究者は、組織的なボランティアとしては記録上最も活発な年で、ほぼ3人に1人が参加したと述べています。"
+        },
+        "es": {
+          "title": "El voluntariado en Estados Unidos alcanza su mayor tasa registrada, según un estudio de dos años",
+          "summary": "Una encuesta de dos años reveló que 83,8 millones de estadounidenses dedicaron tiempo a través de una organización en 2025. Los investigadores afirman que fue el mejor año de voluntariado formal jamás registrado, con casi 1 de cada 3 personas participando."
+        },
+        "ru": {
+          "title": "Волонтёрство в Америке достигло рекордного уровня, показало двухлетнее исследование",
+          "summary": "Опрос, охвативший два года, показал, что в 2025 году 83,8 миллиона американцев уделяли время волонтёрству через организации. Исследователи говорят, что это был самый активный год организованного волонтёрства за всю историю наблюдений: участие приняли почти каждый третий."
+        },
+        "it": {
+          "title": "Il volontariato in America raggiunge il tasso più alto mai registrato, secondo uno studio biennale",
+          "summary": "Un'indagine su due anni ha rilevato che nel 2025 83,8 milioni di americani hanno donato tempo tramite un'organizzazione. I ricercatori affermano che è stato l'anno più forte mai registrato per il volontariato formale, con quasi 1 persona su 3 coinvolta."
+        },
+        "ar": {
+          "title": "العمل التطوعي في أمريكا يبلغ أعلى معدل مسجّل وفق دراسة امتدت عامين",
+          "summary": "وجد استطلاع شمل عامين أن 83.8 مليون أمريكي قدّموا وقتهم عبر منظمة في عام 2025. ويقول الباحثون إنه كان أقوى عام للتطوع المنظم يُسجَّل على الإطلاق، إذ شارك فيه نحو شخص واحد من كل ثلاثة."
+        },
+        "id": {
+          "title": "Kegiatan Relawan di Amerika Capai Tingkat Tertinggi yang Pernah Tercatat, Menurut Studi Dua Tahun",
+          "summary": "Survei selama dua tahun menemukan bahwa 83,8 juta warga Amerika menyumbangkan waktu melalui sebuah organisasi pada 2025. Para peneliti menyebut itu tahun terkuat bagi kegiatan relawan formal yang pernah tercatat, dengan hampir 1 dari 3 orang ikut serta."
+        },
+        "fr": {
+          "title": "Le bénévolat aux États-Unis atteint son plus haut niveau jamais enregistré, selon une étude sur deux ans",
+          "summary": "Une enquête portant sur deux ans a révélé que 83,8 millions d'Américains ont donné de leur temps au sein d'une organisation en 2025. Selon les chercheurs, c'est la meilleure année jamais enregistrée pour le bénévolat formel, avec près d'une personne sur trois."
+        },
+        "bn": {
+          "title": "দুই বছরের গবেষণা বলছে, আমেরিকায় স্বেচ্ছাসেবা এ পর্যন্ত রেকর্ড করা সর্বোচ্চ হারে পৌঁছেছে",
+          "summary": "দুই বছর জুড়ে চালানো একটি জরিপে দেখা গেছে, ২০২৫ সালে ৮৩.৮ মিলিয়ন আমেরিকান কোনো সংগঠনের মাধ্যমে নিজেদের সময় দিয়েছেন। গবেষকরা বলছেন, প্রাতিষ্ঠানিক স্বেচ্ছাসেবার ক্ষেত্রে এটি এ পর্যন্ত রেকর্ড করা সবচেয়ে শক্তিশালী বছর, যেখানে প্রতি ৩ জনে প্রায় ১ জন অংশ নিয়েছেন।"
+        },
+        "ur": {
+          "title": "دو سالہ مطالعے کے مطابق امریکہ میں رضاکارانہ خدمات ریکارڈ بلند ترین شرح پر پہنچ گئیں",
+          "summary": "دو سال پر محیط ایک سروے سے معلوم ہوا کہ 2025 میں 83.8 ملین امریکیوں نے کسی تنظیم کے ذریعے اپنا وقت دیا۔ محققین کے مطابق یہ باقاعدہ رضاکارانہ خدمات کے لحاظ سے اب تک ریکارڈ کیا گیا سب سے مضبوط سال تھا، جس میں ہر 3 میں سے تقریباً 1 شخص نے حصہ لیا۔"
+        }
+      }
+    },
+    {
+      "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+      "summary": "Ed Cerni, aged 99, has become the oldest graduate in the history of the University of Central Florida. He reached this goal after decades, showing that dreams can be pursued at any age.",
+      "source": "Good News Network",
+      "published": "2026-12-28",
+      "link": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+      "translations": {
+        "zh": {
+          "title": "99岁的二战海军老兵成为中佛罗里达大学年龄最大的毕业生",
+          "summary": "99岁的埃德·切尔尼成为中佛罗里达大学历史上年龄最大的毕业生。他经过数十年才实现这个目标，证明梦想在任何年龄都可以追求。"
+        },
+        "bn": {
+          "title": "৯৯ বছর বয়সী দ্বিতীয় বিশ্বযুদ্ধের নৌ-বাহিনীর প্রবীণ সেন্ট্রাল ফ্লোরিডা বিশ্ববিদ্যালয়ের সবচেয়ে বয়স্ক গ্র্যাজুয়েট",
+          "summary": "৯৯ বছর বয়সী এড চের্নি সেন্ট্রাল ফ্লোরিডা বিশ্ববিদ্যালয়ের ইতিহাসে সবচেয়ে বয়স্ক গ্র্যাজুয়েট হয়েছেন। কয়েক দশক পরে তিনি এই লক্ষ্যে পৌঁছেছেন, যা দেখায় যে যেকোনো বয়সেই স্বপ্নের পেছনে ছোটা যায়।"
+        },
+        "de": {
+          "title": "99-jähriger Marineveteran des Zweiten Weltkriegs ist ältester Absolvent der UCF",
+          "summary": "Ed Cerni ist mit 99 Jahren der älteste Absolvent in der Geschichte der University of Central Florida geworden. Er erreichte dieses Ziel nach Jahrzehnten und zeigt, dass man Träume in jedem Alter verfolgen kann."
+        },
+        "hi": {
+          "title": "द्वितीय विश्व युद्ध के 99 वर्षीय नौसेना अनुभवी यूसीएफ़ के सबसे उम्रदराज़ स्नातक बने",
+          "summary": "99 वर्षीय एड सर्नी सेंट्रल फ़्लोरिडा विश्वविद्यालय के इतिहास के सबसे उम्रदराज़ स्नातक बन गए हैं। दशकों बाद उन्होंने यह लक्ष्य हासिल किया, जो दिखाता है कि सपनों का पीछा किसी भी उम्र में किया जा सकता है।"
+        },
+        "pt": {
+          "title": "Veterano da Marinha da Segunda Guerra, aos 99 anos, é o formando mais velho da UCF",
+          "summary": "Ed Cerni, de 99 anos, tornou-se o formando mais velho da história da Universidade da Flórida Central. Ele alcançou essa meta depois de décadas, mostrando que é possível perseguir sonhos em qualquer idade."
+        },
+        "ja": {
+          "title": "第二次世界大戦の海軍退役軍人、99歳でセントラルフロリダ大学の最高齢卒業生に",
+          "summary": "99歳のエド・サーニさんが、セントラルフロリダ大学の歴史上で最高齢の卒業生となりました。数十年を経てこの目標を達成し、夢はどんな年齢でも追いかけられることを示しています。"
+        },
+        "es": {
+          "title": "Un veterano de la Marina de 99 años de la Segunda Guerra Mundial es el graduado más anciano de la UCF",
+          "summary": "Ed Cerni, de 99 años, se ha convertido en el graduado de más edad en la historia de la Universidad de Florida Central. Alcanzó esta meta después de décadas, demostrando que se pueden perseguir los sueños a cualquier edad."
+        },
+        "ru": {
+          "title": "99-летний ветеран ВМС времён Второй мировой стал самым пожилым выпускником Университета Центральной Флориды",
+          "summary": "Эду Серни, которому 99 лет, стал самым пожилым выпускником за всю историю Университета Центральной Флориды. Он достиг этой цели спустя десятилетия, показав, что за мечтой можно идти в любом возрасте."
+        },
+        "it": {
+          "title": "Veterano della Marina della Seconda guerra mondiale, a 99 anni è il laureato più anziano della UCF",
+          "summary": "Ed Cerni, 99 anni, è diventato il laureato più anziano nella storia dell'Università della Florida Centrale. Ha raggiunto questo traguardo dopo decenni, dimostrando che si possono inseguire i sogni a qualsiasi età."
+        },
+        "ar": {
+          "title": "محارب قديم في البحرية من الحرب العالمية الثانية عمره 99 عامًا يصبح أكبر خريجي جامعة سنترال فلوريدا سنًا",
+          "summary": "أصبح إد سيرني، البالغ 99 عامًا، أكبر خريج في تاريخ جامعة سنترال فلوريدا. وقد حقق هدفه بعد عقود، ليُظهر أن بالإمكان السعي وراء الأحلام في أي عمر."
+        },
+        "id": {
+          "title": "Veteran Angkatan Laut Perang Dunia II Berusia 99 Tahun Jadi Lulusan Tertua UCF",
+          "summary": "Ed Cerni, 99 tahun, menjadi lulusan tertua dalam sejarah Universitas Central Florida. Ia mencapai tujuan itu setelah puluhan tahun, membuktikan bahwa mimpi dapat dikejar di usia berapa pun."
+        },
+        "fr": {
+          "title": "Un vétéran de la marine de la Seconde Guerre mondiale, âgé de 99 ans, devient le plus vieux diplômé de l'UCF",
+          "summary": "Ed Cerni, 99 ans, est devenu le plus vieux diplômé de l'histoire de l'Université de Floride centrale. Il a atteint cet objectif après des décennies, montrant que l'on peut poursuivre ses rêves à tout âge."
+        },
+        "ur": {
+          "title": "دوسری جنگِ عظیم کے 99 سالہ بحریہ کے سابق فوجی یو سی ایف کے سب سے معمر گریجویٹ بن گئے",
+          "summary": "99 سالہ ایڈ سرنی یونیورسٹی آف سنٹرل فلوریڈا کی تاریخ کے سب سے معمر گریجویٹ بن گئے ہیں۔ انہوں نے کئی دہائیوں بعد یہ مقصد حاصل کیا، جو دکھاتا ہے کہ خوابوں کا پیچھا کسی بھی عمر میں کیا جا سکتا ہے۔"
+        }
+      }
+    },
+    {
+      "title": "Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees",
+      "summary": "A study in Rwanda and Tanzania has come up with a fairer method of counting trees. The two countries look quite different from above, yet both hope to grow their tree cover.",
+      "source": "Mongabay",
+      "published": "2026-12-29",
+      "link": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
+      "translations": {
+        "zh": {
+          "title": "卢旺达和坦桑尼亚的一项研究提出了更公平的树木计数方法",
+          "summary": "卢旺达和坦桑尼亚的一项研究提出了一种更公平的树木计数方法。从空中看，这两个国家差别很大，但都希望增加自己的树木覆盖率。"
+        },
+        "bn": {
+          "title": "রুয়ান্ডা ও তানজানিয়ায় গবেষণায় গাছ গণনার আরও ন্যায্য পদ্ধতি",
+          "summary": "রুয়ান্ডা ও তানজানিয়ায় একটি গবেষণায় গাছ গণনার আরও ন্যায্য একটি পদ্ধতি তৈরি হয়েছে। ওপর থেকে দেখলে দুটি দেশ বেশ আলাদা দেখায়, তবু দুটিই তাদের বৃক্ষাচ্ছাদন বাড়াতে চায়।"
+        },
+        "de": {
+          "title": "Studie in Ruanda und Tansania entwickelt eine „gerechtere“ Methode, Bäume zu zählen",
+          "summary": "Eine Studie in Ruanda und Tansania hat eine fairere Methode zum Zählen von Bäumen entwickelt. Die beiden Länder sehen von oben recht unterschiedlich aus, doch beide möchten ihren Baumbestand vergrößern."
+        },
+        "hi": {
+          "title": "रवांडा और तंज़ानिया में हुआ अध्ययन पेड़ गिनने का एक \"अधिक न्यायसंगत\" तरीका विकसित करता है",
+          "summary": "रवांडा और तंज़ानिया में हुए एक अध्ययन ने पेड़ों की गिनती का एक अधिक निष्पक्ष तरीका खोजा है। दोनों देश ऊपर से देखने पर काफ़ी अलग दिखते हैं, फिर भी दोनों अपना वृक्षावरण बढ़ाना चाहते हैं।"
+        },
+        "pt": {
+          "title": "Estudo em Ruanda e na Tanzânia desenvolve uma forma \"mais equitativa\" de contar árvores",
+          "summary": "Um estudo em Ruanda e na Tanzânia criou um método mais justo de contar árvores. Os dois países parecem bem diferentes vistos de cima, mas ambos esperam ampliar sua cobertura de árvores."
+        },
+        "ja": {
+          "title": "ルワンダとタンザニアの研究が、木を数える「より公平な」方法を開発",
+          "summary": "ルワンダとタンザニアでの研究が、木を数えるためのより公平な方法を考え出しました。2つの国は上空から見るとかなり違って見えますが、どちらも樹木の被覆を増やしたいと考えています。"
+        },
+        "es": {
+          "title": "Un estudio en Ruanda y Tanzania desarrolla una forma «más equitativa» de contar árboles",
+          "summary": "Un estudio en Ruanda y Tanzania ha ideado un método más justo para contar árboles. Los dos países se ven muy distintos desde arriba, pero ambos esperan aumentar su cobertura arbórea."
+        },
+        "ru": {
+          "title": "Исследование в Руанде и Танзании предложило «более справедливый» способ подсчёта деревьев",
+          "summary": "Исследование в Руанде и Танзании предложило более справедливый метод подсчёта деревьев. Сверху две страны выглядят совсем по-разному, но обе надеются увеличить площадь лесного покрова."
+        },
+        "it": {
+          "title": "Uno studio in Ruanda e Tanzania sviluppa un modo «più equo» di contare gli alberi",
+          "summary": "Uno studio in Ruanda e Tanzania ha messo a punto un metodo più giusto per contare gli alberi. I due paesi sembrano molto diversi visti dall'alto, ma entrambi sperano di far crescere la propria copertura arborea."
+        },
+        "ar": {
+          "title": "دراسة في رواندا وتنزانيا تطوّر طريقة «أكثر إنصافًا» لإحصاء الأشجار",
+          "summary": "توصلت دراسة في رواندا وتنزانيا إلى طريقة أكثر عدلًا لإحصاء الأشجار. يبدو البلدان مختلفين تمامًا من الأعلى، لكن كليهما يأمل في زيادة غطائه الشجري."
+        },
+        "id": {
+          "title": "Studi di Rwanda dan Tanzania kembangkan cara penghitungan pohon yang \"lebih adil\"",
+          "summary": "Sebuah studi di Rwanda dan Tanzania menemukan metode penghitungan pohon yang lebih adil. Kedua negara itu tampak sangat berbeda dari atas, tetapi keduanya sama-sama berharap menambah tutupan pohonnya."
+        },
+        "fr": {
+          "title": "Une étude au Rwanda et en Tanzanie met au point une façon « plus équitable » de compter les arbres",
+          "summary": "Une étude menée au Rwanda et en Tanzanie a imaginé une méthode plus juste pour compter les arbres. Les deux pays paraissent très différents vus d'en haut, mais tous deux espèrent accroître leur couvert arboré."
+        },
+        "ur": {
+          "title": "روانڈا اور تنزانیہ کی ایک تحقیق نے درختوں کی گنتی کا ایک \"زیادہ منصفانہ\" طریقہ تیار کر لیا",
+          "summary": "روانڈا اور تنزانیہ میں ہونے والی ایک تحقیق نے درختوں کی گنتی کا ایک زیادہ منصفانہ طریقہ تلاش کیا ہے۔ دونوں ملک اوپر سے دیکھنے میں بالکل مختلف لگتے ہیں، لیکن دونوں اپنے درختوں کا رقبہ بڑھانے کی امید رکھتے ہیں۔"
+        }
+      }
+    },
+    {
+      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "summary": "In a cave in Southwest China, scientists have found the first known Denisovan forearm bone, plus four other fossils. Its features combine Neanderthal-like and modern human traits, offering new hints about how these ancient people lived.",
+      "source": "ScienceDaily",
+      "published": "2026-12-28",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "translations": {
+        "zh": {
+          "title": "14万年前的罕见骨骼揭示神秘人类近亲的新秘密",
+          "summary": "科学家在中国西南的一处洞穴中发现了已知的第一块丹尼索瓦人前臂骨，以及另外四件化石。它兼具类似尼安德特人和现代人的特征，为了解这些古人的生活方式提供了新线索。"
+        },
+        "bn": {
+          "title": "১,৪০,০০০ বছরের পুরোনো দুর্লভ হাড় রহস্যময় মানব-আত্মীয় সম্পর্কে নতুন তথ্য দিচ্ছে",
+          "summary": "দক্ষিণ-পশ্চিম চীনের একটি গুহায় বিজ্ঞানীরা প্রথম পরিচিত ডেনিসোভান প্রকোষ্ঠাস্থি এবং আরও চারটি জীবাশ্ম খুঁজে পেয়েছেন। এর বৈশিষ্ট্যে নিয়ান্ডারথালের মতো ও আধুনিক মানুষের মতো দুই ধরনের লক্ষণই আছে, যা এই প্রাচীন মানুষেরা কীভাবে জীবন কাটাত সে বিষয়ে নতুন ইঙ্গিত দেয়।"
+        },
+        "de": {
+          "title": "Seltener 140.000 Jahre alter Knochen enthüllt neue Geheimnisse eines rätselhaften Verwandten des Menschen",
+          "summary": "In einer Höhle in Südwestchina haben Forschende den ersten bekannten Unterarmknochen eines Denisova-Menschen entdeckt, dazu vier weitere Fossilien. Seine Merkmale vereinen neandertalerähnliche und moderne menschliche Züge und geben neue Hinweise darauf, wie diese frühen Menschen lebten."
+        },
+        "hi": {
+          "title": "14 万साल पुरानी दुर्लभ हड्डी रहस्यमय मानव रिश्तेदार के नए राज़ खोलती है",
+          "summary": "दक्षिण-पश्चिम चीन की एक गुफा में वैज्ञानिकों को पहली ज्ञात डेनिसोवन अग्रबाहु की हड्डी और चार अन्य जीवाश्म मिले हैं। इसकी विशेषताएँ नियंडरथल जैसी और आधुनिक मानव जैसी दोनों हैं, जो इन प्राचीन लोगों के जीवन के बारे में नए संकेत देती हैं।"
+        },
+        "pt": {
+          "title": "Osso raro de 140 mil anos revela novos segredos de um misterioso parente humano",
+          "summary": "Em uma caverna no sudoeste da China, cientistas encontraram o primeiro osso de antebraço denisovano conhecido, além de outros quatro fósseis. Suas características combinam traços semelhantes aos dos neandertais e dos humanos modernos, oferecendo novas pistas sobre como viviam esses povos antigos."
+        },
+        "ja": {
+          "title": "14万年前の希少な骨が、謎に包まれた人類の近縁種の新たな秘密を明らかに",
+          "summary": "中国南西部の洞窟で、科学者たちが初めて確認されたデニソワ人の前腕の骨と、ほかの4点の化石を発見しました。その特徴はネアンデルタール人に似た点と現生人類に似た点を併せ持ち、この古代の人々の暮らしについて新たな手がかりを与えてくれます。"
+        },
+        "es": {
+          "title": "Un raro hueso de 140 000 años revela nuevos secretos de un misterioso pariente humano",
+          "summary": "En una cueva del suroeste de China, los científicos han encontrado el primer hueso de antebrazo de denisovano conocido, además de otros cuatro fósiles. Sus rasgos combinan características similares a las de los neandertales y de los humanos modernos, y ofrecen nuevas pistas sobre cómo vivían estas personas antiguas."
+        },
+        "ru": {
+          "title": "Редкая кость возрастом 140 000 лет раскрывает новые тайны загадочного родственника человека",
+          "summary": "В пещере на юго-западе Китая учёные нашли первую известную кость предплечья денисовца, а также ещё четыре окаменелости. Её особенности сочетают черты, похожие на неандертальские, и черты современного человека, что даёт новые подсказки о том, как жили эти древние люди."
+        },
+        "it": {
+          "title": "Un raro osso di 140.000 anni rivela nuovi segreti di un misterioso parente dell'uomo",
+          "summary": "In una grotta nel sud-ovest della Cina gli scienziati hanno trovato il primo osso dell'avambraccio di Denisoviano mai noto, insieme ad altri quattro fossili. Le sue caratteristiche uniscono tratti simili a quelli dei Neanderthal e dell'uomo moderno, offrendo nuovi indizi su come vivevano queste antiche popolazioni."
+        },
+        "ar": {
+          "title": "عظمة نادرة عمرها 140 ألف عام تكشف أسرارًا جديدة عن قريب غامض للإنسان",
+          "summary": "في كهف بجنوب غرب الصين، عثر علماء على أول عظمة ساعد معروفة للدينيسوفان، إضافة إلى أربعة أحافير أخرى. تجمع ملامحها بين سمات تشبه إنسان نياندرتال وسمات الإنسان الحديث، مما يقدم إشارات جديدة عن كيفية عيش هؤلاء القدماء."
+        },
+        "id": {
+          "title": "Tulang Langka Berusia 140.000 Tahun Ungkap Rahasia Baru Kerabat Manusia yang Misterius",
+          "summary": "Di sebuah gua di Tiongkok barat daya, para ilmuwan menemukan tulang lengan bawah Denisovan pertama yang diketahui, bersama empat fosil lain. Cirinya memadukan sifat mirip Neanderthal dan manusia modern, sehingga memberi petunjuk baru tentang cara hidup orang-orang purba ini."
+        },
+        "fr": {
+          "title": "Un os rare vieux de 140 000 ans révèle de nouveaux secrets d'un mystérieux parent de l'humain",
+          "summary": "Dans une grotte du sud-ouest de la Chine, des scientifiques ont découvert le premier os d'avant-bras de Denisovien connu, ainsi que quatre autres fossiles. Ses caractéristiques mêlent des traits proches de ceux de Néandertal et de l'humain moderne, ce qui donne de nouveaux indices sur la vie de ces anciens peuples."
+        },
+        "ur": {
+          "title": "140,000 سال پرانی نایاب ہڈی نے انسان کے ایک پراسرار رشتہ دار کے نئے راز کھول دیے",
+          "summary": "جنوب مغربی چین کے ایک غار میں سائنس دانوں کو ڈینیسووا انسان کی اب تک کی پہلی معلوم کلائی اور کہنی کے درمیان کی ہڈی اور چار دیگر رکاز ملے ہیں۔ اس کی خصوصیات نینڈرتھال جیسی اور جدید انسان جیسی صفات کا امتزاج ہیں، جو ان قدیم لوگوں کے طرزِ زندگی کے بارے میں نئے اشارے دیتی ہیں۔"
         }
       }
     }
