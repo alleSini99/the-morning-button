@@ -5,6 +5,43 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2026-12-30: 8 stories
+
+1. [New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries](https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/) · Good News Network  
+   Why: Proven health solution for newborns that works in many countries and could be copied anywhere.  
+   Summary: A portable, affordable incubator called IncuNest has helped thousands of premature babies survive, including in India and Senegal. It was designed around the cost, energy and portability barriers that keep many hospitals in poorer countries from owning one, and it now reaches 37 countries.
+2. [Playing Reef Sounds to Attract Fish Larvae Draws 4 to 14 Times More Young Fish in Hawaii Field Test](https://happyeconews.com/playing-reef-sounds-to-attract-fish-larvae/) · Happy Eco News  
+   Why: Measured, specific result for ocean recovery that could be repeated elsewhere.  
+   Summary: Scientists in Hawaii tried broadcasting recorded reef noise underwater, and far more baby fish swam to the artificial reef structures, between four and 14 times as many. A team led by Scripps counted the larvae using autonomous cameras that left the fish undisturbed.
+3. [Free Online Courses for Conservation Professionals Train Thousands Across Africa and Elsewhere](https://happyeconews.com/free-online-courses-for-conservation-professionals/) · Happy Eco News  
+   Why: Accessible training that builds nature protection skills and could be copied widely.  
+   Summary: MOOC Conservation offers free online courses that are training thousands of conservation professionals across Africa and elsewhere. The certified lessons cover running protected areas, monitoring and ranger skills.
+4. [Yale will offer free tuition to families earning under $200,000 starting in 2026](https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/) · The Optimist Daily  
+   Why: Education access story with a clear measure, though limited to one institution so ranked lower.  
+   Summary: Yale has announced free tuition for families who earn under $200,000, starting in 2026. The change is aimed at making a university education more affordable for many households.
+5. [Over 120K people have spread joy through the world’s largest happiness project](https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project) · Good Good Good  
+   Why: Calm, uplifting wellbeing story with a measured number of participants.  
+   Summary: More than 120K people have joined the Big JOY Project, described as the world's largest happiness project. Since 2021 it has invited people to look for joy in their day through 7-minute bursts.
+6. [Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans](https://www.sciencedaily.com/releases/2026/12/261217201322.htm) · ScienceDaily  
+   Why: Real, interesting science discovery suited to a later place.  
+   Summary: Researchers examined rocks that Apollo astronauts brought home from the Moon. Their findings indicate that meteorites rich in water, landing across four billion years, cannot explain most of our planet's oceans, which gives new hints about how Earth became habitable.
+7. [The Earth didn’t just crack, it curved. And it was caught on camera](https://www.sciencedaily.com/releases/2026/12/261221234750.htm) · ScienceDaily  
+   Why: Real discovery with possible future benefit for understanding seismic risk.  
+   Summary: Footage of Myanmar's 2025 earthquake has given scientists the first visual proof that fault lines can slip along curved paths. This backs a long-held geological idea and may help improve models of earthquake behavior.
+8. [Velociraptor was hiding three new dinosaur species in plain sight](https://www.sciencedaily.com/releases/2026/12/261219225150.htm) · ScienceDaily  
+   Why: Interesting pure-science discovery to fill a late place.  
+   Summary: A new method for identifying fossil species has shown that fossils once grouped as one Velociraptor species actually represent four distinct species. It suggests dinosaur variety may have been underestimated, with more species possibly waiting to be recognised.
+
+- **Left out:** [The EUDR is set to commence. Here’s what it will do.](https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/) · Mongabay  
+  Why: A podcast about a regulation, and it is a policy and legal matter.
+- **Left out:** [Scientists discover a hidden weakness in drug-resistant breast cancer](https://www.sciencedaily.com/releases/2026/12/261229020631.htm) · ScienceDaily  
+  Why: Preclinical breast cancer finding only, not yet proven in people.
+- **Left out:** [San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities](https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/) · Good News Network  
+  Why: Centers on a professional athlete, which is celebrity-adjacent.
+
+_36 candidates from 14 of 14 feeds, last 24 hours._
+
+
 ## 2026-12-29: 7 stories
 
 1. [Women farmers in India revive threatened Himalayan medicinal plants](https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/) · Mongabay  

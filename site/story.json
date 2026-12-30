@@ -1,432 +1,493 @@
 {
   "version": 2,
-  "date": "2026-12-29",
-  "picked_at": "2026-12-29T04:58:47Z",
+  "date": "2026-12-30",
+  "picked_at": "2026-12-30T03:46:10Z",
   "stories": [
     {
-      "title": "Women farmers in India revive threatened Himalayan medicinal plants",
-      "summary": "Some women farmers in the Indian Himalayas are growing rare medicinal herbs that are declining in the wild. By cultivating them in Uttarakhand, they are helping restore high-elevation species such as kutki.",
-      "source": "Mongabay",
-      "published": "2026-12-28",
-      "link": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
-      "translations": {
-        "zh": {
-          "title": "印度女性农民让喜马拉雅濒危药用植物重获新生",
-          "summary": "印度喜马拉雅地区的一些女性农民正在种植野外数量不断减少的珍稀药草。她们在北阿坎德邦进行栽培，帮助恢复胡黄连等高海拔物种。"
-        },
-        "bn": {
-          "title": "ভারতের নারী কৃষকেরা হিমালয়ের বিপন্ন ঔষধি উদ্ভিদ ফিরিয়ে আনছেন",
-          "summary": "ভারতীয় হিমালয়ের কিছু নারী কৃষক এমন দুর্লভ ঔষধি গাছ চাষ করছেন, যেগুলো প্রকৃতিতে কমে যাচ্ছে। উত্তরাখণ্ডে এসব গাছের চাষ করে তাঁরা কুটকির মতো উঁচু এলাকার প্রজাতি পুনরুদ্ধারে সাহায্য করছেন।"
-        },
-        "de": {
-          "title": "Bäuerinnen in Indien beleben bedrohte Heilpflanzen des Himalaya wieder",
-          "summary": "Einige Bäuerinnen im indischen Himalaya bauen seltene Heilkräuter an, deren Bestände in der Natur zurückgehen. Durch den Anbau in Uttarakhand helfen sie dabei, Arten der Hochlagen wie Kutki wieder anzusiedeln."
-        },
-        "hi": {
-          "title": "भारत की महिला किसान हिमालय के संकटग्रस्त औषधीय पौधों को फिर से जीवित कर रही हैं",
-          "summary": "भारतीय हिमालय की कुछ महिला किसान दुर्लभ औषधीय जड़ी-बूटियाँ उगा रही हैं, जो जंगलों में कम होती जा रही हैं। उत्तराखंड में इन्हें उगाकर वे कुटकी जैसी ऊँचाई पर पाई जाने वाली प्रजातियों को दोबारा बढ़ाने में मदद कर रही हैं।"
-        },
-        "pt": {
-          "title": "Agricultoras da Índia recuperam plantas medicinais ameaçadas do Himalaia",
-          "summary": "Algumas agricultoras do Himalaia indiano estão cultivando ervas medicinais raras que estão diminuindo na natureza. Ao cultivá-las em Uttarakhand, elas ajudam a recuperar espécies de grandes altitudes, como a kutki."
-        },
-        "ja": {
-          "title": "インドの女性農家が、絶滅の危機にあるヒマラヤの薬用植物をよみがえらせている",
-          "summary": "インド・ヒマラヤ地方の一部の女性農家が、野生で減りつつある希少な薬用ハーブを育てています。ウッタラーカンド州で栽培することで、クトキのような高地の植物種の回復を支えています。"
-        },
-        "es": {
-          "title": "Agricultoras de la India recuperan plantas medicinales amenazadas del Himalaya",
-          "summary": "Algunas agricultoras del Himalaya indio cultivan hierbas medicinales poco comunes que están disminuyendo en estado silvestre. Al cultivarlas en Uttarakhand, ayudan a recuperar especies de gran altitud como la kutki."
-        },
-        "ru": {
-          "title": "Индийские фермерши возрождают находящиеся под угрозой лекарственные растения Гималаев",
-          "summary": "Некоторые женщины-фермеры в индийских Гималаях выращивают редкие лекарственные травы, которых становится всё меньше в дикой природе. Возделывая их в Уттаракханде, они помогают восстановить высокогорные виды, например куткý."
-        },
-        "it": {
-          "title": "Le agricoltrici indiane fanno rivivere le piante medicinali minacciate dell'Himalaya",
-          "summary": "Alcune agricoltrici dell'Himalaya indiano coltivano rare erbe medicinali che stanno diminuendo in natura. Coltivandole in Uttarakhand, contribuiscono a ripristinare specie d'alta quota come la kutki."
-        },
-        "ar": {
-          "title": "مزارعات في الهند يُحيين نباتات طبية مهددة في الهيمالايا",
-          "summary": "تزرع بعض المزارعات في هيمالايا الهندية أعشابًا طبية نادرة تتراجع في البرية. ومن خلال زراعتها في أوتاراخاند، يساعدن في استعادة أنواع المرتفعات العالية مثل الكوتكي."
-        },
-        "id": {
-          "title": "Petani perempuan di India menghidupkan kembali tanaman obat Himalaya yang terancam",
-          "summary": "Sejumlah petani perempuan di Himalaya India menanam herba obat langka yang populasinya menurun di alam liar. Dengan membudidayakannya di Uttarakhand, mereka membantu memulihkan spesies dataran tinggi seperti kutki."
-        },
-        "fr": {
-          "title": "Des agricultrices indiennes font renaître des plantes médicinales menacées de l'Himalaya",
-          "summary": "Certaines agricultrices de l'Himalaya indien cultivent des plantes médicinales rares, qui se raréfient à l'état sauvage. En les cultivant en Uttarakhand, elles contribuent à restaurer des espèces de haute altitude, comme le kutki."
-        },
-        "ur": {
-          "title": "بھارت کی خاتون کسان ہمالیہ کی خطرے سے دوچار دواؤں والی جڑی بوٹیاں دوبارہ اگا رہی ہیں",
-          "summary": "بھارتی ہمالیہ کی کچھ خاتون کسان نایاب دواؤں والی جڑی بوٹیاں اگا رہی ہیں، جو جنگل میں کم ہوتی جا رہی ہیں۔ اتراکھنڈ میں انہیں کاشت کر کے وہ کٹکی جیسی بلند مقامات کی اقسام کو بحال کرنے میں مدد دے رہی ہیں۔"
-        }
-      }
-    },
-    {
-      "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
-      "summary": "Hospitals in China have begun using a new kind of CT scanner that counts individual photons. It can lower a patient's radiation exposure by up to 90%, after a decade of development by Neusoft Medical Systems.",
+      "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+      "summary": "A portable, affordable incubator called IncuNest has helped thousands of premature babies survive, including in India and Senegal. It was designed around the cost, energy and portability barriers that keep many hospitals in poorer countries from owning one, and it now reaches 37 countries.",
       "source": "Good News Network",
-      "published": "2026-12-28",
-      "link": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+      "published": "2026-12-29",
+      "link": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
       "translations": {
         "zh": {
-          "title": "新型商用CT扫描仪设计将患者辐射暴露降低90%",
-          "summary": "中国的医院已开始使用一种能够逐个计数光子的新型CT扫描仪。经过东软医疗十年的研发，它最多可将患者的辐射暴露降低90%。"
+          "title": "新型低成本保温箱已在37个国家挽救数千名新生儿",
+          "summary": "一款名为IncuNest的便携、实惠的保温箱，已帮助数千名早产儿存活下来，其中包括印度和塞内加尔的婴儿。它的设计针对成本、能耗和便携性这几道障碍，而这些障碍正是让许多贫困国家的医院难以拥有保温箱的原因，如今它已覆盖37个国家。"
         },
         "bn": {
-          "title": "নতুন বাণিজ্যিক সিটি স্ক্যানারের নকশায় রোগীর বিকিরণ ৯০% কমছে",
-          "summary": "চীনের হাসপাতালগুলো এমন এক নতুন ধরনের সিটি স্ক্যানার ব্যবহার শুরু করেছে, যা আলাদা আলাদা ফোটন গণনা করে। নিউসফট মেডিকেল সিস্টেমসের এক দশকের উন্নয়নের পর এটি রোগীর বিকিরণ ৯০% পর্যন্ত কমাতে পারে।"
+          "title": "নতুন কম খরচের ইনকিউবেটর ৩৭টি দেশে হাজারো নবজাতকের প্রাণ বাঁচিয়েছে",
+          "summary": "ইনকুনেস্ট (IncuNest) নামের একটি বহনযোগ্য ও সাশ্রয়ী ইনকিউবেটর ভারত ও সেনেগালসহ বিভিন্ন জায়গায় হাজার হাজার অকালজাত শিশুকে বেঁচে থাকতে সাহায্য করেছে। খরচ, বিদ্যুৎ ও বহনযোগ্যতার যে বাধার কারণে দরিদ্র দেশের অনেক হাসপাতাল ইনকিউবেটর কিনতে পারে না, সেগুলো মাথায় রেখেই এটি তৈরি, আর এখন এটি ৩৭টি দেশে পৌঁছেছে।"
         },
         "de": {
-          "title": "Neues kommerzielles CT-Gerät senkt die Strahlenbelastung für Patienten um 90 Prozent",
-          "summary": "Krankenhäuser in China setzen nun eine neue Art von CT-Scanner ein, der einzelne Photonen zählt. Nach zehn Jahren Entwicklung durch Neusoft Medical Systems kann er die Strahlenbelastung eines Patienten um bis zu 90 Prozent senken."
+          "title": "Neue, günstige Inkubatoren haben in 37 Ländern Tausenden Neugeborenen das Leben gerettet",
+          "summary": "Ein tragbarer, erschwinglicher Inkubator namens IncuNest hat Tausenden Frühgeborenen beim Überleben geholfen, unter anderem in Indien und im Senegal. Er wurde passend zu den Hürden bei Kosten, Energieverbrauch und Transportierbarkeit entwickelt, die viele Krankenhäuser in ärmeren Ländern daran hindern, einen Inkubator zu besitzen, und erreicht inzwischen 37 Länder."
         },
         "hi": {
-          "title": "नए व्यावसायिक सीटी स्कैनर डिज़ाइन से मरीज़ के रेडिएशन में 90% तक की कमी",
-          "summary": "चीन के अस्पतालों ने एक नए प्रकार के सीटी स्कैनर का उपयोग शुरू किया है, जो अलग-अलग फोटॉनों को गिनता है। न्यूसॉफ्ट मेडिकल सिस्टम्स के एक दशक के विकास के बाद यह मरीज़ के रेडिएशन को 90% तक घटा सकता है।"
+          "title": "कम लागत वाले नए इन्क्यूबेटरों ने 37 देशों में हज़ारों नवजात शिशुओं की जान बचाई है",
+          "summary": "IncuNest नाम के एक पोर्टेबल और किफ़ायती इन्क्यूबेटर ने भारत और सेनेगल सहित कई जगहों पर हज़ारों समय से पहले जन्मे बच्चों को जीवित रहने में मदद की है। इसे लागत, ऊर्जा और लाने-ले जाने की उन बाधाओं को ध्यान में रखकर बनाया गया है, जिनके कारण गरीब देशों के कई अस्पताल इन्हें नहीं खरीद पाते, और अब यह 37 देशों तक पहुँच चुका है।"
         },
         "pt": {
-          "title": "Novo modelo comercial de tomógrafo reduz em 90% a exposição do paciente à radiação",
-          "summary": "Hospitais da China começaram a usar um novo tipo de tomógrafo que conta fótons individuais. Ele pode reduzir em até 90% a exposição do paciente à radiação, após uma década de desenvolvimento pela Neusoft Medical Systems."
+          "title": "Novas incubadoras de baixo custo salvaram milhares de recém-nascidos em 37 países",
+          "summary": "Uma incubadora portátil e acessível chamada IncuNest ajudou milhares de bebês prematuros a sobreviver, inclusive na Índia e no Senegal. Ela foi pensada para vencer as barreiras de custo, energia e portabilidade que impedem muitos hospitais de países mais pobres de ter uma, e hoje chega a 37 países."
         },
         "ja": {
-          "title": "新しい商用CTスキャナーの設計で、患者の被ばく量を90%削減",
-          "summary": "中国の病院で、光子を1つずつ数える新しいタイプのCTスキャナーの使用が始まりました。東軟医療システムズによる10年の開発を経て、患者の被ばく量を最大90%減らせます。"
+          "title": "低コストの新しい保育器が37か国で数千人の新生児を救っています",
+          "summary": "持ち運びできて手ごろな価格の保育器「IncuNest」は、インドやセネガルなどで、数千人の早産の赤ちゃんが生き延びるのを助けてきました。費用、エネルギー、持ち運びやすさという、貧しい国の多くの病院が保育器を持てない壁を考えて設計され、いまでは37か国に届いています。"
         },
         "es": {
-          "title": "Un nuevo diseño comercial de tomógrafo reduce hasta un 90 % la radiación que recibe el paciente",
-          "summary": "Hospitales de China han empezado a usar un nuevo tipo de tomógrafo que cuenta fotones individuales. Puede reducir hasta un 90 % la exposición del paciente a la radiación, tras una década de desarrollo por parte de Neusoft Medical Systems."
+          "title": "Nuevas incubadoras de bajo costo han salvado a miles de recién nacidos en 37 países",
+          "summary": "Una incubadora portátil y asequible llamada IncuNest ha ayudado a sobrevivir a miles de bebés prematuros, entre otros lugares en la India y Senegal. Fue diseñada teniendo en cuenta las barreras de costo, energía y portabilidad que impiden a muchos hospitales de países más pobres tener una, y ahora llega a 37 países."
         },
         "ru": {
-          "title": "Новая коммерческая конструкция КТ-сканера снижает лучевую нагрузку на пациента на 90%",
-          "summary": "Больницы Китая начали использовать КТ-сканер нового типа, который считает отдельные фотоны. Он может снизить лучевую нагрузку на пациента до 90% — после десяти лет разработки компанией Neusoft Medical Systems."
+          "title": "Новые недорогие инкубаторы спасли тысячи новорождённых в 37 странах",
+          "summary": "Портативный доступный инкубатор IncuNest помог выжить тысячам недоношенных детей, в том числе в Индии и Сенегале. Его разработали с учётом стоимости, энергопотребления и мобильности — именно эти препятствия мешают многим больницам в более бедных странах иметь такой аппарат, а теперь он используется в 37 странах."
         },
         "it": {
-          "title": "Un nuovo modello commerciale di TC riduce del 90% l'esposizione dei pazienti alle radiazioni",
-          "summary": "Gli ospedali in Cina hanno iniziato a usare un nuovo tipo di TC che conta i singoli fotoni. Può ridurre fino al 90% l'esposizione del paziente alle radiazioni, dopo dieci anni di sviluppo da parte di Neusoft Medical Systems."
+          "title": "Nuove incubatrici a basso costo hanno salvato migliaia di neonati in 37 paesi",
+          "summary": "Un'incubatrice portatile e accessibile chiamata IncuNest ha aiutato migliaia di bambini prematuri a sopravvivere, anche in India e in Senegal. È stata progettata tenendo conto delle barriere di costo, energia e portabilità che impediscono a molti ospedali dei paesi più poveri di averne una, e oggi raggiunge 37 paesi."
         },
         "ar": {
-          "title": "تصميم جديد لجهاز التصوير المقطعي المحوسب التجاري يقلل تعرض المرضى للإشعاع بنسبة 90%",
-          "summary": "بدأت مستشفيات في الصين باستخدام نوع جديد من أجهزة التصوير المقطعي المحوسب يحصي الفوتونات فرادى. ويمكنه خفض تعرّض المريض للإشعاع بنسبة تصل إلى 90%، بعد عقد من التطوير قامت به شركة نيوسوفت ميديكال سيستمز."
+          "title": "حضّانات جديدة منخفضة التكلفة أنقذت آلاف المواليد في 37 دولة",
+          "summary": "ساعدت حضّانة محمولة وبأسعار معقولة تُسمى IncuNest آلاف الأطفال الخدّج على البقاء على قيد الحياة، ومنهم أطفال في الهند والسنغال. وقد صُمّمت لتتغلب على عوائق التكلفة والطاقة وسهولة النقل التي تمنع كثيرًا من المستشفيات في الدول الأفقر من اقتنائها، وهي تصل الآن إلى 37 دولة."
         },
         "id": {
-          "title": "Desain Baru Pemindai CT Komersial Kurangi Paparan Radiasi Pasien hingga 90%",
-          "summary": "Rumah sakit di Tiongkok mulai menggunakan jenis pemindai CT baru yang menghitung foton satu per satu. Alat ini dapat menurunkan paparan radiasi pasien hingga 90%, setelah satu dekade dikembangkan oleh Neusoft Medical Systems."
+          "title": "Inkubator Baru Berbiaya Rendah Telah Menyelamatkan Ribuan Bayi Baru Lahir di 37 Negara",
+          "summary": "Inkubator portabel dan terjangkau bernama IncuNest telah membantu ribuan bayi prematur bertahan hidup, termasuk di India dan Senegal. Alat ini dirancang dengan mempertimbangkan kendala biaya, energi, dan portabilitas yang membuat banyak rumah sakit di negara-negara miskin tidak mampu memilikinya, dan kini menjangkau 37 negara."
         },
         "fr": {
-          "title": "Un nouveau scanner CT commercial réduit de 90 % l'exposition des patients aux radiations",
-          "summary": "Des hôpitaux en Chine ont commencé à utiliser un nouveau type de scanner CT qui compte les photons un par un. Il peut réduire jusqu'à 90 % l'exposition d'un patient aux radiations, après dix ans de développement par Neusoft Medical Systems."
+          "title": "De nouvelles couveuses à bas coût ont sauvé des milliers de nouveau-nés dans 37 pays",
+          "summary": "Une couveuse portable et abordable, appelée IncuNest, a aidé des milliers de bébés prématurés à survivre, notamment en Inde et au Sénégal. Elle a été conçue pour surmonter les obstacles de coût, d'énergie et de portabilité qui empêchent de nombreux hôpitaux des pays plus pauvres d'en posséder une, et elle est aujourd'hui présente dans 37 pays."
         },
         "ur": {
-          "title": "سی ٹی اسکینر کے نئے تجارتی ڈیزائن سے مریض کو تابکاری کا سامنا 90 فیصد کم ہو گیا",
-          "summary": "چین کے اسپتالوں نے ایک نئی قسم کا سی ٹی اسکینر استعمال کرنا شروع کیا ہے جو ایک ایک فوٹون کو گنتا ہے۔ نیوسافٹ میڈیکل سسٹمز کی دس سال کی محنت کے بعد بننے والا یہ اسکینر مریض کی تابکاری کا سامنا 90 فیصد تک کم کر سکتا ہے۔"
+          "title": "کم قیمت نئے انکیوبیٹرز نے 37 ممالک میں ہزاروں نوزائیدہ بچوں کی جان بچائی",
+          "summary": "انکیو نیسٹ نامی ایک قابلِ حمل اور سستے انکیوبیٹر نے بھارت اور سینیگال سمیت کئی جگہوں پر ہزاروں قبل از وقت پیدا ہونے والے بچوں کو زندہ رہنے میں مدد دی ہے۔ اسے قیمت، توانائی اور آسانی سے لے جانے کی ان رکاوٹوں کو مدنظر رکھ کر بنایا گیا جن کی وجہ سے غریب ممالک کے کئی ہسپتال انکیوبیٹر نہیں رکھ پاتے، اور اب یہ 37 ممالک تک پہنچ چکا ہے۔"
         }
       }
     },
     {
-      "title": "A wireless eye implant is helping people with macular degeneration read again",
-      "summary": "A wireless implant placed in the eye is helping people with macular degeneration read again. It was named among the notable science breakthroughs of 2026 by one editorial team.",
+      "title": "Playing Reef Sounds to Attract Fish Larvae Draws 4 to 14 Times More Young Fish in Hawaii Field Test",
+      "summary": "Scientists in Hawaii tried broadcasting recorded reef noise underwater, and far more baby fish swam to the artificial reef structures, between four and 14 times as many. A team led by Scripps counted the larvae using autonomous cameras that left the fish undisturbed.",
+      "source": "Happy Eco News",
+      "published": "2026-12-29",
+      "link": "https://happyeconews.com/playing-reef-sounds-to-attract-fish-larvae/",
+      "translations": {
+        "zh": {
+          "title": "播放珊瑚礁声音吸引鱼苗，夏威夷实地测试中幼鱼数量增至4到14倍",
+          "summary": "夏威夷的科学家尝试在水下播放录制的珊瑚礁声音，结果游向人工礁结构的幼鱼多了许多，数量是原来的4到14倍。由斯克里普斯研究所牵头的团队使用自主相机清点鱼苗，不会打扰这些鱼。"
+        },
+        "bn": {
+          "title": "প্রবালপ্রাচীরের শব্দ বাজিয়ে মাছের লার্ভা আকর্ষণ: হাওয়াইয়ের মাঠ পরীক্ষায় ৪ থেকে ১৪ গুণ বেশি ছোট মাছ",
+          "summary": "হাওয়াইয়ের বিজ্ঞানীরা পানির নিচে রেকর্ড করা প্রবালপ্রাচীরের শব্দ বাজিয়ে দেখেছেন, এতে কৃত্রিম প্রাচীর কাঠামোর দিকে অনেক বেশি ছোট মাছ ছুটে এসেছে, চার থেকে ১৪ গুণ পর্যন্ত। স্ক্রিপসের নেতৃত্বাধীন একটি দল স্বয়ংক্রিয় ক্যামেরা দিয়ে লার্ভা গুনেছে, যা মাছেদের বিরক্ত করেনি।"
+        },
+        "de": {
+          "title": "Riffgeräusche locken Fischlarven an: Bis zu 14-mal mehr junge Fische bei Feldversuch auf Hawaii",
+          "summary": "Forschende auf Hawaii spielten aufgenommene Riffgeräusche unter Wasser ab, und viel mehr junge Fische schwammen zu den künstlichen Riffstrukturen, nämlich vier- bis 14-mal so viele. Ein Team unter Leitung des Scripps-Instituts zählte die Larven mit autonomen Kameras, die die Fische nicht störten."
+        },
+        "hi": {
+          "title": "हवाई के फ़ील्ड परीक्षण में चट्टानी रीफ़ की आवाज़ें बजाने से मछलियों के लार्वा 4 से 14 गुना ज़्यादा आकर्षित हुए",
+          "summary": "हवाई में वैज्ञानिकों ने पानी के नीचे रीफ़ की रिकॉर्ड की गई आवाज़ें बजाकर देखा, और कहीं ज़्यादा नन्ही मछलियाँ कृत्रिम रीफ़ ढाँचों की ओर आईं, चार से 14 गुना तक। स्क्रिप्स के नेतृत्व वाली एक टीम ने स्वचालित कैमरों से लार्वा गिने, जिनसे मछलियों को कोई परेशानी नहीं हुई।"
+        },
+        "pt": {
+          "title": "Tocar sons de recife para atrair larvas de peixes trouxe de 4 a 14 vezes mais peixes jovens em teste de campo no Havaí",
+          "summary": "Cientistas no Havaí tentaram transmitir ruídos gravados de recife debaixo d'água, e muito mais filhotes de peixes nadaram até as estruturas de recife artificial, entre quatro e 14 vezes mais. Uma equipe liderada pela Scripps contou as larvas com câmeras autônomas que não perturbaram os peixes."
+        },
+        "ja": {
+          "title": "サンゴ礁の音を流して魚の幼生を呼び寄せると、ハワイの野外試験で幼魚が4〜14倍に",
+          "summary": "ハワイの科学者たちが録音したサンゴ礁の音を水中で流したところ、人工のサンゴ礁構造物にはるかに多くの稚魚が泳いで来ました。その数は4倍から14倍でした。スクリップス研究所が率いるチームは、魚を驚かせない自律型カメラで幼生を数えました。"
+        },
+        "es": {
+          "title": "Reproducir sonidos de arrecife para atraer larvas de peces atrae de 4 a 14 veces más peces jóvenes en una prueba de campo en Hawái",
+          "summary": "Científicos en Hawái probaron a emitir bajo el agua ruido grabado de un arrecife, y muchos más peces pequeños nadaron hacia las estructuras de arrecife artificial, entre cuatro y 14 veces más. Un equipo dirigido por Scripps contó las larvas con cámaras autónomas que no molestaron a los peces."
+        },
+        "ru": {
+          "title": "Звуки рифа привлекли в 4–14 раз больше молоди рыб во время полевого эксперимента на Гавайях",
+          "summary": "Учёные на Гавайях попробовали транслировать под водой записанный шум рифа, и к искусственным рифовым конструкциям приплыло гораздо больше мальков — в четыре–14 раз больше. Группа под руководством Института Скриппса подсчитала личинок с помощью автономных камер, которые не беспокоили рыб."
+        },
+        "it": {
+          "title": "Riprodurre i suoni della barriera corallina attira da 4 a 14 volte più pesci giovani in un test sul campo alle Hawaii",
+          "summary": "Alle Hawaii gli scienziati hanno provato a trasmettere sott'acqua il rumore registrato di una barriera corallina, e molti più pesciolini sono nuotati verso le strutture di barriera artificiali, da quattro a 14 volte di più. Un gruppo guidato dallo Scripps ha contato le larve con telecamere autonome che non disturbavano i pesci."
+        },
+        "ar": {
+          "title": "بثّ أصوات الشعاب المرجانية لجذب يرقات الأسماك يزيد أعداد صغار الأسماك من 4 إلى 14 ضعفًا في تجربة ميدانية في هاواي",
+          "summary": "جرّب علماء في هاواي بثّ أصوات مسجلة للشعاب المرجانية تحت الماء، فسبحت أعداد أكبر بكثير من صغار الأسماك نحو هياكل الشعاب الاصطناعية، تراوحت بين أربعة أضعاف و14 ضعفًا. وقام فريق بقيادة معهد سكريبس بإحصاء اليرقات باستخدام كاميرات ذاتية التشغيل لم تزعج الأسماك."
+        },
+        "id": {
+          "title": "Memutar Suara Terumbu Karang untuk Menarik Larva Ikan Mendatangkan 4 hingga 14 Kali Lebih Banyak Ikan Muda dalam Uji Lapangan di Hawaii",
+          "summary": "Para ilmuwan di Hawaii mencoba memutar rekaman suara terumbu karang di bawah air, dan jauh lebih banyak ikan kecil yang berenang ke struktur terumbu buatan, yaitu empat hingga 14 kali lipat. Tim yang dipimpin Scripps menghitung larva dengan kamera otonom yang tidak mengganggu ikan."
+        },
+        "fr": {
+          "title": "Diffuser des sons de récif pour attirer les larves de poissons : de 4 à 14 fois plus de jeunes poissons lors d'un essai à Hawaï",
+          "summary": "Des scientifiques d'Hawaï ont essayé de diffuser sous l'eau des bruits de récif enregistrés, et beaucoup plus de bébés poissons ont nagé vers les structures de récif artificiel, entre quatre et 14 fois plus. Une équipe dirigée par la Scripps a compté les larves à l'aide de caméras autonomes qui ne dérangeaient pas les poissons."
+        },
+        "ur": {
+          "title": "مرجانی چٹانوں کی آوازیں چلانے سے ہوائی کے تجربے میں مچھلیوں کے لاروا چار سے 14 گنا زیادہ تعداد میں آئے",
+          "summary": "ہوائی کے سائنس دانوں نے پانی کے اندر مرجانی چٹان کی ریکارڈ شدہ آوازیں چلائیں، تو کہیں زیادہ ننھی مچھلیاں مصنوعی چٹانی ڈھانچوں کی طرف آئیں، یعنی چار سے 14 گنا تک۔ اسکرپس کی قیادت میں ایک ٹیم نے خودکار کیمروں سے لاروا گنے جو مچھلیوں کو بالکل تنگ نہیں کرتے تھے۔"
+        }
+      }
+    },
+    {
+      "title": "Free Online Courses for Conservation Professionals Train Thousands Across Africa and Elsewhere",
+      "summary": "MOOC Conservation offers free online courses that are training thousands of conservation professionals across Africa and elsewhere. The certified lessons cover running protected areas, monitoring and ranger skills.",
+      "source": "Happy Eco News",
+      "published": "2026-12-29",
+      "link": "https://happyeconews.com/free-online-courses-for-conservation-professionals/",
+      "translations": {
+        "zh": {
+          "title": "面向自然保护专业人士的免费在线课程已在非洲及其他地区培训数千人",
+          "summary": "MOOC Conservation提供免费在线课程，正在为非洲及其他地区的数千名自然保护专业人士提供培训。这些带有认证的课程涵盖保护区管理、监测和护林员技能。"
+        },
+        "bn": {
+          "title": "সংরক্ষণ পেশাজীবীদের জন্য বিনামূল্যের অনলাইন কোর্স আফ্রিকা ও অন্যত্র হাজারো মানুষকে প্রশিক্ষণ দিচ্ছে",
+          "summary": "MOOC Conservation বিনামূল্যে অনলাইন কোর্স দিচ্ছে, যা আফ্রিকা ও অন্যান্য অঞ্চলের হাজার হাজার সংরক্ষণ পেশাজীবীকে প্রশিক্ষণ দিচ্ছে। সনদযুক্ত এই পাঠগুলোতে সংরক্ষিত এলাকা পরিচালনা, পর্যবেক্ষণ এবং রেঞ্জারের দক্ষতা নিয়ে আলোচনা করা হয়।"
+        },
+        "de": {
+          "title": "Kostenlose Online-Kurse für Naturschutzfachleute bilden Tausende in Afrika und anderswo aus",
+          "summary": "MOOC Conservation bietet kostenlose Online-Kurse an, die Tausende Naturschutzfachleute in Afrika und anderswo ausbilden. Die zertifizierten Lektionen behandeln die Leitung von Schutzgebieten, Monitoring und die Fähigkeiten von Rangern."
+        },
+        "hi": {
+          "title": "संरक्षण पेशेवरों के लिए मुफ़्त ऑनलाइन पाठ्यक्रम अफ़्रीका और अन्य जगहों पर हज़ारों को प्रशिक्षित कर रहे हैं",
+          "summary": "MOOC Conservation मुफ़्त ऑनलाइन पाठ्यक्रम देता है, जो अफ़्रीका और अन्य जगहों पर हज़ारों संरक्षण पेशेवरों को प्रशिक्षित कर रहे हैं। प्रमाणित पाठों में संरक्षित क्षेत्रों का संचालन, निगरानी और रेंजर कौशल शामिल हैं।"
+        },
+        "pt": {
+          "title": "Cursos online gratuitos para profissionais da conservação formam milhares na África e em outros lugares",
+          "summary": "O MOOC Conservation oferece cursos online gratuitos que estão formando milhares de profissionais da conservação na África e em outros lugares. As aulas certificadas abordam a gestão de áreas protegidas, o monitoramento e as habilidades de guarda-florestal."
+        },
+        "ja": {
+          "title": "自然保護の専門家向け無料オンライン講座が、アフリカなどで数千人を育成",
+          "summary": "MOOC Conservationは無料のオンライン講座を提供しており、アフリカなどで数千人の自然保護の専門家を育てています。修了証が出る講座では、保護区の運営、モニタリング、レンジャーの技能を学べます。"
+        },
+        "es": {
+          "title": "Cursos en línea gratuitos para profesionales de la conservación forman a miles de personas en África y otros lugares",
+          "summary": "MOOC Conservation ofrece cursos gratuitos en línea que están formando a miles de profesionales de la conservación en África y otros lugares. Las lecciones certificadas abarcan la gestión de áreas protegidas, el monitoreo y las habilidades de los guardaparques."
+        },
+        "ru": {
+          "title": "Бесплатные онлайн-курсы для специалистов по охране природы обучают тысячи людей в Африке и других регионах",
+          "summary": "MOOC Conservation предлагает бесплатные онлайн-курсы, на которых учатся тысячи специалистов по охране природы в Африке и других регионах. Сертифицированные уроки охватывают управление охраняемыми территориями, мониторинг и навыки работы рейнджеров."
+        },
+        "it": {
+          "title": "Corsi online gratuiti per professionisti della conservazione formano migliaia di persone in Africa e altrove",
+          "summary": "MOOC Conservation offre corsi online gratuiti che stanno formando migliaia di professionisti della conservazione in Africa e altrove. Le lezioni certificate riguardano la gestione delle aree protette, il monitoraggio e le competenze dei ranger."
+        },
+        "ar": {
+          "title": "دورات مجانية عبر الإنترنت للعاملين في مجال الحفاظ على البيئة تدرّب الآلاف في أفريقيا وخارجها",
+          "summary": "تقدم MOOC Conservation دورات مجانية عبر الإنترنت تدرّب آلاف العاملين في مجال الحفاظ على البيئة في أفريقيا وغيرها. وتغطي الدروس المعتمدة إدارة المناطق المحمية والمراقبة ومهارات حرّاس المحميات."
+        },
+        "id": {
+          "title": "Kursus Daring Gratis bagi Para Profesional Konservasi Melatih Ribuan Orang di Afrika dan Tempat Lain",
+          "summary": "MOOC Conservation menawarkan kursus daring gratis yang melatih ribuan profesional konservasi di Afrika dan tempat lain. Pelajaran bersertifikat ini mencakup pengelolaan kawasan lindung, pemantauan, dan keterampilan penjaga hutan."
+        },
+        "fr": {
+          "title": "Des cours en ligne gratuits pour les professionnels de la conservation forment des milliers de personnes en Afrique et ailleurs",
+          "summary": "MOOC Conservation propose des cours en ligne gratuits qui forment des milliers de professionnels de la conservation en Afrique et ailleurs. Ces leçons certifiées portent sur la gestion des aires protégées, le suivi et les compétences de garde."
+        },
+        "ur": {
+          "title": "تحفظِ ماحول کے ماہرین کے لیے مفت آن لائن کورسز افریقہ اور دیگر جگہوں پر ہزاروں افراد کو تربیت دے رہے ہیں",
+          "summary": "موک کنزرویشن مفت آن لائن کورسز پیش کرتا ہے جو افریقہ اور دیگر جگہوں پر تحفظِ ماحول کے ہزاروں ماہرین کو تربیت دے رہے ہیں۔ سند یافتہ اسباق میں محفوظ علاقوں کا انتظام، نگرانی اور رینجر کی مہارتیں شامل ہیں۔"
+        }
+      }
+    },
+    {
+      "title": "Yale will offer free tuition to families earning under $200,000 starting in 2026",
+      "summary": "Yale has announced free tuition for families who earn under $200,000, starting in 2026. The change is aimed at making a university education more affordable for many households.",
       "source": "The Optimist Daily",
+      "published": "2026-12-30",
+      "link": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+      "translations": {
+        "zh": {
+          "title": "耶鲁大学将从2026年起为年收入低于20万美元的家庭免除学费",
+          "summary": "耶鲁大学宣布，从2026年起，年收入低于20万美元的家庭将免交学费。这一变化旨在让更多家庭能够负担得起大学教育。"
+        },
+        "bn": {
+          "title": "২০২৬ সাল থেকে ইয়েল ২,০০,০০০ ডলারের কম আয়ের পরিবারগুলোকে বিনা বেতনে পড়ার সুযোগ দেবে",
+          "summary": "ইয়েল ঘোষণা করেছে, ২০২৬ সাল থেকে যেসব পরিবারের আয় ২,০০,০০০ ডলারের কম, তাদের জন্য টিউশন ফি লাগবে না। এই পরিবর্তনের লক্ষ্য হলো অনেক পরিবারের জন্য বিশ্ববিদ্যালয়ের শিক্ষাকে আরও সাশ্রয়ী করা।"
+        },
+        "de": {
+          "title": "Yale erhebt ab 2026 keine Studiengebühren mehr von Familien mit einem Einkommen unter 200.000 Dollar",
+          "summary": "Yale hat angekündigt, ab 2026 für Familien mit einem Einkommen unter 200.000 Dollar keine Studiengebühren mehr zu verlangen. Die Änderung soll ein Universitätsstudium für viele Haushalte erschwinglicher machen."
+        },
+        "hi": {
+          "title": "येल 2026 से $200,000 से कम कमाने वाले परिवारों को मुफ़्त ट्यूशन देगा",
+          "summary": "येल ने घोषणा की है कि 2026 से $200,000 से कम कमाने वाले परिवारों के लिए ट्यूशन मुफ़्त होगा। इस बदलाव का उद्देश्य कई परिवारों के लिए विश्वविद्यालय की शिक्षा को अधिक सस्ती बनाना है।"
+        },
+        "pt": {
+          "title": "Yale oferecerá ensino gratuito a famílias com renda inferior a US$ 200.000 a partir de 2026",
+          "summary": "Yale anunciou ensino gratuito para famílias com renda inferior a US$ 200.000, a partir de 2026. A mudança busca tornar a educação universitária mais acessível para muitos lares."
+        },
+        "ja": {
+          "title": "イェール大学、2026年から年収20万ドル未満の家庭の授業料を無料に",
+          "summary": "イェール大学は、2026年から年収20万ドル未満の家庭の授業料を無料にすると発表しました。この変更は、多くの家庭にとって大学教育をより手の届くものにすることを目指しています。"
+        },
+        "es": {
+          "title": "Yale ofrecerá matrícula gratuita a las familias que ganen menos de 200 000 dólares a partir de 2026",
+          "summary": "Yale ha anunciado matrícula gratuita para las familias con ingresos inferiores a 200 000 dólares, a partir de 2026. El cambio busca que la educación universitaria sea más asequible para muchos hogares."
+        },
+        "ru": {
+          "title": "Йель предложит бесплатное обучение семьям с доходом менее 200 000 долларов начиная с 2026 года",
+          "summary": "Йельский университет объявил о бесплатном обучении для семей с доходом менее 200 000 долларов, начиная с 2026 года. Это изменение призвано сделать университетское образование доступнее для многих семей."
+        },
+        "it": {
+          "title": "Yale offrirà la retta gratuita alle famiglie con un reddito inferiore a 200.000 dollari a partire dal 2026",
+          "summary": "Yale ha annunciato la retta gratuita per le famiglie con un reddito inferiore a 200.000 dollari, a partire dal 2026. Il cambiamento mira a rendere l'istruzione universitaria più accessibile per molte famiglie."
+        },
+        "ar": {
+          "title": "جامعة ييل ستقدم تعليمًا مجانيًا للأسر التي يقل دخلها عن 200 ألف دولار اعتبارًا من 2026",
+          "summary": "أعلنت جامعة ييل عن رسوم دراسية مجانية للأسر التي يقل دخلها عن 200 ألف دولار، اعتبارًا من عام 2026. ويهدف هذا التغيير إلى جعل التعليم الجامعي في متناول عدد أكبر من الأسر."
+        },
+        "id": {
+          "title": "Yale akan menggratiskan biaya kuliah bagi keluarga berpenghasilan di bawah $200.000 mulai 2026",
+          "summary": "Yale mengumumkan biaya kuliah gratis bagi keluarga yang berpenghasilan di bawah $200.000, mulai 2026. Perubahan ini bertujuan membuat pendidikan universitas lebih terjangkau bagi banyak rumah tangga."
+        },
+        "fr": {
+          "title": "Yale offrira la scolarité gratuite aux familles gagnant moins de 200 000 dollars à partir de 2026",
+          "summary": "Yale a annoncé la gratuité des frais de scolarité pour les familles gagnant moins de 200 000 dollars, à partir de 2026. Ce changement vise à rendre les études universitaires plus abordables pour de nombreux foyers."
+        },
+        "ur": {
+          "title": "ییل 2026 سے 2 لاکھ ڈالر سے کم کمانے والے خاندانوں کو مفت تعلیم دے گی",
+          "summary": "ییل نے اعلان کیا ہے کہ 2026 سے 2 لاکھ ڈالر سے کم کمانے والے خاندانوں کے لیے ٹیوشن فیس مفت ہوگی۔ اس تبدیلی کا مقصد بہت سے گھرانوں کے لیے یونیورسٹی کی تعلیم کو زیادہ سستا بنانا ہے۔"
+        }
+      }
+    },
+    {
+      "title": "Over 120K people have spread joy through the world’s largest happiness project",
+      "summary": "More than 120K people have joined the Big JOY Project, described as the world's largest happiness project. Since 2021 it has invited people to look for joy in their day through 7-minute bursts.",
+      "source": "Good Good Good",
       "published": "2026-12-29",
-      "link": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
+      "link": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
       "translations": {
         "zh": {
-          "title": "无线眼部植入物帮助黄斑变性患者重新阅读",
-          "summary": "一种植入眼内的无线装置正在帮助黄斑变性患者重新阅读。一个编辑团队将它列为2026年值得关注的科学突破之一。"
-        },
-        "bn": {
-          "title": "চোখে বসানো বেতার ইমপ্ল্যান্ট ম্যাকুলার ডিজেনারেশনে আক্রান্তদের আবার পড়তে সাহায্য করছে",
-          "summary": "চোখে বসানো একটি বেতার ইমপ্ল্যান্ট ম্যাকুলার ডিজেনারেশনে আক্রান্ত মানুষদের আবার পড়তে সাহায্য করছে। একটি সম্পাদকীয় দল এটিকে ২০২৬ সালের উল্লেখযোগ্য বৈজ্ঞানিক সাফল্যের মধ্যে রেখেছে।"
+          "title": "超过12万人通过全球最大的幸福项目传递快乐",
+          "summary": "超过12万人参加了“Big JOY Project”，它被称为全球最大的幸福项目。自2021年以来，该项目邀请人们通过每次7分钟的小小片刻，在一天中寻找快乐。"
         },
         "de": {
-          "title": "Drahtloses Augenimplantat hilft Menschen mit Makuladegeneration, wieder zu lesen",
-          "summary": "Ein drahtloses Implantat im Auge hilft Menschen mit Makuladegeneration, wieder zu lesen. Ein Redaktionsteam zählte es zu den bemerkenswerten wissenschaftlichen Durchbrüchen des Jahres 2026."
+          "title": "Über 120.000 Menschen haben mit dem größten Glücksprojekt der Welt Freude verbreitet",
+          "summary": "Mehr als 120.000 Menschen haben beim Big JOY Project mitgemacht, das als größtes Glücksprojekt der Welt beschrieben wird. Seit 2021 lädt es Menschen dazu ein, in kurzen Momenten von jeweils 7 Minuten die Freude in ihrem Tag zu entdecken."
         },
         "hi": {
-          "title": "आँख में लगाया गया वायरलेस इम्प्लांट मैक्यूलर डिजनरेशन वाले लोगों को फिर से पढ़ने में मदद कर रहा है",
-          "summary": "आँख में लगाया गया एक वायरलेस इम्प्लांट मैक्यूलर डिजनरेशन से पीड़ित लोगों को फिर से पढ़ने में मदद कर रहा है। एक संपादकीय टीम ने इसे 2026 की उल्लेखनीय वैज्ञानिक उपलब्धियों में गिना।"
+          "title": "दुनिया की सबसे बड़ी खुशी परियोजना के ज़रिए 1,20,000 से ज़्यादा लोगों ने खुशियाँ बाँटी हैं",
+          "summary": "1,20,000 से अधिक लोग Big JOY Project से जुड़ चुके हैं, जिसे दुनिया की सबसे बड़ी खुशी परियोजना बताया जाता है। 2021 से यह लोगों को 7-7 मिनट के छोटे पलों में अपने दिन में खुशी खोजने के लिए आमंत्रित करती रही है।"
         },
         "pt": {
-          "title": "Implante ocular sem fio ajuda pessoas com degeneração macular a voltar a ler",
-          "summary": "Um implante sem fio colocado no olho está ajudando pessoas com degeneração macular a voltar a ler. Ele foi incluído entre os avanços científicos notáveis de 2026 por uma equipe editorial."
+          "title": "Mais de 120 mil pessoas espalharam alegria no maior projeto de felicidade do mundo",
+          "summary": "Mais de 120 mil pessoas já participaram do Big JOY Project, descrito como o maior projeto de felicidade do mundo. Desde 2021, ele convida as pessoas a procurar alegria no seu dia em momentos de 7 minutos."
         },
         "ja": {
-          "title": "ワイヤレスの眼内インプラントが、黄斑変性の人々の読書を助けている",
-          "summary": "目に埋め込むワイヤレスのインプラントが、黄斑変性の人々が再び文字を読めるようになる助けとなっています。ある編集チームによって、2026年の注目すべき科学的躍進の一つに選ばれました。"
+          "title": "12万人以上が、世界最大の幸せプロジェクトで喜びを広げています",
+          "summary": "世界最大の幸せプロジェクトといわれるBig JOY Projectに、12万人以上が参加しました。2021年から、7分間の短い時間で一日の中の喜びを探すよう、人々に呼びかけてきました。"
         },
         "es": {
-          "title": "Un implante ocular inalámbrico ayuda a personas con degeneración macular a volver a leer",
-          "summary": "Un implante inalámbrico colocado en el ojo está ayudando a personas con degeneración macular a volver a leer. Un equipo editorial lo incluyó entre los avances científicos destacados de 2026."
+          "title": "Más de 120 000 personas han difundido alegría con el mayor proyecto de felicidad del mundo",
+          "summary": "Más de 120 000 personas se han unido al Big JOY Project, descrito como el mayor proyecto de felicidad del mundo. Desde 2021 invita a la gente a buscar alegría en su día a día mediante ratos de 7 minutos."
         },
         "ru": {
-          "title": "Беспроводной глазной имплант помогает людям с макулярной дегенерацией снова читать",
-          "summary": "Беспроводной имплант, помещённый в глаз, помогает людям с макулярной дегенерацией снова читать. Одна из редакций включила его в число заметных научных прорывов 2026 года."
+          "title": "Более 120 000 человек подарили радость другим благодаря крупнейшему в мире проекту о счастье",
+          "summary": "Более 120 000 человек присоединились к Big JOY Project, который называют крупнейшим в мире проектом о счастье. С 2021 года он приглашает людей искать радость в своём дне с помощью семиминутных передышек."
         },
         "it": {
-          "title": "Un impianto oculare wireless aiuta le persone con degenerazione maculare a tornare a leggere",
-          "summary": "Un impianto wireless posizionato nell'occhio sta aiutando le persone con degenerazione maculare a tornare a leggere. Una redazione l'ha inserito tra le importanti scoperte scientifiche del 2026."
+          "title": "Oltre 120.000 persone hanno diffuso gioia grazie al più grande progetto di felicità del mondo",
+          "summary": "Più di 120.000 persone hanno aderito al Big JOY Project, descritto come il più grande progetto di felicità del mondo. Dal 2021 invita le persone a cercare la gioia nella propria giornata con brevi pause di 7 minuti."
         },
         "ar": {
-          "title": "غرسة لاسلكية في العين تساعد المصابين بالتنكس البقعي على القراءة من جديد",
-          "summary": "تساعد غرسة لاسلكية توضع في العين المصابين بالتنكس البقعي على القراءة مجددًا. وقد اختارها أحد الفرق التحريرية ضمن أبرز الإنجازات العلمية لعام 2026."
+          "title": "أكثر من 120 ألف شخص نشروا البهجة عبر أكبر مشروع للسعادة في العالم",
+          "summary": "انضم أكثر من 120 ألف شخص إلى مشروع Big JOY، الذي يوصف بأنه أكبر مشروع للسعادة في العالم. ومنذ عام 2021 يدعو الناس إلى البحث عن الفرح في يومهم عبر فترات قصيرة مدتها 7 دقائق."
         },
         "id": {
-          "title": "Implan mata nirkabel membantu penderita degenerasi makula membaca lagi",
-          "summary": "Implan nirkabel yang dipasang di mata membantu penderita degenerasi makula membaca lagi. Implan ini dinobatkan sebagai salah satu terobosan sains penting tahun 2026 oleh sebuah tim editorial."
+          "title": "Lebih dari 120 Ribu Orang Telah Menebar Kegembiraan Lewat Proyek Kebahagiaan Terbesar di Dunia",
+          "summary": "Lebih dari 120 ribu orang telah bergabung dalam Big JOY Project, yang disebut sebagai proyek kebahagiaan terbesar di dunia. Sejak 2021, proyek ini mengajak orang mencari kegembiraan dalam keseharian lewat sesi singkat selama 7 menit."
         },
         "fr": {
-          "title": "Un implant oculaire sans fil aide des personnes atteintes de DMLA à relire",
-          "summary": "Un implant sans fil placé dans l'œil aide des personnes atteintes de dégénérescence maculaire à lire de nouveau. Une équipe éditoriale l'a classé parmi les avancées scientifiques notables de 2026."
+          "title": "Plus de 120 000 personnes ont répandu la joie grâce au plus grand projet de bonheur au monde",
+          "summary": "Plus de 120 000 personnes ont rejoint le Big JOY Project, présenté comme le plus grand projet de bonheur au monde. Depuis 2021, il invite chacun à chercher la joie dans sa journée par petites bouffées de 7 minutes."
         },
         "ur": {
-          "title": "آنکھ میں لگایا گیا وائرلیس امپلانٹ میکیولر ڈیجنریشن کے مریضوں کو دوبارہ پڑھنے میں مدد دے رہا ہے",
-          "summary": "آنکھ میں لگایا گیا ایک وائرلیس امپلانٹ میکیولر ڈیجنریشن کے مریضوں کو دوبارہ پڑھنے میں مدد دے رہا ہے۔ ایک ادارتی ٹیم نے اسے 2026 کی قابلِ ذکر سائنسی کامیابیوں میں شامل کیا۔"
+          "title": "120 ہزار سے زیادہ لوگوں نے دنیا کے سب سے بڑے خوشی کے منصوبے کے ذریعے خوشیاں پھیلائیں",
+          "summary": "120 ہزار سے زیادہ لوگ بگ جوائے پروجیکٹ میں شامل ہو چکے ہیں، جسے دنیا کا سب سے بڑا خوشی کا منصوبہ کہا جاتا ہے۔ 2021 سے یہ لوگوں کو 7 منٹ کے مختصر لمحات میں اپنے دن کے اندر خوشی تلاش کرنے کی دعوت دے رہا ہے۔"
+        },
+        "bn": {
+          "title": "বিশ্বের সবচেয়ে বড় সুখের প্রকল্পের মাধ্যমে ১২০ হাজারেরও বেশি মানুষ আনন্দ ছড়িয়ে দিয়েছেন",
+          "summary": "বিশ্বের সবচেয়ে বড় সুখের প্রকল্প হিসেবে বর্ণিত বিগ জয় প্রজেক্টে যোগ দিয়েছেন ১২০ হাজারেরও বেশি মানুষ। ২০২১ সাল থেকে এটি মানুষকে ৭ মিনিটের ছোট ছোট অবসরে নিজের দিনের মধ্যে আনন্দ খুঁজে নিতে আমন্ত্রণ জানিয়ে আসছে।"
         }
       }
     },
     {
-      "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
-      "summary": "A survey covering two years found that 83.8 million Americans gave time through an organization in 2025. Researchers say it was the strongest year for formal volunteering ever recorded, with nearly 1 in 3 people taking part.",
-      "source": "Good News Network",
-      "published": "2026-12-28",
-      "link": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
-      "translations": {
-        "zh": {
-          "title": "两年期研究显示，美国志愿服务参与率升至有记录以来最高",
-          "summary": "一项涵盖两年的调查发现，2025年有8380万美国人通过组织奉献了时间。研究人员表示，这是有记录以来正式志愿服务最活跃的一年，参与者接近三分之一。"
-        },
-        "de": {
-          "title": "Ehrenamt in den USA erreicht laut Zwei-Jahres-Studie höchste jemals erfasste Quote",
-          "summary": "Eine Umfrage über zwei Jahre ergab, dass 2025 in den USA 83,8 Millionen Menschen über eine Organisation ihre Zeit verschenkt haben. Forschende sagen, es sei das stärkste Jahr für organisiertes Ehrenamt seit Beginn der Aufzeichnungen gewesen, fast jeder Dritte habe sich beteiligt."
-        },
-        "hi": {
-          "title": "दो साल के अध्ययन के अनुसार अमेरिका में स्वयंसेवा रिकॉर्ड स्तर पर पहुँची",
-          "summary": "दो वर्षों को कवर करने वाले एक सर्वेक्षण में पाया गया कि 2025 में 8.38 करोड़ अमेरिकियों ने किसी संगठन के माध्यम से अपना समय दिया। शोधकर्ताओं के अनुसार औपचारिक स्वयंसेवा के लिए यह अब तक का सबसे मज़बूत वर्ष था, जिसमें लगभग हर 3 में से 1 व्यक्ति शामिल हुआ।"
-        },
-        "pt": {
-          "title": "Voluntariado nos EUA atinge a maior taxa já registrada, segundo estudo de dois anos",
-          "summary": "Uma pesquisa que abrangeu dois anos constatou que 83,8 milhões de americanos dedicaram tempo a uma organização em 2025. Os pesquisadores afirmam que foi o melhor ano já registrado para o voluntariado formal, com quase 1 em cada 3 pessoas participando."
-        },
-        "ja": {
-          "title": "2年間の調査で、アメリカのボランティア参加率が過去最高に",
-          "summary": "2年間にわたる調査で、2025年に団体を通じて時間を提供したアメリカ人は8380万人にのぼることがわかりました。研究者は、組織的なボランティアとしては記録上最も活発な年で、ほぼ3人に1人が参加したと述べています。"
-        },
-        "es": {
-          "title": "El voluntariado en Estados Unidos alcanza su mayor tasa registrada, según un estudio de dos años",
-          "summary": "Una encuesta de dos años reveló que 83,8 millones de estadounidenses dedicaron tiempo a través de una organización en 2025. Los investigadores afirman que fue el mejor año de voluntariado formal jamás registrado, con casi 1 de cada 3 personas participando."
-        },
-        "ru": {
-          "title": "Волонтёрство в Америке достигло рекордного уровня, показало двухлетнее исследование",
-          "summary": "Опрос, охвативший два года, показал, что в 2025 году 83,8 миллиона американцев уделяли время волонтёрству через организации. Исследователи говорят, что это был самый активный год организованного волонтёрства за всю историю наблюдений: участие приняли почти каждый третий."
-        },
-        "it": {
-          "title": "Il volontariato in America raggiunge il tasso più alto mai registrato, secondo uno studio biennale",
-          "summary": "Un'indagine su due anni ha rilevato che nel 2025 83,8 milioni di americani hanno donato tempo tramite un'organizzazione. I ricercatori affermano che è stato l'anno più forte mai registrato per il volontariato formale, con quasi 1 persona su 3 coinvolta."
-        },
-        "ar": {
-          "title": "العمل التطوعي في أمريكا يبلغ أعلى معدل مسجّل وفق دراسة امتدت عامين",
-          "summary": "وجد استطلاع شمل عامين أن 83.8 مليون أمريكي قدّموا وقتهم عبر منظمة في عام 2025. ويقول الباحثون إنه كان أقوى عام للتطوع المنظم يُسجَّل على الإطلاق، إذ شارك فيه نحو شخص واحد من كل ثلاثة."
-        },
-        "id": {
-          "title": "Kegiatan Relawan di Amerika Capai Tingkat Tertinggi yang Pernah Tercatat, Menurut Studi Dua Tahun",
-          "summary": "Survei selama dua tahun menemukan bahwa 83,8 juta warga Amerika menyumbangkan waktu melalui sebuah organisasi pada 2025. Para peneliti menyebut itu tahun terkuat bagi kegiatan relawan formal yang pernah tercatat, dengan hampir 1 dari 3 orang ikut serta."
-        },
-        "fr": {
-          "title": "Le bénévolat aux États-Unis atteint son plus haut niveau jamais enregistré, selon une étude sur deux ans",
-          "summary": "Une enquête portant sur deux ans a révélé que 83,8 millions d'Américains ont donné de leur temps au sein d'une organisation en 2025. Selon les chercheurs, c'est la meilleure année jamais enregistrée pour le bénévolat formel, avec près d'une personne sur trois."
-        },
-        "bn": {
-          "title": "দুই বছরের গবেষণা বলছে, আমেরিকায় স্বেচ্ছাসেবা এ পর্যন্ত রেকর্ড করা সর্বোচ্চ হারে পৌঁছেছে",
-          "summary": "দুই বছর জুড়ে চালানো একটি জরিপে দেখা গেছে, ২০২৫ সালে ৮৩.৮ মিলিয়ন আমেরিকান কোনো সংগঠনের মাধ্যমে নিজেদের সময় দিয়েছেন। গবেষকরা বলছেন, প্রাতিষ্ঠানিক স্বেচ্ছাসেবার ক্ষেত্রে এটি এ পর্যন্ত রেকর্ড করা সবচেয়ে শক্তিশালী বছর, যেখানে প্রতি ৩ জনে প্রায় ১ জন অংশ নিয়েছেন।"
-        },
-        "ur": {
-          "title": "دو سالہ مطالعے کے مطابق امریکہ میں رضاکارانہ خدمات ریکارڈ بلند ترین شرح پر پہنچ گئیں",
-          "summary": "دو سال پر محیط ایک سروے سے معلوم ہوا کہ 2025 میں 83.8 ملین امریکیوں نے کسی تنظیم کے ذریعے اپنا وقت دیا۔ محققین کے مطابق یہ باقاعدہ رضاکارانہ خدمات کے لحاظ سے اب تک ریکارڈ کیا گیا سب سے مضبوط سال تھا، جس میں ہر 3 میں سے تقریباً 1 شخص نے حصہ لیا۔"
-        }
-      }
-    },
-    {
-      "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
-      "summary": "Ed Cerni, aged 99, has become the oldest graduate in the history of the University of Central Florida. He reached this goal after decades, showing that dreams can be pursued at any age.",
-      "source": "Good News Network",
-      "published": "2026-12-28",
-      "link": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
-      "translations": {
-        "zh": {
-          "title": "99岁的二战海军老兵成为中佛罗里达大学年龄最大的毕业生",
-          "summary": "99岁的埃德·切尔尼成为中佛罗里达大学历史上年龄最大的毕业生。他经过数十年才实现这个目标，证明梦想在任何年龄都可以追求。"
-        },
-        "bn": {
-          "title": "৯৯ বছর বয়সী দ্বিতীয় বিশ্বযুদ্ধের নৌ-বাহিনীর প্রবীণ সেন্ট্রাল ফ্লোরিডা বিশ্ববিদ্যালয়ের সবচেয়ে বয়স্ক গ্র্যাজুয়েট",
-          "summary": "৯৯ বছর বয়সী এড চের্নি সেন্ট্রাল ফ্লোরিডা বিশ্ববিদ্যালয়ের ইতিহাসে সবচেয়ে বয়স্ক গ্র্যাজুয়েট হয়েছেন। কয়েক দশক পরে তিনি এই লক্ষ্যে পৌঁছেছেন, যা দেখায় যে যেকোনো বয়সেই স্বপ্নের পেছনে ছোটা যায়।"
-        },
-        "de": {
-          "title": "99-jähriger Marineveteran des Zweiten Weltkriegs ist ältester Absolvent der UCF",
-          "summary": "Ed Cerni ist mit 99 Jahren der älteste Absolvent in der Geschichte der University of Central Florida geworden. Er erreichte dieses Ziel nach Jahrzehnten und zeigt, dass man Träume in jedem Alter verfolgen kann."
-        },
-        "hi": {
-          "title": "द्वितीय विश्व युद्ध के 99 वर्षीय नौसेना अनुभवी यूसीएफ़ के सबसे उम्रदराज़ स्नातक बने",
-          "summary": "99 वर्षीय एड सर्नी सेंट्रल फ़्लोरिडा विश्वविद्यालय के इतिहास के सबसे उम्रदराज़ स्नातक बन गए हैं। दशकों बाद उन्होंने यह लक्ष्य हासिल किया, जो दिखाता है कि सपनों का पीछा किसी भी उम्र में किया जा सकता है।"
-        },
-        "pt": {
-          "title": "Veterano da Marinha da Segunda Guerra, aos 99 anos, é o formando mais velho da UCF",
-          "summary": "Ed Cerni, de 99 anos, tornou-se o formando mais velho da história da Universidade da Flórida Central. Ele alcançou essa meta depois de décadas, mostrando que é possível perseguir sonhos em qualquer idade."
-        },
-        "ja": {
-          "title": "第二次世界大戦の海軍退役軍人、99歳でセントラルフロリダ大学の最高齢卒業生に",
-          "summary": "99歳のエド・サーニさんが、セントラルフロリダ大学の歴史上で最高齢の卒業生となりました。数十年を経てこの目標を達成し、夢はどんな年齢でも追いかけられることを示しています。"
-        },
-        "es": {
-          "title": "Un veterano de la Marina de 99 años de la Segunda Guerra Mundial es el graduado más anciano de la UCF",
-          "summary": "Ed Cerni, de 99 años, se ha convertido en el graduado de más edad en la historia de la Universidad de Florida Central. Alcanzó esta meta después de décadas, demostrando que se pueden perseguir los sueños a cualquier edad."
-        },
-        "ru": {
-          "title": "99-летний ветеран ВМС времён Второй мировой стал самым пожилым выпускником Университета Центральной Флориды",
-          "summary": "Эду Серни, которому 99 лет, стал самым пожилым выпускником за всю историю Университета Центральной Флориды. Он достиг этой цели спустя десятилетия, показав, что за мечтой можно идти в любом возрасте."
-        },
-        "it": {
-          "title": "Veterano della Marina della Seconda guerra mondiale, a 99 anni è il laureato più anziano della UCF",
-          "summary": "Ed Cerni, 99 anni, è diventato il laureato più anziano nella storia dell'Università della Florida Centrale. Ha raggiunto questo traguardo dopo decenni, dimostrando che si possono inseguire i sogni a qualsiasi età."
-        },
-        "ar": {
-          "title": "محارب قديم في البحرية من الحرب العالمية الثانية عمره 99 عامًا يصبح أكبر خريجي جامعة سنترال فلوريدا سنًا",
-          "summary": "أصبح إد سيرني، البالغ 99 عامًا، أكبر خريج في تاريخ جامعة سنترال فلوريدا. وقد حقق هدفه بعد عقود، ليُظهر أن بالإمكان السعي وراء الأحلام في أي عمر."
-        },
-        "id": {
-          "title": "Veteran Angkatan Laut Perang Dunia II Berusia 99 Tahun Jadi Lulusan Tertua UCF",
-          "summary": "Ed Cerni, 99 tahun, menjadi lulusan tertua dalam sejarah Universitas Central Florida. Ia mencapai tujuan itu setelah puluhan tahun, membuktikan bahwa mimpi dapat dikejar di usia berapa pun."
-        },
-        "fr": {
-          "title": "Un vétéran de la marine de la Seconde Guerre mondiale, âgé de 99 ans, devient le plus vieux diplômé de l'UCF",
-          "summary": "Ed Cerni, 99 ans, est devenu le plus vieux diplômé de l'histoire de l'Université de Floride centrale. Il a atteint cet objectif après des décennies, montrant que l'on peut poursuivre ses rêves à tout âge."
-        },
-        "ur": {
-          "title": "دوسری جنگِ عظیم کے 99 سالہ بحریہ کے سابق فوجی یو سی ایف کے سب سے معمر گریجویٹ بن گئے",
-          "summary": "99 سالہ ایڈ سرنی یونیورسٹی آف سنٹرل فلوریڈا کی تاریخ کے سب سے معمر گریجویٹ بن گئے ہیں۔ انہوں نے کئی دہائیوں بعد یہ مقصد حاصل کیا، جو دکھاتا ہے کہ خوابوں کا پیچھا کسی بھی عمر میں کیا جا سکتا ہے۔"
-        }
-      }
-    },
-    {
-      "title": "Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees",
-      "summary": "A study in Rwanda and Tanzania has come up with a fairer method of counting trees. The two countries look quite different from above, yet both hope to grow their tree cover.",
-      "source": "Mongabay",
-      "published": "2026-12-29",
-      "link": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
-      "translations": {
-        "zh": {
-          "title": "卢旺达和坦桑尼亚的一项研究提出了更公平的树木计数方法",
-          "summary": "卢旺达和坦桑尼亚的一项研究提出了一种更公平的树木计数方法。从空中看，这两个国家差别很大，但都希望增加自己的树木覆盖率。"
-        },
-        "bn": {
-          "title": "রুয়ান্ডা ও তানজানিয়ায় গবেষণায় গাছ গণনার আরও ন্যায্য পদ্ধতি",
-          "summary": "রুয়ান্ডা ও তানজানিয়ায় একটি গবেষণায় গাছ গণনার আরও ন্যায্য একটি পদ্ধতি তৈরি হয়েছে। ওপর থেকে দেখলে দুটি দেশ বেশ আলাদা দেখায়, তবু দুটিই তাদের বৃক্ষাচ্ছাদন বাড়াতে চায়।"
-        },
-        "de": {
-          "title": "Studie in Ruanda und Tansania entwickelt eine „gerechtere“ Methode, Bäume zu zählen",
-          "summary": "Eine Studie in Ruanda und Tansania hat eine fairere Methode zum Zählen von Bäumen entwickelt. Die beiden Länder sehen von oben recht unterschiedlich aus, doch beide möchten ihren Baumbestand vergrößern."
-        },
-        "hi": {
-          "title": "रवांडा और तंज़ानिया में हुआ अध्ययन पेड़ गिनने का एक \"अधिक न्यायसंगत\" तरीका विकसित करता है",
-          "summary": "रवांडा और तंज़ानिया में हुए एक अध्ययन ने पेड़ों की गिनती का एक अधिक निष्पक्ष तरीका खोजा है। दोनों देश ऊपर से देखने पर काफ़ी अलग दिखते हैं, फिर भी दोनों अपना वृक्षावरण बढ़ाना चाहते हैं।"
-        },
-        "pt": {
-          "title": "Estudo em Ruanda e na Tanzânia desenvolve uma forma \"mais equitativa\" de contar árvores",
-          "summary": "Um estudo em Ruanda e na Tanzânia criou um método mais justo de contar árvores. Os dois países parecem bem diferentes vistos de cima, mas ambos esperam ampliar sua cobertura de árvores."
-        },
-        "ja": {
-          "title": "ルワンダとタンザニアの研究が、木を数える「より公平な」方法を開発",
-          "summary": "ルワンダとタンザニアでの研究が、木を数えるためのより公平な方法を考え出しました。2つの国は上空から見るとかなり違って見えますが、どちらも樹木の被覆を増やしたいと考えています。"
-        },
-        "es": {
-          "title": "Un estudio en Ruanda y Tanzania desarrolla una forma «más equitativa» de contar árboles",
-          "summary": "Un estudio en Ruanda y Tanzania ha ideado un método más justo para contar árboles. Los dos países se ven muy distintos desde arriba, pero ambos esperan aumentar su cobertura arbórea."
-        },
-        "ru": {
-          "title": "Исследование в Руанде и Танзании предложило «более справедливый» способ подсчёта деревьев",
-          "summary": "Исследование в Руанде и Танзании предложило более справедливый метод подсчёта деревьев. Сверху две страны выглядят совсем по-разному, но обе надеются увеличить площадь лесного покрова."
-        },
-        "it": {
-          "title": "Uno studio in Ruanda e Tanzania sviluppa un modo «più equo» di contare gli alberi",
-          "summary": "Uno studio in Ruanda e Tanzania ha messo a punto un metodo più giusto per contare gli alberi. I due paesi sembrano molto diversi visti dall'alto, ma entrambi sperano di far crescere la propria copertura arborea."
-        },
-        "ar": {
-          "title": "دراسة في رواندا وتنزانيا تطوّر طريقة «أكثر إنصافًا» لإحصاء الأشجار",
-          "summary": "توصلت دراسة في رواندا وتنزانيا إلى طريقة أكثر عدلًا لإحصاء الأشجار. يبدو البلدان مختلفين تمامًا من الأعلى، لكن كليهما يأمل في زيادة غطائه الشجري."
-        },
-        "id": {
-          "title": "Studi di Rwanda dan Tanzania kembangkan cara penghitungan pohon yang \"lebih adil\"",
-          "summary": "Sebuah studi di Rwanda dan Tanzania menemukan metode penghitungan pohon yang lebih adil. Kedua negara itu tampak sangat berbeda dari atas, tetapi keduanya sama-sama berharap menambah tutupan pohonnya."
-        },
-        "fr": {
-          "title": "Une étude au Rwanda et en Tanzanie met au point une façon « plus équitable » de compter les arbres",
-          "summary": "Une étude menée au Rwanda et en Tanzanie a imaginé une méthode plus juste pour compter les arbres. Les deux pays paraissent très différents vus d'en haut, mais tous deux espèrent accroître leur couvert arboré."
-        },
-        "ur": {
-          "title": "روانڈا اور تنزانیہ کی ایک تحقیق نے درختوں کی گنتی کا ایک \"زیادہ منصفانہ\" طریقہ تیار کر لیا",
-          "summary": "روانڈا اور تنزانیہ میں ہونے والی ایک تحقیق نے درختوں کی گنتی کا ایک زیادہ منصفانہ طریقہ تلاش کیا ہے۔ دونوں ملک اوپر سے دیکھنے میں بالکل مختلف لگتے ہیں، لیکن دونوں اپنے درختوں کا رقبہ بڑھانے کی امید رکھتے ہیں۔"
-        }
-      }
-    },
-    {
-      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
-      "summary": "In a cave in Southwest China, scientists have found the first known Denisovan forearm bone, plus four other fossils. Its features combine Neanderthal-like and modern human traits, offering new hints about how these ancient people lived.",
+      "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+      "summary": "Researchers examined rocks that Apollo astronauts brought home from the Moon. Their findings indicate that meteorites rich in water, landing across four billion years, cannot explain most of our planet's oceans, which gives new hints about how Earth became habitable.",
       "source": "ScienceDaily",
-      "published": "2026-12-28",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "published": "2026-12-29",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
       "translations": {
         "zh": {
-          "title": "14万年前的罕见骨骼揭示神秘人类近亲的新秘密",
-          "summary": "科学家在中国西南的一处洞穴中发现了已知的第一块丹尼索瓦人前臂骨，以及另外四件化石。它兼具类似尼安德特人和现代人的特征，为了解这些古人的生活方式提供了新线索。"
+          "title": "数十年前的阿波罗月球岩石正在改写地球海洋的故事",
+          "summary": "研究人员检验了阿波罗宇航员从月球带回的岩石。研究结果表明，在40亿年间降落的富含水的陨石，无法解释地球上大部分的海洋，这为地球如何变得宜居提供了新的线索。"
         },
         "bn": {
-          "title": "১,৪০,০০০ বছরের পুরোনো দুর্লভ হাড় রহস্যময় মানব-আত্মীয় সম্পর্কে নতুন তথ্য দিচ্ছে",
-          "summary": "দক্ষিণ-পশ্চিম চীনের একটি গুহায় বিজ্ঞানীরা প্রথম পরিচিত ডেনিসোভান প্রকোষ্ঠাস্থি এবং আরও চারটি জীবাশ্ম খুঁজে পেয়েছেন। এর বৈশিষ্ট্যে নিয়ান্ডারথালের মতো ও আধুনিক মানুষের মতো দুই ধরনের লক্ষণই আছে, যা এই প্রাচীন মানুষেরা কীভাবে জীবন কাটাত সে বিষয়ে নতুন ইঙ্গিত দেয়।"
+          "title": "কয়েক দশক পুরোনো অ্যাপোলো চাঁদের পাথর পৃথিবীর মহাসাগরের গল্প নতুন করে লিখছে",
+          "summary": "গবেষকরা অ্যাপোলো নভোচারীদের চাঁদ থেকে আনা পাথর পরীক্ষা করেছেন। তাঁদের পর্যবেক্ষণ বলছে, চারশো কোটি বছর ধরে পড়া পানিসমৃদ্ধ উল্কাপিণ্ড আমাদের গ্রহের বেশিরভাগ মহাসাগরের ব্যাখ্যা দিতে পারে না, যা পৃথিবী কীভাবে বাসযোগ্য হয়ে উঠল সে বিষয়ে নতুন ইঙ্গিত দিচ্ছে।"
         },
         "de": {
-          "title": "Seltener 140.000 Jahre alter Knochen enthüllt neue Geheimnisse eines rätselhaften Verwandten des Menschen",
-          "summary": "In einer Höhle in Südwestchina haben Forschende den ersten bekannten Unterarmknochen eines Denisova-Menschen entdeckt, dazu vier weitere Fossilien. Seine Merkmale vereinen neandertalerähnliche und moderne menschliche Züge und geben neue Hinweise darauf, wie diese frühen Menschen lebten."
+          "title": "Jahrzehntealtes Mondgestein der Apollo-Missionen schreibt die Geschichte der Ozeane der Erde neu",
+          "summary": "Forschende untersuchten Gesteine, die Apollo-Astronauten vom Mond mit nach Hause gebracht hatten. Ihre Ergebnisse deuten darauf hin, dass wasserreiche Meteoriten, die über vier Milliarden Jahre hinweg einschlugen, die meisten Ozeane unseres Planeten nicht erklären können, was neue Hinweise darauf gibt, wie die Erde bewohnbar wurde."
         },
         "hi": {
-          "title": "14 万साल पुरानी दुर्लभ हड्डी रहस्यमय मानव रिश्तेदार के नए राज़ खोलती है",
-          "summary": "दक्षिण-पश्चिम चीन की एक गुफा में वैज्ञानिकों को पहली ज्ञात डेनिसोवन अग्रबाहु की हड्डी और चार अन्य जीवाश्म मिले हैं। इसकी विशेषताएँ नियंडरथल जैसी और आधुनिक मानव जैसी दोनों हैं, जो इन प्राचीन लोगों के जीवन के बारे में नए संकेत देती हैं।"
+          "title": "दशकों पुराने अपोलो चंद्र-चट्टानों के नमूने पृथ्वी के महासागरों की कहानी बदल रहे हैं",
+          "summary": "शोधकर्ताओं ने उन चट्टानों की जाँच की, जिन्हें अपोलो अंतरिक्ष यात्री चंद्रमा से लाए थे। उनके निष्कर्ष बताते हैं कि चार अरब वर्षों में गिरे पानी से भरपूर उल्कापिंड हमारे ग्रह के अधिकांश महासागरों की व्याख्या नहीं कर सकते, जिससे यह नए संकेत मिलते हैं कि पृथ्वी रहने योग्य कैसे बनी।"
         },
         "pt": {
-          "title": "Osso raro de 140 mil anos revela novos segredos de um misterioso parente humano",
-          "summary": "Em uma caverna no sudoeste da China, cientistas encontraram o primeiro osso de antebraço denisovano conhecido, além de outros quatro fósseis. Suas características combinam traços semelhantes aos dos neandertais e dos humanos modernos, oferecendo novas pistas sobre como viviam esses povos antigos."
+          "title": "Rochas lunares da Apollo, com décadas de idade, estão reescrevendo a história dos oceanos da Terra",
+          "summary": "Pesquisadores examinaram rochas que os astronautas da Apollo trouxeram da Lua. As descobertas indicam que meteoritos ricos em água, que caíram ao longo de quatro bilhões de anos, não explicam a maior parte dos oceanos do nosso planeta, o que traz novas pistas sobre como a Terra se tornou habitável."
         },
         "ja": {
-          "title": "14万年前の希少な骨が、謎に包まれた人類の近縁種の新たな秘密を明らかに",
-          "summary": "中国南西部の洞窟で、科学者たちが初めて確認されたデニソワ人の前腕の骨と、ほかの4点の化石を発見しました。その特徴はネアンデルタール人に似た点と現生人類に似た点を併せ持ち、この古代の人々の暮らしについて新たな手がかりを与えてくれます。"
+          "title": "数十年前のアポロの月の岩石が、地球の海の物語を書き換えています",
+          "summary": "研究者たちは、アポロの宇宙飛行士が月から持ち帰った岩石を調べました。その結果、40億年にわたって降り注いだ水を多く含む隕石では、地球の海の大部分を説明できないことが示され、地球が住める星になった経緯に新たな手がかりが得られました。"
         },
         "es": {
-          "title": "Un raro hueso de 140 000 años revela nuevos secretos de un misterioso pariente humano",
-          "summary": "En una cueva del suroeste de China, los científicos han encontrado el primer hueso de antebrazo de denisovano conocido, además de otros cuatro fósiles. Sus rasgos combinan características similares a las de los neandertales y de los humanos modernos, y ofrecen nuevas pistas sobre cómo vivían estas personas antiguas."
+          "title": "Rocas lunares del Apolo, de hace décadas, reescriben la historia de los océanos de la Tierra",
+          "summary": "Unos investigadores examinaron rocas que los astronautas del Apolo trajeron de la Luna. Sus hallazgos indican que los meteoritos ricos en agua, que cayeron a lo largo de cuatro mil millones de años, no pueden explicar la mayor parte de los océanos de nuestro planeta, lo que da nuevas pistas sobre cómo la Tierra se volvió habitable."
         },
         "ru": {
-          "title": "Редкая кость возрастом 140 000 лет раскрывает новые тайны загадочного родственника человека",
-          "summary": "В пещере на юго-западе Китая учёные нашли первую известную кость предплечья денисовца, а также ещё четыре окаменелости. Её особенности сочетают черты, похожие на неандертальские, и черты современного человека, что даёт новые подсказки о том, как жили эти древние люди."
+          "title": "Лунные породы «Аполлонов», добытые десятилетия назад, переписывают историю океанов Земли",
+          "summary": "Исследователи изучили породы, которые астронавты «Аполлонов» привезли с Луны. Их выводы говорят о том, что богатые водой метеориты, падавшие на протяжении четырёх миллиардов лет, не могут объяснить происхождение большей части океанов нашей планеты, и это даёт новые подсказки о том, как Земля стала пригодной для жизни."
         },
         "it": {
-          "title": "Un raro osso di 140.000 anni rivela nuovi segreti di un misterioso parente dell'uomo",
-          "summary": "In una grotta nel sud-ovest della Cina gli scienziati hanno trovato il primo osso dell'avambraccio di Denisoviano mai noto, insieme ad altri quattro fossili. Le sue caratteristiche uniscono tratti simili a quelli dei Neanderthal e dell'uomo moderno, offrendo nuovi indizi su come vivevano queste antiche popolazioni."
+          "title": "Rocce lunari dell'Apollo, raccolte decenni fa, riscrivono la storia degli oceani della Terra",
+          "summary": "I ricercatori hanno esaminato le rocce che gli astronauti dell'Apollo hanno portato a casa dalla Luna. Le loro scoperte indicano che i meteoriti ricchi d'acqua, caduti nell'arco di quattro miliardi di anni, non bastano a spiegare la maggior parte degli oceani del nostro pianeta, il che offre nuovi indizi su come la Terra sia diventata abitabile."
         },
         "ar": {
-          "title": "عظمة نادرة عمرها 140 ألف عام تكشف أسرارًا جديدة عن قريب غامض للإنسان",
-          "summary": "في كهف بجنوب غرب الصين، عثر علماء على أول عظمة ساعد معروفة للدينيسوفان، إضافة إلى أربعة أحافير أخرى. تجمع ملامحها بين سمات تشبه إنسان نياندرتال وسمات الإنسان الحديث، مما يقدم إشارات جديدة عن كيفية عيش هؤلاء القدماء."
+          "title": "صخور القمر القديمة من برنامج أبولو تعيد كتابة قصة محيطات الأرض",
+          "summary": "فحص باحثون صخورًا أحضرها رواد أبولو من القمر. وتشير نتائجهم إلى أن النيازك الغنية بالماء، التي سقطت على مدى أربعة مليارات سنة، لا يمكنها تفسير معظم محيطات كوكبنا، مما يقدم تلميحات جديدة حول كيف أصبحت الأرض صالحة للحياة."
         },
         "id": {
-          "title": "Tulang Langka Berusia 140.000 Tahun Ungkap Rahasia Baru Kerabat Manusia yang Misterius",
-          "summary": "Di sebuah gua di Tiongkok barat daya, para ilmuwan menemukan tulang lengan bawah Denisovan pertama yang diketahui, bersama empat fosil lain. Cirinya memadukan sifat mirip Neanderthal dan manusia modern, sehingga memberi petunjuk baru tentang cara hidup orang-orang purba ini."
+          "title": "Batuan Bulan Apollo Berusia Puluhan Tahun Menulis Ulang Kisah Samudra Bumi",
+          "summary": "Para peneliti memeriksa batuan yang dibawa pulang astronaut Apollo dari Bulan. Temuan mereka menunjukkan bahwa meteorit kaya air yang jatuh selama empat miliar tahun tidak dapat menjelaskan sebagian besar samudra di planet kita, sehingga memberi petunjuk baru tentang bagaimana Bumi menjadi layak huni."
         },
         "fr": {
-          "title": "Un os rare vieux de 140 000 ans révèle de nouveaux secrets d'un mystérieux parent de l'humain",
-          "summary": "Dans une grotte du sud-ouest de la Chine, des scientifiques ont découvert le premier os d'avant-bras de Denisovien connu, ainsi que quatre autres fossiles. Ses caractéristiques mêlent des traits proches de ceux de Néandertal et de l'humain moderne, ce qui donne de nouveaux indices sur la vie de ces anciens peuples."
+          "title": "Des roches lunaires d'Apollo vieilles de plusieurs décennies réécrivent l'histoire des océans de la Terre",
+          "summary": "Des chercheurs ont examiné des roches que les astronautes d'Apollo ont rapportées de la Lune. Leurs résultats indiquent que des météorites riches en eau, tombées sur quatre milliards d'années, ne peuvent pas expliquer la plupart des océans de notre planète, ce qui donne de nouvelles pistes sur la manière dont la Terre est devenue habitable."
         },
         "ur": {
-          "title": "140,000 سال پرانی نایاب ہڈی نے انسان کے ایک پراسرار رشتہ دار کے نئے راز کھول دیے",
-          "summary": "جنوب مغربی چین کے ایک غار میں سائنس دانوں کو ڈینیسووا انسان کی اب تک کی پہلی معلوم کلائی اور کہنی کے درمیان کی ہڈی اور چار دیگر رکاز ملے ہیں۔ اس کی خصوصیات نینڈرتھال جیسی اور جدید انسان جیسی صفات کا امتزاج ہیں، جو ان قدیم لوگوں کے طرزِ زندگی کے بارے میں نئے اشارے دیتی ہیں۔"
+          "title": "دہائیوں پرانے اپولو کے چاند کے پتھر زمین کے سمندروں کی کہانی نئے سرے سے لکھ رہے ہیں",
+          "summary": "محققین نے ان پتھروں کا جائزہ لیا جو اپولو کے خلا باز چاند سے گھر لائے تھے۔ ان کے نتائج بتاتے ہیں کہ چار ارب سال کے دوران گرنے والے پانی سے بھرپور شہابیے ہماری زمین کے بیشتر سمندروں کی وضاحت نہیں کر سکتے، جس سے یہ نئے اشارے ملتے ہیں کہ زمین رہنے کے قابل کیسے بنی۔"
+        }
+      }
+    },
+    {
+      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+      "summary": "Footage of Myanmar's 2025 earthquake has given scientists the first visual proof that fault lines can slip along curved paths. This backs a long-held geological idea and may help improve models of earthquake behavior.",
+      "source": "ScienceDaily",
+      "published": "2026-12-29",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "translations": {
+        "zh": {
+          "title": "大地不只是裂开，还发生了弯曲，而且被镜头拍了下来",
+          "summary": "缅甸2025年地震的影像资料，为科学家提供了首个视觉证据，证明断层可以沿弯曲的路径滑动。这支持了一个长期存在的地质学观点，并可能有助于改进地震行为的模型。"
+        },
+        "bn": {
+          "title": "পৃথিবী শুধু ফাটেনি, বেঁকেও গেছে, আর তা ক্যামেরায় ধরা পড়েছে",
+          "summary": "২০২৫ সালের মিয়ানমার ভূমিকম্পের ভিডিও বিজ্ঞানীদের হাতে প্রথম চাক্ষুষ প্রমাণ তুলে দিয়েছে যে চ্যুতিরেখা বাঁকা পথে সরে যেতে পারে। এটি ভূতত্ত্বের একটি দীর্ঘদিনের ধারণাকে সমর্থন করে এবং ভূমিকম্পের আচরণের মডেল উন্নত করতে সাহায্য করতে পারে।"
+        },
+        "de": {
+          "title": "Die Erde ist nicht nur gerissen, sie hat sich gekrümmt – und die Kamera war dabei",
+          "summary": "Aufnahmen des Erdbebens in Myanmar im Jahr 2025 haben Forschenden den ersten visuellen Beweis geliefert, dass Verwerfungen entlang gekrümmter Bahnen gleiten können. Das stützt eine lang gehegte geologische Annahme und könnte helfen, Modelle des Erdbebenverhaltens zu verbessern."
+        },
+        "hi": {
+          "title": "पृथ्वी सिर्फ़ टूटी नहीं, मुड़ी भी, और यह कैमरे में कैद हो गया",
+          "summary": "म्यांमार के 2025 के भूकंप की फ़ुटेज ने वैज्ञानिकों को पहला दृश्य प्रमाण दिया है कि भ्रंश रेखाएँ घुमावदार रास्तों पर खिसक सकती हैं। यह भूविज्ञान के एक पुराने विचार का समर्थन करता है और भूकंप के व्यवहार के मॉडल बेहतर बनाने में मदद कर सकता है।"
+        },
+        "pt": {
+          "title": "A Terra não apenas rachou, ela fez uma curva. E foi flagrada em vídeo",
+          "summary": "Imagens do terremoto de 2025 em Mianmar deram aos cientistas a primeira prova visual de que as falhas geológicas podem deslizar por trajetos curvos. Isso apoia uma antiga ideia da geologia e pode ajudar a aprimorar os modelos do comportamento dos terremotos."
+        },
+        "ja": {
+          "title": "大地はただ割れたのではなく、曲がっていました。その瞬間がカメラに捉えられました",
+          "summary": "2025年のミャンマー地震の映像は、断層が曲がった経路に沿ってずれ動くことがあるという初めての視覚的証拠を科学者にもたらしました。これは地質学で長く唱えられてきた考えを裏づけ、地震の挙動のモデルを改良する助けになるかもしれません。"
+        },
+        "es": {
+          "title": "La Tierra no solo se agrietó, se curvó. Y quedó grabado en cámara",
+          "summary": "Las imágenes del terremoto de Myanmar de 2025 han dado a los científicos la primera prueba visual de que las fallas pueden deslizarse por trayectorias curvas. Esto respalda una antigua idea geológica y podría ayudar a mejorar los modelos del comportamiento de los terremotos."
+        },
+        "ru": {
+          "title": "Земля не просто треснула, она изогнулась. И это попало на камеру",
+          "summary": "Съёмка землетрясения 2025 года в Мьянме дала учёным первое наглядное доказательство того, что разломы могут смещаться по изогнутым траекториям. Это подтверждает давнюю геологическую идею и может помочь улучшить модели поведения землетрясений."
+        },
+        "it": {
+          "title": "La Terra non si è solo spaccata, si è curvata. E una telecamera l'ha ripreso",
+          "summary": "Le immagini del terremoto del 2025 in Myanmar hanno dato agli scienziati la prima prova visiva che le faglie possono scivolare lungo percorsi curvi. Ciò conferma un'idea geologica di lunga data e può aiutare a migliorare i modelli del comportamento dei terremoti."
+        },
+        "ar": {
+          "title": "الأرض لم تتشقق فحسب، بل انحنت. وقد التقطتها الكاميرا",
+          "summary": "قدّمت مقاطع مصورة لزلزال ميانمار عام 2025 للعلماء أول دليل مرئي على أن خطوط الصدع يمكن أن تنزلق على مسارات منحنية. ويدعم هذا فكرة جيولوجية قديمة، وقد يساعد على تحسين نماذج سلوك الزلازل."
+        },
+        "id": {
+          "title": "Bumi Tidak Hanya Retak, Tetapi Melengkung. Dan Hal Itu Terekam Kamera",
+          "summary": "Rekaman gempa bumi Myanmar tahun 2025 memberi para ilmuwan bukti visual pertama bahwa garis patahan dapat bergeser di sepanjang jalur melengkung. Temuan ini mendukung gagasan geologi yang sudah lama dipegang dan dapat membantu menyempurnakan model perilaku gempa."
+        },
+        "fr": {
+          "title": "La Terre ne s'est pas seulement fissurée, elle s'est courbée, et la caméra l'a saisi",
+          "summary": "Des images du séisme de 2025 au Myanmar ont donné aux scientifiques la première preuve visuelle que les failles peuvent glisser le long de trajectoires courbes. Cela confirme une idée géologique ancienne et pourrait aider à améliorer les modèles du comportement des séismes."
+        },
+        "ur": {
+          "title": "زمین صرف پھٹی نہیں، مڑی بھی، اور یہ کیمرے میں قید ہو گیا",
+          "summary": "میانمار میں 2025 کے زلزلے کی فوٹیج نے سائنس دانوں کو پہلا بصری ثبوت دیا ہے کہ فالٹ لائنیں خمدار راستوں پر کھسک سکتی ہیں۔ یہ ایک پرانے ارضیاتی نظریے کی تائید کرتا ہے اور زلزلوں کے رویے کے ماڈل بہتر بنانے میں مدد دے سکتا ہے۔"
+        }
+      }
+    },
+    {
+      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+      "summary": "A new method for identifying fossil species has shown that fossils once grouped as one Velociraptor species actually represent four distinct species. It suggests dinosaur variety may have been underestimated, with more species possibly waiting to be recognised.",
+      "source": "ScienceDaily",
+      "published": "2026-12-29",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "translations": {
+        "zh": {
+          "title": "伶盗龙在众目睽睽之下藏着三个新的恐龙物种",
+          "summary": "一种鉴定化石物种的新方法显示，过去被归为同一种伶盗龙的化石，实际上代表四个不同的物种。这表明恐龙的多样性可能一直被低估，还可能有更多物种等待人们去认识。"
+        },
+        "bn": {
+          "title": "ভেলোসিরাপ্টর সবার চোখের সামনেই তিনটি নতুন ডাইনোসর প্রজাতি লুকিয়ে রেখেছিল",
+          "summary": "জীবাশ্মের প্রজাতি শনাক্ত করার একটি নতুন পদ্ধতি দেখিয়েছে, একসময় একই ভেলোসিরাপ্টর প্রজাতি হিসেবে ভাবা জীবাশ্মগুলো আসলে চারটি আলাদা প্রজাতির। এতে মনে হয় ডাইনোসরের বৈচিত্র্যকে হয়তো কম করে দেখা হয়েছিল, আর আরও প্রজাতি হয়তো স্বীকৃতির অপেক্ষায় আছে।"
+        },
+        "de": {
+          "title": "Velociraptor versteckte drei neue Dinosaurierarten direkt vor aller Augen",
+          "summary": "Eine neue Methode zur Bestimmung fossiler Arten hat gezeigt, dass Fossilien, die einst einer einzigen Velociraptor-Art zugeordnet wurden, in Wirklichkeit vier verschiedene Arten darstellen. Das deutet darauf hin, dass die Vielfalt der Dinosaurier möglicherweise unterschätzt wurde und vielleicht noch weitere Arten darauf warten, erkannt zu werden."
+        },
+        "hi": {
+          "title": "वेलोसिरैप्टर अपने भीतर डायनासोर की तीन नई प्रजातियाँ सबकी नज़रों के सामने छिपाए हुए था",
+          "summary": "जीवाश्म प्रजातियों की पहचान की एक नई विधि से पता चला है कि जिन जीवाश्मों को कभी वेलोसिरैप्टर की एक प्रजाति माना जाता था, वे वास्तव में चार अलग प्रजातियों के हैं। इससे संकेत मिलता है कि डायनासोरों की विविधता को शायद कम आँका गया था, और संभव है कि और प्रजातियाँ पहचाने जाने की प्रतीक्षा में हों।"
+        },
+        "pt": {
+          "title": "O Velociraptor escondia três novas espécies de dinossauros à vista de todos",
+          "summary": "Um novo método de identificação de espécies fósseis mostrou que fósseis antes agrupados como uma só espécie de Velociraptor representam, na verdade, quatro espécies distintas. Isso sugere que a variedade de dinossauros pode ter sido subestimada, e que mais espécies talvez esperem para ser reconhecidas."
+        },
+        "ja": {
+          "title": "ヴェロキラプトルは、新たな恐竜3種を堂々と隠していました",
+          "summary": "化石の種を見分ける新しい方法により、かつてヴェロキラプトルの1種としてまとめられていた化石が、実は4つの別々の種だったことがわかりました。恐竜の多様性はこれまで過小評価されていた可能性があり、まだ認められていない種がほかにもあるかもしれません。"
+        },
+        "es": {
+          "title": "El Velociraptor ocultaba tres nuevas especies de dinosaurio a plena vista",
+          "summary": "Un nuevo método para identificar especies fósiles ha mostrado que unos fósiles antes agrupados como una sola especie de Velociraptor representan en realidad cuatro especies distintas. Sugiere que la variedad de dinosaurios pudo haberse subestimado y que quizá haya más especies por reconocer."
+        },
+        "ru": {
+          "title": "Велоцираптор скрывал на виду три новых вида динозавров",
+          "summary": "Новый метод определения ископаемых видов показал, что окаменелости, которые раньше относили к одному виду велоцираптора, на самом деле представляют четыре разных вида. Это говорит о том, что разнообразие динозавров, возможно, недооценивали и что ещё больше видов, вероятно, ждут признания."
+        },
+        "it": {
+          "title": "Il Velociraptor nascondeva tre nuove specie di dinosauro in bella vista",
+          "summary": "Un nuovo metodo per identificare le specie fossili ha mostrato che dei fossili un tempo raggruppati come una sola specie di Velociraptor rappresentano in realtà quattro specie distinte. Suggerisce che la varietà dei dinosauri possa essere stata sottovalutata e che forse ci siano altre specie in attesa di essere riconosciute."
+        },
+        "ar": {
+          "title": "الفيلوسيرابتور كان يخفي ثلاثة أنواع جديدة من الديناصورات على مرأى من الجميع",
+          "summary": "أظهرت طريقة جديدة لتحديد أنواع الحفريات أن حفريات كانت تُصنّف يومًا نوعًا واحدًا من الفيلوسيرابتور تمثل في الواقع أربعة أنواع متمايزة. وهذا يشير إلى أن تنوع الديناصورات ربما كان مقدَّرًا بأقل من حقيقته، وقد تكون هناك أنواع أخرى تنتظر من يتعرف عليها."
+        },
+        "id": {
+          "title": "Velociraptor Menyembunyikan Tiga Spesies Dinosaurus Baru di Depan Mata",
+          "summary": "Metode baru untuk mengidentifikasi spesies fosil menunjukkan bahwa fosil yang dulu dikelompokkan sebagai satu spesies Velociraptor sebenarnya mewakili empat spesies yang berbeda. Hal ini menunjukkan keragaman dinosaurus mungkin selama ini diremehkan, dan masih ada kemungkinan spesies lain yang menunggu untuk dikenali."
+        },
+        "fr": {
+          "title": "Le vélociraptor cachait trois nouvelles espèces de dinosaures à la vue de tous",
+          "summary": "Une nouvelle méthode d'identification des espèces fossiles a montré que des fossiles autrefois regroupés en une seule espèce de vélociraptor représentent en réalité quatre espèces distinctes. Cela suggère que la diversité des dinosaures a pu être sous-estimée, et que d'autres espèces attendent peut-être d'être reconnues."
+        },
+        "ur": {
+          "title": "ویلوسیراپٹر کے پردے میں ڈائنوسار کی تین نئی اقسام سب کی نظروں کے سامنے چھپی تھیں",
+          "summary": "فاسلز کی اقسام پہچاننے کے ایک نئے طریقے سے پتا چلا ہے کہ جو فاسلز کبھی ویلوسیراپٹر کی ایک قسم سمجھے جاتے تھے، وہ دراصل چار الگ اقسام کی نمائندگی کرتے ہیں۔ اس سے اندازہ ہوتا ہے کہ ڈائنوسار کی تنوع کو شاید کم سمجھا گیا تھا، اور مزید اقسام کی پہچان ہونا باقی ہو سکتی ہے۔"
         }
       }
     }
