@@ -1,493 +1,371 @@
 {
   "version": 2,
-  "date": "2026-12-30",
-  "picked_at": "2026-12-30T03:46:10Z",
+  "date": "2026-12-31",
+  "picked_at": "2026-12-31T03:55:00Z",
   "stories": [
     {
-      "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
-      "summary": "A portable, affordable incubator called IncuNest has helped thousands of premature babies survive, including in India and Senegal. It was designed around the cost, energy and portability barriers that keep many hospitals in poorer countries from owning one, and it now reaches 37 countries.",
+      "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+      "summary": "Forest loss in Brazil's Amazon and Cerrado has fallen to the lowest point since records started. Between July of 2025 and 2026 the Amazon Basin lost 1,288 square miles of forest, which is 42% less than the year before.",
       "source": "Good News Network",
-      "published": "2026-12-29",
-      "link": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
-      "translations": {
-        "zh": {
-          "title": "新型低成本保温箱已在37个国家挽救数千名新生儿",
-          "summary": "一款名为IncuNest的便携、实惠的保温箱，已帮助数千名早产儿存活下来，其中包括印度和塞内加尔的婴儿。它的设计针对成本、能耗和便携性这几道障碍，而这些障碍正是让许多贫困国家的医院难以拥有保温箱的原因，如今它已覆盖37个国家。"
-        },
-        "bn": {
-          "title": "নতুন কম খরচের ইনকিউবেটর ৩৭টি দেশে হাজারো নবজাতকের প্রাণ বাঁচিয়েছে",
-          "summary": "ইনকুনেস্ট (IncuNest) নামের একটি বহনযোগ্য ও সাশ্রয়ী ইনকিউবেটর ভারত ও সেনেগালসহ বিভিন্ন জায়গায় হাজার হাজার অকালজাত শিশুকে বেঁচে থাকতে সাহায্য করেছে। খরচ, বিদ্যুৎ ও বহনযোগ্যতার যে বাধার কারণে দরিদ্র দেশের অনেক হাসপাতাল ইনকিউবেটর কিনতে পারে না, সেগুলো মাথায় রেখেই এটি তৈরি, আর এখন এটি ৩৭টি দেশে পৌঁছেছে।"
-        },
-        "de": {
-          "title": "Neue, günstige Inkubatoren haben in 37 Ländern Tausenden Neugeborenen das Leben gerettet",
-          "summary": "Ein tragbarer, erschwinglicher Inkubator namens IncuNest hat Tausenden Frühgeborenen beim Überleben geholfen, unter anderem in Indien und im Senegal. Er wurde passend zu den Hürden bei Kosten, Energieverbrauch und Transportierbarkeit entwickelt, die viele Krankenhäuser in ärmeren Ländern daran hindern, einen Inkubator zu besitzen, und erreicht inzwischen 37 Länder."
-        },
-        "hi": {
-          "title": "कम लागत वाले नए इन्क्यूबेटरों ने 37 देशों में हज़ारों नवजात शिशुओं की जान बचाई है",
-          "summary": "IncuNest नाम के एक पोर्टेबल और किफ़ायती इन्क्यूबेटर ने भारत और सेनेगल सहित कई जगहों पर हज़ारों समय से पहले जन्मे बच्चों को जीवित रहने में मदद की है। इसे लागत, ऊर्जा और लाने-ले जाने की उन बाधाओं को ध्यान में रखकर बनाया गया है, जिनके कारण गरीब देशों के कई अस्पताल इन्हें नहीं खरीद पाते, और अब यह 37 देशों तक पहुँच चुका है।"
-        },
-        "pt": {
-          "title": "Novas incubadoras de baixo custo salvaram milhares de recém-nascidos em 37 países",
-          "summary": "Uma incubadora portátil e acessível chamada IncuNest ajudou milhares de bebês prematuros a sobreviver, inclusive na Índia e no Senegal. Ela foi pensada para vencer as barreiras de custo, energia e portabilidade que impedem muitos hospitais de países mais pobres de ter uma, e hoje chega a 37 países."
-        },
-        "ja": {
-          "title": "低コストの新しい保育器が37か国で数千人の新生児を救っています",
-          "summary": "持ち運びできて手ごろな価格の保育器「IncuNest」は、インドやセネガルなどで、数千人の早産の赤ちゃんが生き延びるのを助けてきました。費用、エネルギー、持ち運びやすさという、貧しい国の多くの病院が保育器を持てない壁を考えて設計され、いまでは37か国に届いています。"
-        },
-        "es": {
-          "title": "Nuevas incubadoras de bajo costo han salvado a miles de recién nacidos en 37 países",
-          "summary": "Una incubadora portátil y asequible llamada IncuNest ha ayudado a sobrevivir a miles de bebés prematuros, entre otros lugares en la India y Senegal. Fue diseñada teniendo en cuenta las barreras de costo, energía y portabilidad que impiden a muchos hospitales de países más pobres tener una, y ahora llega a 37 países."
-        },
-        "ru": {
-          "title": "Новые недорогие инкубаторы спасли тысячи новорождённых в 37 странах",
-          "summary": "Портативный доступный инкубатор IncuNest помог выжить тысячам недоношенных детей, в том числе в Индии и Сенегале. Его разработали с учётом стоимости, энергопотребления и мобильности — именно эти препятствия мешают многим больницам в более бедных странах иметь такой аппарат, а теперь он используется в 37 странах."
-        },
-        "it": {
-          "title": "Nuove incubatrici a basso costo hanno salvato migliaia di neonati in 37 paesi",
-          "summary": "Un'incubatrice portatile e accessibile chiamata IncuNest ha aiutato migliaia di bambini prematuri a sopravvivere, anche in India e in Senegal. È stata progettata tenendo conto delle barriere di costo, energia e portabilità che impediscono a molti ospedali dei paesi più poveri di averne una, e oggi raggiunge 37 paesi."
-        },
-        "ar": {
-          "title": "حضّانات جديدة منخفضة التكلفة أنقذت آلاف المواليد في 37 دولة",
-          "summary": "ساعدت حضّانة محمولة وبأسعار معقولة تُسمى IncuNest آلاف الأطفال الخدّج على البقاء على قيد الحياة، ومنهم أطفال في الهند والسنغال. وقد صُمّمت لتتغلب على عوائق التكلفة والطاقة وسهولة النقل التي تمنع كثيرًا من المستشفيات في الدول الأفقر من اقتنائها، وهي تصل الآن إلى 37 دولة."
-        },
-        "id": {
-          "title": "Inkubator Baru Berbiaya Rendah Telah Menyelamatkan Ribuan Bayi Baru Lahir di 37 Negara",
-          "summary": "Inkubator portabel dan terjangkau bernama IncuNest telah membantu ribuan bayi prematur bertahan hidup, termasuk di India dan Senegal. Alat ini dirancang dengan mempertimbangkan kendala biaya, energi, dan portabilitas yang membuat banyak rumah sakit di negara-negara miskin tidak mampu memilikinya, dan kini menjangkau 37 negara."
-        },
-        "fr": {
-          "title": "De nouvelles couveuses à bas coût ont sauvé des milliers de nouveau-nés dans 37 pays",
-          "summary": "Une couveuse portable et abordable, appelée IncuNest, a aidé des milliers de bébés prématurés à survivre, notamment en Inde et au Sénégal. Elle a été conçue pour surmonter les obstacles de coût, d'énergie et de portabilité qui empêchent de nombreux hôpitaux des pays plus pauvres d'en posséder une, et elle est aujourd'hui présente dans 37 pays."
-        },
-        "ur": {
-          "title": "کم قیمت نئے انکیوبیٹرز نے 37 ممالک میں ہزاروں نوزائیدہ بچوں کی جان بچائی",
-          "summary": "انکیو نیسٹ نامی ایک قابلِ حمل اور سستے انکیوبیٹر نے بھارت اور سینیگال سمیت کئی جگہوں پر ہزاروں قبل از وقت پیدا ہونے والے بچوں کو زندہ رہنے میں مدد دی ہے۔ اسے قیمت، توانائی اور آسانی سے لے جانے کی ان رکاوٹوں کو مدنظر رکھ کر بنایا گیا جن کی وجہ سے غریب ممالک کے کئی ہسپتال انکیوبیٹر نہیں رکھ پاتے، اور اب یہ 37 ممالک تک پہنچ چکا ہے۔"
-        }
-      }
-    },
-    {
-      "title": "Playing Reef Sounds to Attract Fish Larvae Draws 4 to 14 Times More Young Fish in Hawaii Field Test",
-      "summary": "Scientists in Hawaii tried broadcasting recorded reef noise underwater, and far more baby fish swam to the artificial reef structures, between four and 14 times as many. A team led by Scripps counted the larvae using autonomous cameras that left the fish undisturbed.",
-      "source": "Happy Eco News",
-      "published": "2026-12-29",
-      "link": "https://happyeconews.com/playing-reef-sounds-to-attract-fish-larvae/",
-      "translations": {
-        "zh": {
-          "title": "播放珊瑚礁声音吸引鱼苗，夏威夷实地测试中幼鱼数量增至4到14倍",
-          "summary": "夏威夷的科学家尝试在水下播放录制的珊瑚礁声音，结果游向人工礁结构的幼鱼多了许多，数量是原来的4到14倍。由斯克里普斯研究所牵头的团队使用自主相机清点鱼苗，不会打扰这些鱼。"
-        },
-        "bn": {
-          "title": "প্রবালপ্রাচীরের শব্দ বাজিয়ে মাছের লার্ভা আকর্ষণ: হাওয়াইয়ের মাঠ পরীক্ষায় ৪ থেকে ১৪ গুণ বেশি ছোট মাছ",
-          "summary": "হাওয়াইয়ের বিজ্ঞানীরা পানির নিচে রেকর্ড করা প্রবালপ্রাচীরের শব্দ বাজিয়ে দেখেছেন, এতে কৃত্রিম প্রাচীর কাঠামোর দিকে অনেক বেশি ছোট মাছ ছুটে এসেছে, চার থেকে ১৪ গুণ পর্যন্ত। স্ক্রিপসের নেতৃত্বাধীন একটি দল স্বয়ংক্রিয় ক্যামেরা দিয়ে লার্ভা গুনেছে, যা মাছেদের বিরক্ত করেনি।"
-        },
-        "de": {
-          "title": "Riffgeräusche locken Fischlarven an: Bis zu 14-mal mehr junge Fische bei Feldversuch auf Hawaii",
-          "summary": "Forschende auf Hawaii spielten aufgenommene Riffgeräusche unter Wasser ab, und viel mehr junge Fische schwammen zu den künstlichen Riffstrukturen, nämlich vier- bis 14-mal so viele. Ein Team unter Leitung des Scripps-Instituts zählte die Larven mit autonomen Kameras, die die Fische nicht störten."
-        },
-        "hi": {
-          "title": "हवाई के फ़ील्ड परीक्षण में चट्टानी रीफ़ की आवाज़ें बजाने से मछलियों के लार्वा 4 से 14 गुना ज़्यादा आकर्षित हुए",
-          "summary": "हवाई में वैज्ञानिकों ने पानी के नीचे रीफ़ की रिकॉर्ड की गई आवाज़ें बजाकर देखा, और कहीं ज़्यादा नन्ही मछलियाँ कृत्रिम रीफ़ ढाँचों की ओर आईं, चार से 14 गुना तक। स्क्रिप्स के नेतृत्व वाली एक टीम ने स्वचालित कैमरों से लार्वा गिने, जिनसे मछलियों को कोई परेशानी नहीं हुई।"
-        },
-        "pt": {
-          "title": "Tocar sons de recife para atrair larvas de peixes trouxe de 4 a 14 vezes mais peixes jovens em teste de campo no Havaí",
-          "summary": "Cientistas no Havaí tentaram transmitir ruídos gravados de recife debaixo d'água, e muito mais filhotes de peixes nadaram até as estruturas de recife artificial, entre quatro e 14 vezes mais. Uma equipe liderada pela Scripps contou as larvas com câmeras autônomas que não perturbaram os peixes."
-        },
-        "ja": {
-          "title": "サンゴ礁の音を流して魚の幼生を呼び寄せると、ハワイの野外試験で幼魚が4〜14倍に",
-          "summary": "ハワイの科学者たちが録音したサンゴ礁の音を水中で流したところ、人工のサンゴ礁構造物にはるかに多くの稚魚が泳いで来ました。その数は4倍から14倍でした。スクリップス研究所が率いるチームは、魚を驚かせない自律型カメラで幼生を数えました。"
-        },
-        "es": {
-          "title": "Reproducir sonidos de arrecife para atraer larvas de peces atrae de 4 a 14 veces más peces jóvenes en una prueba de campo en Hawái",
-          "summary": "Científicos en Hawái probaron a emitir bajo el agua ruido grabado de un arrecife, y muchos más peces pequeños nadaron hacia las estructuras de arrecife artificial, entre cuatro y 14 veces más. Un equipo dirigido por Scripps contó las larvas con cámaras autónomas que no molestaron a los peces."
-        },
-        "ru": {
-          "title": "Звуки рифа привлекли в 4–14 раз больше молоди рыб во время полевого эксперимента на Гавайях",
-          "summary": "Учёные на Гавайях попробовали транслировать под водой записанный шум рифа, и к искусственным рифовым конструкциям приплыло гораздо больше мальков — в четыре–14 раз больше. Группа под руководством Института Скриппса подсчитала личинок с помощью автономных камер, которые не беспокоили рыб."
-        },
-        "it": {
-          "title": "Riprodurre i suoni della barriera corallina attira da 4 a 14 volte più pesci giovani in un test sul campo alle Hawaii",
-          "summary": "Alle Hawaii gli scienziati hanno provato a trasmettere sott'acqua il rumore registrato di una barriera corallina, e molti più pesciolini sono nuotati verso le strutture di barriera artificiali, da quattro a 14 volte di più. Un gruppo guidato dallo Scripps ha contato le larve con telecamere autonome che non disturbavano i pesci."
-        },
-        "ar": {
-          "title": "بثّ أصوات الشعاب المرجانية لجذب يرقات الأسماك يزيد أعداد صغار الأسماك من 4 إلى 14 ضعفًا في تجربة ميدانية في هاواي",
-          "summary": "جرّب علماء في هاواي بثّ أصوات مسجلة للشعاب المرجانية تحت الماء، فسبحت أعداد أكبر بكثير من صغار الأسماك نحو هياكل الشعاب الاصطناعية، تراوحت بين أربعة أضعاف و14 ضعفًا. وقام فريق بقيادة معهد سكريبس بإحصاء اليرقات باستخدام كاميرات ذاتية التشغيل لم تزعج الأسماك."
-        },
-        "id": {
-          "title": "Memutar Suara Terumbu Karang untuk Menarik Larva Ikan Mendatangkan 4 hingga 14 Kali Lebih Banyak Ikan Muda dalam Uji Lapangan di Hawaii",
-          "summary": "Para ilmuwan di Hawaii mencoba memutar rekaman suara terumbu karang di bawah air, dan jauh lebih banyak ikan kecil yang berenang ke struktur terumbu buatan, yaitu empat hingga 14 kali lipat. Tim yang dipimpin Scripps menghitung larva dengan kamera otonom yang tidak mengganggu ikan."
-        },
-        "fr": {
-          "title": "Diffuser des sons de récif pour attirer les larves de poissons : de 4 à 14 fois plus de jeunes poissons lors d'un essai à Hawaï",
-          "summary": "Des scientifiques d'Hawaï ont essayé de diffuser sous l'eau des bruits de récif enregistrés, et beaucoup plus de bébés poissons ont nagé vers les structures de récif artificiel, entre quatre et 14 fois plus. Une équipe dirigée par la Scripps a compté les larves à l'aide de caméras autonomes qui ne dérangeaient pas les poissons."
-        },
-        "ur": {
-          "title": "مرجانی چٹانوں کی آوازیں چلانے سے ہوائی کے تجربے میں مچھلیوں کے لاروا چار سے 14 گنا زیادہ تعداد میں آئے",
-          "summary": "ہوائی کے سائنس دانوں نے پانی کے اندر مرجانی چٹان کی ریکارڈ شدہ آوازیں چلائیں، تو کہیں زیادہ ننھی مچھلیاں مصنوعی چٹانی ڈھانچوں کی طرف آئیں، یعنی چار سے 14 گنا تک۔ اسکرپس کی قیادت میں ایک ٹیم نے خودکار کیمروں سے لاروا گنے جو مچھلیوں کو بالکل تنگ نہیں کرتے تھے۔"
-        }
-      }
-    },
-    {
-      "title": "Free Online Courses for Conservation Professionals Train Thousands Across Africa and Elsewhere",
-      "summary": "MOOC Conservation offers free online courses that are training thousands of conservation professionals across Africa and elsewhere. The certified lessons cover running protected areas, monitoring and ranger skills.",
-      "source": "Happy Eco News",
-      "published": "2026-12-29",
-      "link": "https://happyeconews.com/free-online-courses-for-conservation-professionals/",
-      "translations": {
-        "zh": {
-          "title": "面向自然保护专业人士的免费在线课程已在非洲及其他地区培训数千人",
-          "summary": "MOOC Conservation提供免费在线课程，正在为非洲及其他地区的数千名自然保护专业人士提供培训。这些带有认证的课程涵盖保护区管理、监测和护林员技能。"
-        },
-        "bn": {
-          "title": "সংরক্ষণ পেশাজীবীদের জন্য বিনামূল্যের অনলাইন কোর্স আফ্রিকা ও অন্যত্র হাজারো মানুষকে প্রশিক্ষণ দিচ্ছে",
-          "summary": "MOOC Conservation বিনামূল্যে অনলাইন কোর্স দিচ্ছে, যা আফ্রিকা ও অন্যান্য অঞ্চলের হাজার হাজার সংরক্ষণ পেশাজীবীকে প্রশিক্ষণ দিচ্ছে। সনদযুক্ত এই পাঠগুলোতে সংরক্ষিত এলাকা পরিচালনা, পর্যবেক্ষণ এবং রেঞ্জারের দক্ষতা নিয়ে আলোচনা করা হয়।"
-        },
-        "de": {
-          "title": "Kostenlose Online-Kurse für Naturschutzfachleute bilden Tausende in Afrika und anderswo aus",
-          "summary": "MOOC Conservation bietet kostenlose Online-Kurse an, die Tausende Naturschutzfachleute in Afrika und anderswo ausbilden. Die zertifizierten Lektionen behandeln die Leitung von Schutzgebieten, Monitoring und die Fähigkeiten von Rangern."
-        },
-        "hi": {
-          "title": "संरक्षण पेशेवरों के लिए मुफ़्त ऑनलाइन पाठ्यक्रम अफ़्रीका और अन्य जगहों पर हज़ारों को प्रशिक्षित कर रहे हैं",
-          "summary": "MOOC Conservation मुफ़्त ऑनलाइन पाठ्यक्रम देता है, जो अफ़्रीका और अन्य जगहों पर हज़ारों संरक्षण पेशेवरों को प्रशिक्षित कर रहे हैं। प्रमाणित पाठों में संरक्षित क्षेत्रों का संचालन, निगरानी और रेंजर कौशल शामिल हैं।"
-        },
-        "pt": {
-          "title": "Cursos online gratuitos para profissionais da conservação formam milhares na África e em outros lugares",
-          "summary": "O MOOC Conservation oferece cursos online gratuitos que estão formando milhares de profissionais da conservação na África e em outros lugares. As aulas certificadas abordam a gestão de áreas protegidas, o monitoramento e as habilidades de guarda-florestal."
-        },
-        "ja": {
-          "title": "自然保護の専門家向け無料オンライン講座が、アフリカなどで数千人を育成",
-          "summary": "MOOC Conservationは無料のオンライン講座を提供しており、アフリカなどで数千人の自然保護の専門家を育てています。修了証が出る講座では、保護区の運営、モニタリング、レンジャーの技能を学べます。"
-        },
-        "es": {
-          "title": "Cursos en línea gratuitos para profesionales de la conservación forman a miles de personas en África y otros lugares",
-          "summary": "MOOC Conservation ofrece cursos gratuitos en línea que están formando a miles de profesionales de la conservación en África y otros lugares. Las lecciones certificadas abarcan la gestión de áreas protegidas, el monitoreo y las habilidades de los guardaparques."
-        },
-        "ru": {
-          "title": "Бесплатные онлайн-курсы для специалистов по охране природы обучают тысячи людей в Африке и других регионах",
-          "summary": "MOOC Conservation предлагает бесплатные онлайн-курсы, на которых учатся тысячи специалистов по охране природы в Африке и других регионах. Сертифицированные уроки охватывают управление охраняемыми территориями, мониторинг и навыки работы рейнджеров."
-        },
-        "it": {
-          "title": "Corsi online gratuiti per professionisti della conservazione formano migliaia di persone in Africa e altrove",
-          "summary": "MOOC Conservation offre corsi online gratuiti che stanno formando migliaia di professionisti della conservazione in Africa e altrove. Le lezioni certificate riguardano la gestione delle aree protette, il monitoraggio e le competenze dei ranger."
-        },
-        "ar": {
-          "title": "دورات مجانية عبر الإنترنت للعاملين في مجال الحفاظ على البيئة تدرّب الآلاف في أفريقيا وخارجها",
-          "summary": "تقدم MOOC Conservation دورات مجانية عبر الإنترنت تدرّب آلاف العاملين في مجال الحفاظ على البيئة في أفريقيا وغيرها. وتغطي الدروس المعتمدة إدارة المناطق المحمية والمراقبة ومهارات حرّاس المحميات."
-        },
-        "id": {
-          "title": "Kursus Daring Gratis bagi Para Profesional Konservasi Melatih Ribuan Orang di Afrika dan Tempat Lain",
-          "summary": "MOOC Conservation menawarkan kursus daring gratis yang melatih ribuan profesional konservasi di Afrika dan tempat lain. Pelajaran bersertifikat ini mencakup pengelolaan kawasan lindung, pemantauan, dan keterampilan penjaga hutan."
-        },
-        "fr": {
-          "title": "Des cours en ligne gratuits pour les professionnels de la conservation forment des milliers de personnes en Afrique et ailleurs",
-          "summary": "MOOC Conservation propose des cours en ligne gratuits qui forment des milliers de professionnels de la conservation en Afrique et ailleurs. Ces leçons certifiées portent sur la gestion des aires protégées, le suivi et les compétences de garde."
-        },
-        "ur": {
-          "title": "تحفظِ ماحول کے ماہرین کے لیے مفت آن لائن کورسز افریقہ اور دیگر جگہوں پر ہزاروں افراد کو تربیت دے رہے ہیں",
-          "summary": "موک کنزرویشن مفت آن لائن کورسز پیش کرتا ہے جو افریقہ اور دیگر جگہوں پر تحفظِ ماحول کے ہزاروں ماہرین کو تربیت دے رہے ہیں۔ سند یافتہ اسباق میں محفوظ علاقوں کا انتظام، نگرانی اور رینجر کی مہارتیں شامل ہیں۔"
-        }
-      }
-    },
-    {
-      "title": "Yale will offer free tuition to families earning under $200,000 starting in 2026",
-      "summary": "Yale has announced free tuition for families who earn under $200,000, starting in 2026. The change is aimed at making a university education more affordable for many households.",
-      "source": "The Optimist Daily",
       "published": "2026-12-30",
-      "link": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+      "link": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
       "translations": {
         "zh": {
-          "title": "耶鲁大学将从2026年起为年收入低于20万美元的家庭免除学费",
-          "summary": "耶鲁大学宣布，从2026年起，年收入低于20万美元的家庭将免交学费。这一变化旨在让更多家庭能够负担得起大学教育。"
+          "title": "2026年巴西两大关键生态系统的森林砍伐降至有记录以来最低水平",
+          "summary": "巴西亚马孙和塞拉多的森林流失已降至有记录以来的最低点。从2025年7月到2026年7月，亚马孙盆地损失了1,288平方英里森林，比前一年减少了42%。"
         },
         "bn": {
-          "title": "২০২৬ সাল থেকে ইয়েল ২,০০,০০০ ডলারের কম আয়ের পরিবারগুলোকে বিনা বেতনে পড়ার সুযোগ দেবে",
-          "summary": "ইয়েল ঘোষণা করেছে, ২০২৬ সাল থেকে যেসব পরিবারের আয় ২,০০,০০০ ডলারের কম, তাদের জন্য টিউশন ফি লাগবে না। এই পরিবর্তনের লক্ষ্য হলো অনেক পরিবারের জন্য বিশ্ববিদ্যালয়ের শিক্ষাকে আরও সাশ্রয়ী করা।"
+          "title": "২০২৬ সালে ব্রাজিলের দুটি গুরুত্বপূর্ণ বাস্তুতন্ত্রে বন উজাড় রেকর্ডের সর্বনিম্ন পর্যায়ে নেমেছে",
+          "summary": "ব্রাজিলের আমাজন ও সেরাদোতে বনক্ষয় রেকর্ড শুরুর পর থেকে সবচেয়ে কম হয়েছে। ২০২৫ সালের জুলাই থেকে ২০২৬ সালের মধ্যে আমাজন অববাহিকা ১,২৮৮ বর্গমাইল বন হারিয়েছে, যা আগের বছরের তুলনায় ৪২ শতাংশ কম।"
         },
         "de": {
-          "title": "Yale erhebt ab 2026 keine Studiengebühren mehr von Familien mit einem Einkommen unter 200.000 Dollar",
-          "summary": "Yale hat angekündigt, ab 2026 für Familien mit einem Einkommen unter 200.000 Dollar keine Studiengebühren mehr zu verlangen. Die Änderung soll ein Universitätsstudium für viele Haushalte erschwinglicher machen."
+          "title": "Abholzung in zwei wichtigen Ökosystemen Brasiliens sinkt 2026 auf den niedrigsten Stand seit Beginn der Aufzeichnungen",
+          "summary": "Der Waldverlust im brasilianischen Amazonasgebiet und im Cerrado ist auf den niedrigsten Wert seit Beginn der Aufzeichnungen gefallen. Zwischen Juli 2025 und 2026 verlor das Amazonasbecken 1.288 Quadratmeilen Wald, das sind 42 % weniger als im Jahr davor."
         },
         "hi": {
-          "title": "येल 2026 से $200,000 से कम कमाने वाले परिवारों को मुफ़्त ट्यूशन देगा",
-          "summary": "येल ने घोषणा की है कि 2026 से $200,000 से कम कमाने वाले परिवारों के लिए ट्यूशन मुफ़्त होगा। इस बदलाव का उद्देश्य कई परिवारों के लिए विश्वविद्यालय की शिक्षा को अधिक सस्ती बनाना है।"
+          "title": "2026 में ब्राज़ील के दो अहम पारिस्थितिक तंत्रों में वनों की कटाई रिकॉर्ड के सबसे निचले स्तर पर",
+          "summary": "ब्राज़ील के अमेज़न और सेराडो में वन हानि रिकॉर्ड शुरू होने के बाद से सबसे निचले स्तर पर आ गई है। जुलाई 2025 से 2026 के बीच अमेज़न बेसिन में 1,288 वर्ग मील जंगल कम हुआ, जो पिछले वर्ष से 42% कम है।"
         },
         "pt": {
-          "title": "Yale oferecerá ensino gratuito a famílias com renda inferior a US$ 200.000 a partir de 2026",
-          "summary": "Yale anunciou ensino gratuito para famílias com renda inferior a US$ 200.000, a partir de 2026. A mudança busca tornar a educação universitária mais acessível para muitos lares."
+          "title": "Desmatamento em dois dos ecossistemas essenciais do Brasil cai ao menor nível já registrado em 2026",
+          "summary": "A perda de floresta na Amazônia e no Cerrado do Brasil caiu ao ponto mais baixo desde o início dos registros. Entre julho de 2025 e 2026, a Bacia Amazônica perdeu 1.288 milhas quadradas de floresta, o que representa 42% a menos do que no ano anterior."
         },
         "ja": {
-          "title": "イェール大学、2026年から年収20万ドル未満の家庭の授業料を無料に",
-          "summary": "イェール大学は、2026年から年収20万ドル未満の家庭の授業料を無料にすると発表しました。この変更は、多くの家庭にとって大学教育をより手の届くものにすることを目指しています。"
+          "title": "2026年、ブラジルの重要な2つの生態系で森林破壊が過去最低の水準に",
+          "summary": "ブラジルのアマゾンとセラードでの森林の消失が、記録開始以来の最低水準にまで減りました。2025年7月から2026年の間に、アマゾン盆地で失われた森林は1,288平方マイルで、前年より42%少なくなっています。"
         },
         "es": {
-          "title": "Yale ofrecerá matrícula gratuita a las familias que ganen menos de 200 000 dólares a partir de 2026",
-          "summary": "Yale ha anunciado matrícula gratuita para las familias con ingresos inferiores a 200 000 dólares, a partir de 2026. El cambio busca que la educación universitaria sea más asequible para muchos hogares."
+          "title": "La deforestación en dos de los ecosistemas más importantes de Brasil baja en 2026 al nivel más bajo registrado",
+          "summary": "La pérdida de bosque en la Amazonía y el Cerrado de Brasil ha caído al punto más bajo desde que existen registros. Entre julio de 2025 y 2026, la cuenca del Amazonas perdió 1288 millas cuadradas de bosque, un 42 % menos que el año anterior."
         },
         "ru": {
-          "title": "Йель предложит бесплатное обучение семьям с доходом менее 200 000 долларов начиная с 2026 года",
-          "summary": "Йельский университет объявил о бесплатном обучении для семей с доходом менее 200 000 долларов, начиная с 2026 года. Это изменение призвано сделать университетское образование доступнее для многих семей."
+          "title": "Обезлесение в двух важнейших экосистемах Бразилии в 2026 году снизилось до самого низкого уровня за всю историю наблюдений",
+          "summary": "Потери леса в бразильской Амазонии и Серраду упали до самой низкой отметки с начала наблюдений. С июля 2025 по июль 2026 года бассейн Амазонки потерял 1288 квадратных миль леса, что на 42 % меньше, чем годом ранее."
         },
         "it": {
-          "title": "Yale offrirà la retta gratuita alle famiglie con un reddito inferiore a 200.000 dollari a partire dal 2026",
-          "summary": "Yale ha annunciato la retta gratuita per le famiglie con un reddito inferiore a 200.000 dollari, a partire dal 2026. Il cambiamento mira a rendere l'istruzione universitaria più accessibile per molte famiglie."
+          "title": "Nel 2026 la deforestazione in due ecosistemi cruciali del Brasile scende al livello più basso mai registrato",
+          "summary": "La perdita di foresta nell'Amazzonia e nel Cerrado brasiliani è scesa al punto più basso da quando esistono i rilevamenti. Tra luglio 2025 e luglio 2026 il bacino amazzonico ha perso 1.288 miglia quadrate di foresta, il 42% in meno rispetto all'anno precedente."
         },
         "ar": {
-          "title": "جامعة ييل ستقدم تعليمًا مجانيًا للأسر التي يقل دخلها عن 200 ألف دولار اعتبارًا من 2026",
-          "summary": "أعلنت جامعة ييل عن رسوم دراسية مجانية للأسر التي يقل دخلها عن 200 ألف دولار، اعتبارًا من عام 2026. ويهدف هذا التغيير إلى جعل التعليم الجامعي في متناول عدد أكبر من الأسر."
+          "title": "تباطؤ إزالة الغابات في نظامين بيئيين حيويين في البرازيل إلى أدنى مستوى مسجّل في عام 2026",
+          "summary": "انخفض فقدان الغابات في الأمازون والسيرادو في البرازيل إلى أدنى مستوى منذ بدء التسجيل. وبين يوليو 2025 ويوليو 2026 فقد حوض الأمازون 1,288 ميلاً مربعاً من الغابات، أي أقل بنسبة 42% عن العام السابق."
         },
         "id": {
-          "title": "Yale akan menggratiskan biaya kuliah bagi keluarga berpenghasilan di bawah $200.000 mulai 2026",
-          "summary": "Yale mengumumkan biaya kuliah gratis bagi keluarga yang berpenghasilan di bawah $200.000, mulai 2026. Perubahan ini bertujuan membuat pendidikan universitas lebih terjangkau bagi banyak rumah tangga."
+          "title": "Deforestasi di Dua Ekosistem Penting Brasil Melambat ke Level Terendah dalam Catatan pada 2026",
+          "summary": "Hilangnya hutan di Amazon dan Cerrado di Brasil turun ke titik terendah sejak pencatatan dimulai. Antara Juli 2025 dan 2026, Cekungan Amazon kehilangan 1.288 mil persegi hutan, yaitu 42% lebih sedikit dibandingkan tahun sebelumnya."
         },
         "fr": {
-          "title": "Yale offrira la scolarité gratuite aux familles gagnant moins de 200 000 dollars à partir de 2026",
-          "summary": "Yale a annoncé la gratuité des frais de scolarité pour les familles gagnant moins de 200 000 dollars, à partir de 2026. Ce changement vise à rendre les études universitaires plus abordables pour de nombreux foyers."
+          "title": "En 2026, la déforestation de deux écosystèmes essentiels du Brésil ralentit jusqu'à son niveau le plus bas jamais enregistré",
+          "summary": "La perte de forêt dans l'Amazonie et le Cerrado brésiliens est tombée à son niveau le plus bas depuis le début des relevés. Entre juillet 2025 et 2026, le bassin amazonien a perdu 1 288 miles carrés de forêt, soit 42 % de moins que l'année précédente."
         },
         "ur": {
-          "title": "ییل 2026 سے 2 لاکھ ڈالر سے کم کمانے والے خاندانوں کو مفت تعلیم دے گی",
-          "summary": "ییل نے اعلان کیا ہے کہ 2026 سے 2 لاکھ ڈالر سے کم کمانے والے خاندانوں کے لیے ٹیوشن فیس مفت ہوگی۔ اس تبدیلی کا مقصد بہت سے گھرانوں کے لیے یونیورسٹی کی تعلیم کو زیادہ سستا بنانا ہے۔"
+          "title": "2026 میں برازیل کے دو اہم ماحولیاتی نظاموں میں جنگلات کی کٹائی ریکارڈ کی کم ترین سطح پر آ گئی",
+          "summary": "برازیل کے ایمیزون اور سیراڈو میں جنگلات کا نقصان ریکارڈ شروع ہونے کے بعد سے سب سے کم سطح پر آ گیا ہے۔ جولائی 2025 سے 2026 کے درمیان ایمیزون طاس میں 1,288 مربع میل جنگل ختم ہوا، جو پچھلے سال سے 42 فیصد کم ہے۔"
         }
       }
     },
     {
-      "title": "Over 120K people have spread joy through the world’s largest happiness project",
-      "summary": "More than 120K people have joined the Big JOY Project, described as the world's largest happiness project. Since 2021 it has invited people to look for joy in their day through 7-minute bursts.",
+      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "summary": "Researchers found that an easy blood test spotted a key sign of Alzheimer's disease and steered doctors to the right diagnosis in about three out of four cases they had first misjudged. With FDA clearance, it may give patients answers earlier, so treatment can begin at the most helpful time.",
+      "source": "ScienceDaily",
+      "published": "2026-12-30",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "translations": {
+        "zh": {
+          "title": "一项简单的血液检测可发现四分之三的阿尔茨海默病诊断错误",
+          "summary": "研究人员发现，一种简便的血液检测能够识别阿尔茨海默病的一个关键迹象，在医生最初误判的病例中，约有四分之三因此得到了正确诊断。这项检测已获得美国食品药品监督管理局的批准，或许能让患者更早得到答案，从而在最有帮助的时机开始治疗。"
+        },
+        "bn": {
+          "title": "একটি সহজ রক্তপরীক্ষায় আলঝাইমারের ভুল রোগনির্ণয়ের চারটির মধ্যে তিনটি ধরা পড়ে",
+          "summary": "গবেষকরা দেখেছেন, একটি সহজ রক্তপরীক্ষা আলঝাইমার রোগের একটি গুরুত্বপূর্ণ লক্ষণ শনাক্ত করেছে এবং প্রথমে ভুল বিচার করা প্রায় চারটির মধ্যে তিনটি ক্ষেত্রে চিকিৎসকদের সঠিক রোগনির্ণয়ে পৌঁছাতে সাহায্য করেছে। এফডিএ-র অনুমোদনের ফলে এটি রোগীদের আরও আগে উত্তর দিতে পারে, ফলে সবচেয়ে উপকারী সময়ে চিকিৎসা শুরু করা সম্ভব হবে।"
+        },
+        "de": {
+          "title": "Ein einfacher Bluttest erkennt drei von vier Fehldiagnosen bei Alzheimer",
+          "summary": "Forscher stellten fest, dass ein einfacher Bluttest ein wichtiges Anzeichen der Alzheimer-Krankheit aufspürte und Ärzte in etwa drei von vier zunächst falsch beurteilten Fällen zur richtigen Diagnose führte. Mit der Zulassung der FDA könnte er Patienten früher Gewissheit geben, sodass die Behandlung zum hilfreichsten Zeitpunkt beginnen kann."
+        },
+        "hi": {
+          "title": "एक साधारण रक्त परीक्षण अल्ज़ाइमर निदान की चार में से तीन गलतियाँ पकड़ लेता है",
+          "summary": "शोधकर्ताओं ने पाया कि एक आसान रक्त परीक्षण ने अल्ज़ाइमर रोग का एक प्रमुख संकेत पहचाना और जिन मामलों में पहले गलत आकलन हुआ था, उनमें से लगभग तीन में से चार में डॉक्टरों को सही निदान तक पहुँचाया। FDA की मंज़ूरी के साथ यह मरीज़ों को जल्दी जवाब दे सकता है, ताकि इलाज सबसे उपयोगी समय पर शुरू हो सके।"
+        },
+        "pt": {
+          "title": "Um exame de sangue simples detecta 3 em cada 4 erros de diagnóstico de Alzheimer",
+          "summary": "Pesquisadores descobriram que um exame de sangue simples identificou um sinal importante da doença de Alzheimer e levou os médicos ao diagnóstico correto em cerca de três de cada quatro casos que haviam sido avaliados erroneamente no início. Com a aprovação da FDA, ele pode dar respostas mais cedo aos pacientes, para que o tratamento comece no momento mais útil."
+        },
+        "ja": {
+          "title": "簡単な血液検査で、アルツハイマー病の診断ミスの4件中3件を発見",
+          "summary": "研究者らは、簡単な血液検査がアルツハイマー病の重要な兆候を見つけ、最初に誤って判断されていた症例の約4件中3件で、医師が正しい診断にたどり着く助けになったことを明らかにしました。FDAの承認を受けており、患者がより早く答えを得て、最も効果的な時期に治療を始められるかもしれません。"
+        },
+        "es": {
+          "title": "Un simple análisis de sangre detecta 3 de cada 4 errores de diagnóstico del alzhéimer",
+          "summary": "Los investigadores comprobaron que un análisis de sangre sencillo detectó un indicio clave del alzhéimer y llevó a los médicos al diagnóstico correcto en cerca de tres de cada cuatro casos que habían valorado mal al principio. Con la autorización de la FDA, podría dar respuestas antes a los pacientes, para que el tratamiento empiece en el momento más beneficioso."
+        },
+        "ru": {
+          "title": "Простой анализ крови выявляет три из четырёх ошибок в диагностике болезни Альцгеймера",
+          "summary": "Исследователи обнаружили, что простой анализ крови выявил ключевой признак болезни Альцгеймера и помог врачам поставить верный диагноз примерно в трёх из четырёх случаев, которые сначала были оценены неверно. Благодаря одобрению FDA он, возможно, позволит пациентам получать ответы раньше, чтобы лечение могло начаться в самое подходящее время."
+        },
+        "it": {
+          "title": "Un semplice esame del sangue individua 3 errori diagnostici su 4 nell'Alzheimer",
+          "summary": "I ricercatori hanno scoperto che un semplice esame del sangue ha rilevato un segnale chiave della malattia di Alzheimer e ha guidato i medici verso la diagnosi corretta in circa tre casi su quattro che in origine erano stati valutati male. Con l'autorizzazione della FDA, potrebbe offrire risposte prima ai pazienti, così che la cura possa iniziare nel momento più utile."
+        },
+        "ar": {
+          "title": "فحص دم بسيط يكشف 3 من كل 4 أخطاء في تشخيص مرض ألزهايمر",
+          "summary": "وجد باحثون أن فحص دم سهلاً رصد علامة رئيسية لمرض ألزهايمر ووجّه الأطباء إلى التشخيص الصحيح في نحو ثلاث من كل أربع حالات أخطؤوا تقديرها في البداية. ومع حصوله على موافقة إدارة الغذاء والدواء الأمريكية، قد يمنح المرضى إجابات أبكر، فيبدأ العلاج في الوقت الأكثر فائدة."
+        },
+        "id": {
+          "title": "Tes Darah Sederhana Menangkap 3 dari 4 Kesalahan Diagnosis Alzheimer",
+          "summary": "Para peneliti menemukan bahwa tes darah yang mudah dapat mendeteksi tanda utama penyakit Alzheimer dan mengarahkan dokter pada diagnosis yang tepat dalam sekitar tiga dari empat kasus yang awalnya salah dinilai. Dengan izin dari FDA, tes ini dapat memberi pasien jawaban lebih awal, sehingga pengobatan bisa dimulai pada waktu yang paling bermanfaat."
+        },
+        "fr": {
+          "title": "Une simple prise de sang détecte trois erreurs de diagnostic d'Alzheimer sur quatre",
+          "summary": "Des chercheurs ont constaté qu'une prise de sang facile a repéré un signe clé de la maladie d'Alzheimer et a orienté les médecins vers le bon diagnostic dans environ trois cas sur quatre qu'ils avaient d'abord mal évalués. Grâce à l'autorisation de la FDA, elle pourrait donner des réponses plus tôt aux patients, afin que le traitement puisse commencer au moment le plus bénéfique."
+        },
+        "ur": {
+          "title": "خون کا ایک سادہ ٹیسٹ الزائمر کی تشخیص کی چار میں سے تین غلطیاں پکڑ لیتا ہے",
+          "summary": "محققین نے پایا کہ خون کے ایک آسان ٹیسٹ نے الزائمر کی بیماری کی ایک اہم علامت کو پکڑا اور تقریباً چار میں سے تین ایسے کیسز میں ڈاکٹروں کو درست تشخیص تک پہنچایا جن کا پہلے غلط اندازہ لگایا گیا تھا۔ ایف ڈی اے کی منظوری کے بعد یہ مریضوں کو جلد جواب دے سکتا ہے، تاکہ علاج سب سے مفید وقت پر شروع ہو سکے۔"
+        }
+      }
+    },
+    {
+      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+      "summary": "Conservationists have brought two Arabian caracals back to a reserve in Saudi Arabia, where the species had not been recorded in the northwest since the 90s. It is the first predator returned under the ReWild Arabia program, which aims to bring back 23 large wild animal species at landscape scale.",
+      "source": "Good News Network",
+      "published": "2026-12-30",
+      "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "translations": {
+        "zh": {
+          "title": "野化回归项目将珍稀的狞猫重新引入沙特沙漠",
+          "summary": "自然保护人士把两只阿拉伯狞猫带回了沙特阿拉伯的一处保护区，自上世纪90年代以来，该物种在西北部再无记录。它是“重返野性阿拉伯”项目放归的第一种捕食动物，该项目的目标是在景观尺度上让23种大型野生动物重返家园。"
+        },
+        "bn": {
+          "title": "রিওয়াইল্ডিং কর্মসূচিতে সৌদি মরুভূমিতে বিরল ক্যারাকাল বন্যবিড়াল ফিরিয়ে আনা হলো",
+          "summary": "সংরক্ষণকর্মীরা দুটি আরবীয় ক্যারাকালকে সৌদি আরবের একটি সংরক্ষিত এলাকায় ফিরিয়ে এনেছেন; ৯০-এর দশকের পর উত্তর-পশ্চিমে এই প্রজাতির কোনো নথি ছিল না। রিওয়াইল্ড আরাবিয়া কর্মসূচির আওতায় এটিই প্রথম ফিরিয়ে আনা শিকারি প্রাণী, যে কর্মসূচির লক্ষ্য ভূদৃশ্যের মাপে ২৩টি বড় বন্য প্রাণী প্রজাতি ফিরিয়ে আনা।"
+        },
+        "pt": {
+          "title": "Programa de reintrodução devolve o raro caracal ao deserto da Arábia Saudita",
+          "summary": "Conservacionistas levaram dois caracais-árabes de volta a uma reserva na Arábia Saudita, onde a espécie não era registrada no noroeste desde os anos 90. É o primeiro predador reintroduzido pelo programa ReWild Arabia, que pretende trazer de volta 23 espécies de grandes animais selvagens em escala de paisagem."
+        },
+        "es": {
+          "title": "Un programa de renaturalización reintroduce el escaso caracal en el desierto de Arabia Saudí",
+          "summary": "Los conservacionistas han devuelto dos caracales árabes a una reserva de Arabia Saudí, donde la especie no se había registrado en el noroeste desde los años 90. Es el primer depredador reintroducido dentro del programa ReWild Arabia, que aspira a recuperar 23 especies de grandes animales salvajes a escala de paisaje."
+        },
+        "it": {
+          "title": "Un programma di rewilding reintroduce il raro caracal nel deserto saudita",
+          "summary": "I conservazionisti hanno riportato due caracal arabi in una riserva dell'Arabia Saudita, dove la specie non era stata segnalata nel nordovest dagli anni Novanta. È il primo predatore reintrodotto nell'ambito del programma ReWild Arabia, che mira a riportare 23 specie di grandi animali selvatici su scala di paesaggio."
+        },
+        "ar": {
+          "title": "برنامج إعادة التوحش يعيد القط البري النادر الوشق الصحراوي إلى صحراء السعودية",
+          "summary": "أعاد دعاة حماية البيئة اثنين من الوشق العربي إلى محمية في السعودية، حيث لم تُسجَّل هذه الفصيلة في الشمال الغربي منذ التسعينيات. وهو أول مفترس يُعاد ضمن برنامج «ريوايلد أرابيا»، الذي يهدف إلى إعادة 23 نوعاً من الحيوانات البرية الكبيرة على نطاق المناظر الطبيعية."
+        },
+        "id": {
+          "title": "Program Rewilding Memperkenalkan Kembali Kucing Liar Karakal yang Langka ke Gurun Arab Saudi",
+          "summary": "Para pegiat konservasi telah membawa kembali dua karakal Arab ke sebuah cagar alam di Arab Saudi, tempat spesies ini tidak tercatat di wilayah barat laut sejak tahun 90-an. Ini adalah predator pertama yang dikembalikan di bawah program ReWild Arabia, yang bertujuan mengembalikan 23 spesies satwa liar besar dalam skala bentang alam."
+        },
+        "de": {
+          "title": "Wiederansiedlungsprogramm bringt den seltenen Karakal in die saudische Wüste zurück",
+          "summary": "Naturschützer haben zwei Arabische Karakale in ein Schutzgebiet in Saudi-Arabien zurückgebracht, wo die Art im Nordwesten seit den Neunzigern nicht mehr nachgewiesen wurde. Es ist das erste Raubtier, das im Rahmen des Programms ReWild Arabia zurückkehrt, das 23 große Wildtierarten im Maßstab ganzer Landschaften wieder ansiedeln will."
+        },
+        "hi": {
+          "title": "रीवाइल्डिंग कार्यक्रम ने दुर्लभ कैराकल जंगली बिल्ली को सऊदी रेगिस्तान में फिर बसाया",
+          "summary": "संरक्षणकर्ताओं ने दो अरबी कैराकल को सऊदी अरब के एक अभयारण्य में वापस लाया है, जहाँ उत्तर-पश्चिम में 90 के दशक के बाद इस प्रजाति को दर्ज नहीं किया गया था। रीवाइल्ड अरेबिया कार्यक्रम के तहत वापस लाया गया यह पहला शिकारी जानवर है, जिसका लक्ष्य बड़े पैमाने पर भूभाग में 23 बड़ी जंगली पशु प्रजातियों को लौटाना है।"
+        },
+        "ja": {
+          "title": "再野生化プログラム、サウジアラビアの砂漠に希少なカラカルを再導入",
+          "summary": "自然保護の専門家たちが、二頭のアラビアカラカルをサウジアラビアの保護区に戻しました。北西部では90年代以降、この種の記録がありませんでした。これは「リワイルド・アラビア」計画で戻された初めての捕食動物で、この計画は広大な景観規模で23種の大型野生動物を呼び戻すことを目指しています。"
+        },
+        "ru": {
+          "title": "Программа восстановления дикой природы возвращает редкую пустынную рысь — каракала — в пустыни Саудовской Аравии",
+          "summary": "Специалисты по охране природы вернули двух аравийских каракалов в заповедник в Саудовской Аравии, где в северо-западной части страны этот вид не регистрировали с девяностых годов. Это первый хищник, возвращённый в рамках программы ReWild Arabia, которая стремится вернуть 23 вида крупных диких животных в масштабах целых ландшафтов."
+        },
+        "fr": {
+          "title": "Un programme de réensauvagement réintroduit le caracal, un félin rare, dans le désert saoudien",
+          "summary": "Des défenseurs de la nature ont ramené deux caracals d'Arabie dans une réserve d'Arabie saoudite, où l'espèce n'avait plus été signalée dans le nord-ouest depuis les années 90. C'est le premier prédateur réintroduit dans le cadre du programme ReWild Arabia, qui vise à faire revenir 23 grandes espèces d'animaux sauvages à l'échelle du paysage."
+        },
+        "ur": {
+          "title": "بحالیِ جنگلی حیات کے پروگرام کے تحت نایاب کراکل جنگلی بلی سعودی صحرا میں دوبارہ لائی گئی",
+          "summary": "تحفظِ ماحول کے ماہرین نے دو عربی کراکل سعودی عرب کی ایک محفوظ پناہ گاہ میں واپس پہنچا دیے ہیں، جہاں شمال مغرب میں 90 کی دہائی کے بعد اس نسل کا کوئی اندراج نہیں ہوا تھا۔ ری وائلڈ عریبیہ پروگرام کے تحت واپس لایا جانے والا یہ پہلا شکاری جانور ہے، جس کا مقصد 23 بڑے جنگلی جانوروں کی انواع کو وسیع قدرتی علاقوں کی سطح پر واپس لانا ہے۔"
+        }
+      }
+    },
+    {
+      "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
+      "summary": "Some New Year's celebrations are swapping fireworks for gentler touches such as bubble drops and hand-tossed confetti, so more people can join in comfortably. A parent of an autistic child also created AutismCertified, a new online directory that helps families find their way.",
       "source": "Good Good Good",
-      "published": "2026-12-29",
-      "link": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
+      "published": "2026-12-30",
+      "link": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
       "translations": {
         "zh": {
-          "title": "超过12万人通过全球最大的幸福项目传递快乐",
-          "summary": "超过12万人参加了“Big JOY Project”，它被称为全球最大的幸福项目。自2021年以来，该项目邀请人们通过每次7分钟的小小片刻，在一天中寻找快乐。"
-        },
-        "de": {
-          "title": "Über 120.000 Menschen haben mit dem größten Glücksprojekt der Welt Freude verbreitet",
-          "summary": "Mehr als 120.000 Menschen haben beim Big JOY Project mitgemacht, das als größtes Glücksprojekt der Welt beschrieben wird. Seit 2021 lädt es Menschen dazu ein, in kurzen Momenten von jeweils 7 Minuten die Freude in ihrem Tag zu entdecken."
-        },
-        "hi": {
-          "title": "दुनिया की सबसे बड़ी खुशी परियोजना के ज़रिए 1,20,000 से ज़्यादा लोगों ने खुशियाँ बाँटी हैं",
-          "summary": "1,20,000 से अधिक लोग Big JOY Project से जुड़ चुके हैं, जिसे दुनिया की सबसे बड़ी खुशी परियोजना बताया जाता है। 2021 से यह लोगों को 7-7 मिनट के छोटे पलों में अपने दिन में खुशी खोजने के लिए आमंत्रित करती रही है।"
-        },
-        "pt": {
-          "title": "Mais de 120 mil pessoas espalharam alegria no maior projeto de felicidade do mundo",
-          "summary": "Mais de 120 mil pessoas já participaram do Big JOY Project, descrito como o maior projeto de felicidade do mundo. Desde 2021, ele convida as pessoas a procurar alegria no seu dia em momentos de 7 minutos."
-        },
-        "ja": {
-          "title": "12万人以上が、世界最大の幸せプロジェクトで喜びを広げています",
-          "summary": "世界最大の幸せプロジェクトといわれるBig JOY Projectに、12万人以上が参加しました。2021年から、7分間の短い時間で一日の中の喜びを探すよう、人々に呼びかけてきました。"
-        },
-        "es": {
-          "title": "Más de 120 000 personas han difundido alegría con el mayor proyecto de felicidad del mundo",
-          "summary": "Más de 120 000 personas se han unido al Big JOY Project, descrito como el mayor proyecto de felicidad del mundo. Desde 2021 invita a la gente a buscar alegría en su día a día mediante ratos de 7 minutos."
-        },
-        "ru": {
-          "title": "Более 120 000 человек подарили радость другим благодаря крупнейшему в мире проекту о счастье",
-          "summary": "Более 120 000 человек присоединились к Big JOY Project, который называют крупнейшим в мире проектом о счастье. С 2021 года он приглашает людей искать радость в своём дне с помощью семиминутных передышек."
-        },
-        "it": {
-          "title": "Oltre 120.000 persone hanno diffuso gioia grazie al più grande progetto di felicità del mondo",
-          "summary": "Più di 120.000 persone hanno aderito al Big JOY Project, descritto come il più grande progetto di felicità del mondo. Dal 2021 invita le persone a cercare la gioia nella propria giornata con brevi pause di 7 minuti."
-        },
-        "ar": {
-          "title": "أكثر من 120 ألف شخص نشروا البهجة عبر أكبر مشروع للسعادة في العالم",
-          "summary": "انضم أكثر من 120 ألف شخص إلى مشروع Big JOY، الذي يوصف بأنه أكبر مشروع للسعادة في العالم. ومنذ عام 2021 يدعو الناس إلى البحث عن الفرح في يومهم عبر فترات قصيرة مدتها 7 دقائق."
-        },
-        "id": {
-          "title": "Lebih dari 120 Ribu Orang Telah Menebar Kegembiraan Lewat Proyek Kebahagiaan Terbesar di Dunia",
-          "summary": "Lebih dari 120 ribu orang telah bergabung dalam Big JOY Project, yang disebut sebagai proyek kebahagiaan terbesar di dunia. Sejak 2021, proyek ini mengajak orang mencari kegembiraan dalam keseharian lewat sesi singkat selama 7 menit."
-        },
-        "fr": {
-          "title": "Plus de 120 000 personnes ont répandu la joie grâce au plus grand projet de bonheur au monde",
-          "summary": "Plus de 120 000 personnes ont rejoint le Big JOY Project, présenté comme le plus grand projet de bonheur au monde. Depuis 2021, il invite chacun à chercher la joie dans sa journée par petites bouffées de 7 minutes."
-        },
-        "ur": {
-          "title": "120 ہزار سے زیادہ لوگوں نے دنیا کے سب سے بڑے خوشی کے منصوبے کے ذریعے خوشیاں پھیلائیں",
-          "summary": "120 ہزار سے زیادہ لوگ بگ جوائے پروجیکٹ میں شامل ہو چکے ہیں، جسے دنیا کا سب سے بڑا خوشی کا منصوبہ کہا جاتا ہے۔ 2021 سے یہ لوگوں کو 7 منٹ کے مختصر لمحات میں اپنے دن کے اندر خوشی تلاش کرنے کی دعوت دے رہا ہے۔"
+          "title": "“感官友好”的新年庆祝活动以泡泡雨和手撒彩纸取代烟花",
+          "summary": "一些新年庆祝活动用泡泡雨和手撒彩纸等更温和的方式取代烟花，让更多人能舒适地参与。一位自闭症儿童的家长还创建了新的在线名录AutismCertified，帮助家庭找到合适的去处。"
         },
         "bn": {
-          "title": "বিশ্বের সবচেয়ে বড় সুখের প্রকল্পের মাধ্যমে ১২০ হাজারেরও বেশি মানুষ আনন্দ ছড়িয়ে দিয়েছেন",
-          "summary": "বিশ্বের সবচেয়ে বড় সুখের প্রকল্প হিসেবে বর্ণিত বিগ জয় প্রজেক্টে যোগ দিয়েছেন ১২০ হাজারেরও বেশি মানুষ। ২০২১ সাল থেকে এটি মানুষকে ৭ মিনিটের ছোট ছোট অবসরে নিজের দিনের মধ্যে আনন্দ খুঁজে নিতে আমন্ত্রণ জানিয়ে আসছে।"
+          "title": "আতশবাজির বদলে ‘সংবেদনশীল-বান্ধব’ নববর্ষ উদ্‌যাপনে বুদবুদ ঝরানো ও হাতে ছড়ানো কনফেটি",
+          "summary": "কিছু নববর্ষ উদ্‌যাপনে আতশবাজির বদলে বুদবুদ ঝরানো ও হাতে ছড়ানো কনফেটির মতো কোমল আয়োজন রাখা হচ্ছে, যাতে আরও বেশি মানুষ স্বচ্ছন্দে যোগ দিতে পারেন। একজন অটিস্টিক শিশুর অভিভাবক অটিজমসার্টিফায়েড নামে একটি নতুন অনলাইন ডিরেক্টরিও তৈরি করেছেন, যা পরিবারগুলোকে পথ খুঁজে পেতে সাহায্য করে।"
+        },
+        "de": {
+          "title": "Statt Feuerwerk: „reizarme“ Neujahrsfeiern mit Seifenblasenregen und von Hand geworfenem Konfetti",
+          "summary": "Manche Neujahrsfeiern ersetzen das Feuerwerk durch sanftere Elemente wie Seifenblasenregen und von Hand geworfenes Konfetti, damit mehr Menschen entspannt mitfeiern können. Ein Elternteil eines autistischen Kindes hat außerdem AutismCertified gegründet, ein neues Online-Verzeichnis, das Familien bei der Orientierung hilft."
+        },
+        "hi": {
+          "title": "आतिशबाज़ी की जगह, 'संवेदनशील-अनुकूल' नववर्ष समारोहों में बुलबुले और हाथ से उछाले गए कॉन्फ़ेटी",
+          "summary": "कुछ नववर्ष समारोह आतिशबाज़ी की जगह बुलबुले गिराने और हाथ से कॉन्फ़ेटी उछालने जैसे कोमल तरीके अपना रहे हैं, ताकि अधिक लोग आराम से शामिल हो सकें। एक ऑटिस्टिक बच्चे के माता-पिता ने AutismCertified नाम की नई ऑनलाइन निर्देशिका भी बनाई है, जो परिवारों को राह खोजने में मदद करती है।"
+        },
+        "pt": {
+          "title": "Em vez de fogos de artifício, celebrações de Ano Novo \"sensorialmente amigáveis\" oferecem chuva de bolhas e confete lançado à mão",
+          "summary": "Algumas celebrações de Ano Novo estão trocando os fogos de artifício por toques mais suaves, como chuva de bolhas e confete lançado à mão, para que mais pessoas possam participar com conforto. O pai ou a mãe de uma criança autista também criou o AutismCertified, um novo diretório on-line que ajuda as famílias a encontrar o seu caminho."
+        },
+        "ja": {
+          "title": "花火の代わりに、感覚にやさしい新年のお祝いでは、シャボン玉と手でまく紙吹雪",
+          "summary": "新年のお祝いの中には、より多くの人が心地よく参加できるように、花火の代わりにシャボン玉や手でまく紙吹雪といった穏やかな演出を取り入れるところがあります。自閉症の子どもを持つ親が、家族が道を見つける助けとなる新しいオンライン名簿「AutismCertified」も作りました。"
+        },
+        "es": {
+          "title": "En lugar de fuegos artificiales, las celebraciones de Año Nuevo «amigables con los sentidos» ofrecen lluvias de burbujas y confeti lanzado a mano",
+          "summary": "Algunas celebraciones de Año Nuevo cambian los fuegos artificiales por detalles más suaves, como lluvias de burbujas y confeti lanzado a mano, para que más personas puedan participar con comodidad. Además, el padre de un niño autista creó AutismCertified, un nuevo directorio en línea que ayuda a las familias a orientarse."
+        },
+        "ru": {
+          "title": "Вместо фейерверков в «дружелюбных к чувствам» новогодних праздниках — падающие пузыри и конфетти, брошенное вручную",
+          "summary": "Некоторые новогодние праздники заменяют фейерверки более мягкими приёмами, например падающими пузырями и конфетти, подброшенным вручную, чтобы к празднованию могли с комфортом присоединиться больше людей. Кроме того, родитель ребёнка с аутизмом создал AutismCertified — новый онлайн-каталог, который помогает семьям ориентироваться."
+        },
+        "it": {
+          "title": "Al posto dei fuochi d'artificio, i festeggiamenti di Capodanno «a misura di sensi» offrono cascate di bolle e coriandoli lanciati a mano",
+          "summary": "Alcuni festeggiamenti di Capodanno sostituiscono i fuochi d'artificio con tocchi più delicati, come cascate di bolle e coriandoli lanciati a mano, così che più persone possano partecipare con serenità. Il genitore di un bambino autistico ha inoltre creato AutismCertified, un nuovo elenco online che aiuta le famiglie a orientarsi."
+        },
+        "ar": {
+          "title": "بدلاً من الألعاب النارية، احتفالات رأس السنة «الملائمة للحواس» تقدم فقاعات متساقطة وقصاصات ملونة تُرمى باليد",
+          "summary": "تستبدل بعض احتفالات رأس السنة الألعاب النارية بلمسات ألطف مثل الفقاعات المتساقطة والقصاصات الملونة التي تُرمى باليد، ليتمكن عدد أكبر من الناس من المشاركة براحة. كما أنشأ أحد آباء طفل مصاب بالتوحد «AutismCertified»، وهو دليل جديد على الإنترنت يساعد العائلات في إيجاد طريقها."
+        },
+        "id": {
+          "title": "Alih-alih Kembang Api, Perayaan Tahun Baru yang “Ramah Sensori” Menghadirkan Hujan Gelembung dan Konfeti yang Ditebar dengan Tangan",
+          "summary": "Beberapa perayaan Tahun Baru mengganti kembang api dengan sentuhan yang lebih lembut, seperti hujan gelembung dan konfeti yang ditebar dengan tangan, agar lebih banyak orang bisa ikut serta dengan nyaman. Seorang orang tua dari anak autis juga membuat AutismCertified, direktori daring baru yang membantu keluarga menemukan jalan mereka."
+        },
+        "fr": {
+          "title": "Au lieu de feux d'artifice, des fêtes du Nouvel An adaptées aux sens proposent des chutes de bulles et des confettis lancés à la main",
+          "summary": "Certaines célébrations du Nouvel An remplacent les feux d'artifice par des touches plus douces, comme des chutes de bulles et des confettis lancés à la main, afin que davantage de personnes puissent y participer confortablement. Le parent d'un enfant autiste a aussi créé AutismCertified, un nouvel annuaire en ligne qui aide les familles à s'orienter."
+        },
+        "ur": {
+          "title": "آتش بازی کے بجائے، حسّی لحاظ سے آسان نئے سال کی تقریبات میں بلبلوں کی بارش اور ہاتھ سے اچھالے گئے کنفیٹی",
+          "summary": "نئے سال کی کچھ تقریبات آتش بازی کی جگہ بلبلوں کی بارش اور ہاتھ سے اچھالے گئے کنفیٹی جیسے نرم انداز اپنا رہی ہیں، تاکہ زیادہ لوگ آرام سے شریک ہو سکیں۔ آٹزم کے شکار ایک بچے کے والد یا والدہ نے آٹزم سرٹیفائیڈ کے نام سے ایک نئی آن لائن ڈائریکٹری بھی بنائی ہے جو خاندانوں کو راستہ تلاش کرنے میں مدد دیتی ہے۔"
         }
       }
     },
     {
-      "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
-      "summary": "Researchers examined rocks that Apollo astronauts brought home from the Moon. Their findings indicate that meteorites rich in water, landing across four billion years, cannot explain most of our planet's oceans, which gives new hints about how Earth became habitable.",
-      "source": "ScienceDaily",
-      "published": "2026-12-29",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+      "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+      "summary": "In Missouri, a discarded portable toilet nicknamed the Magic Potty anchors a holiday food drive now in its 10th season in December 2026. What started as a decorating project for a father and daughter has gathered over 5 tons of groceries for neighbors in need.",
+      "source": "Good News Network",
+      "published": "2026-12-30",
+      "link": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
       "translations": {
         "zh": {
-          "title": "数十年前的阿波罗月球岩石正在改写地球海洋的故事",
-          "summary": "研究人员检验了阿波罗宇航员从月球带回的岩石。研究结果表明，在40亿年间降落的富含水的陨石，无法解释地球上大部分的海洋，这为地球如何变得宜居提供了新的线索。"
+          "title": "始于一个废弃移动厕所的食物募捐活动迎来为社区送温暖十周年",
+          "summary": "在密苏里州，一个被丢弃、绰号“魔法厕所”的移动厕所成了节日食物募捐活动的中心，这项活动在2026年12月迎来第10个年头。它最初只是一对父女的装饰小项目，如今已为有需要的邻居募集了超过5吨的食品杂货。"
         },
         "bn": {
-          "title": "কয়েক দশক পুরোনো অ্যাপোলো চাঁদের পাথর পৃথিবীর মহাসাগরের গল্প নতুন করে লিখছে",
-          "summary": "গবেষকরা অ্যাপোলো নভোচারীদের চাঁদ থেকে আনা পাথর পরীক্ষা করেছেন। তাঁদের পর্যবেক্ষণ বলছে, চারশো কোটি বছর ধরে পড়া পানিসমৃদ্ধ উল্কাপিণ্ড আমাদের গ্রহের বেশিরভাগ মহাসাগরের ব্যাখ্যা দিতে পারে না, যা পৃথিবী কীভাবে বাসযোগ্য হয়ে উঠল সে বিষয়ে নতুন ইঙ্গিত দিচ্ছে।"
+          "title": "পরিত্যক্ত পোর্টেবল টয়লেট থেকে শুরু হওয়া খাদ্য সংগ্রহ অভিযান সম্প্রদায়কে খাওয়ানোর দশ বছর পূর্ণ করল",
+          "summary": "মিসৌরিতে ‘ম্যাজিক পটি’ নামে পরিচিত একটি ফেলে দেওয়া পোর্টেবল টয়লেটকে ঘিরে ছুটির খাদ্য সংগ্রহ অভিযান ২০২৬ সালের ডিসেম্বরে ১০ম বছরে পা রেখেছে। বাবা ও মেয়ের সাজানোর একটি প্রকল্প হিসেবে শুরু হওয়া এই উদ্যোগ অভাবী প্রতিবেশীদের জন্য ৫ টনের বেশি মুদিপণ্য জোগাড় করেছে।"
         },
         "de": {
-          "title": "Jahrzehntealtes Mondgestein der Apollo-Missionen schreibt die Geschichte der Ozeane der Erde neu",
-          "summary": "Forschende untersuchten Gesteine, die Apollo-Astronauten vom Mond mit nach Hause gebracht hatten. Ihre Ergebnisse deuten darauf hin, dass wasserreiche Meteoriten, die über vier Milliarden Jahre hinweg einschlugen, die meisten Ozeane unseres Planeten nicht erklären können, was neue Hinweise darauf gibt, wie die Erde bewohnbar wurde."
+          "title": "Lebensmittelaktion, die an einem verlassenen Dixi-Klo begann, feiert zehn Jahre Versorgung der Gemeinde",
+          "summary": "In Missouri steht ein weggeworfenes mobiles WC mit dem Spitznamen Magic Potty im Mittelpunkt einer Lebensmittelsammlung zur Weihnachtszeit, die im Dezember 2026 in ihre 10. Saison geht. Was als Dekorationsprojekt eines Vaters und seiner Tochter begann, hat über 5 Tonnen Lebensmittel für bedürftige Nachbarn zusammengebracht."
         },
         "hi": {
-          "title": "दशकों पुराने अपोलो चंद्र-चट्टानों के नमूने पृथ्वी के महासागरों की कहानी बदल रहे हैं",
-          "summary": "शोधकर्ताओं ने उन चट्टानों की जाँच की, जिन्हें अपोलो अंतरिक्ष यात्री चंद्रमा से लाए थे। उनके निष्कर्ष बताते हैं कि चार अरब वर्षों में गिरे पानी से भरपूर उल्कापिंड हमारे ग्रह के अधिकांश महासागरों की व्याख्या नहीं कर सकते, जिससे यह नए संकेत मिलते हैं कि पृथ्वी रहने योग्य कैसे बनी।"
+          "title": "छोड़े गए पोर्टेबल शौचालय से शुरू हुआ खाद्य अभियान समुदाय का पेट भरते हुए दस साल पूरे कर रहा है",
+          "summary": "मिसौरी में, \"मैजिक पॉटी\" कहलाने वाला एक फेंका हुआ पोर्टेबल शौचालय दिसंबर 2026 में अपने 10वें सत्र में पहुँचे छुट्टियों के खाद्य अभियान का केंद्र है। पिता और बेटी की एक सजावट परियोजना से शुरू हुए इस अभियान ने ज़रूरतमंद पड़ोसियों के लिए 5 टन से अधिक राशन जुटाया है।"
         },
         "pt": {
-          "title": "Rochas lunares da Apollo, com décadas de idade, estão reescrevendo a história dos oceanos da Terra",
-          "summary": "Pesquisadores examinaram rochas que os astronautas da Apollo trouxeram da Lua. As descobertas indicam que meteoritos ricos em água, que caíram ao longo de quatro bilhões de anos, não explicam a maior parte dos oceanos do nosso planeta, o que traz novas pistas sobre como a Terra se tornou habitável."
+          "title": "Campanha de alimentos iniciada em banheiro químico abandonado celebra dez anos alimentando a comunidade",
+          "summary": "No Missouri, um banheiro químico descartado, apelidado de Magic Potty, é o ponto central de uma campanha de alimentos de fim de ano que chega à 10ª edição em dezembro de 2026. O que começou como um projeto de decoração de pai e filha já reuniu mais de 5 toneladas de mantimentos para vizinhos necessitados."
         },
         "ja": {
-          "title": "数十年前のアポロの月の岩石が、地球の海の物語を書き換えています",
-          "summary": "研究者たちは、アポロの宇宙飛行士が月から持ち帰った岩石を調べました。その結果、40億年にわたって降り注いだ水を多く含む隕石では、地球の海の大部分を説明できないことが示され、地球が住める星になった経緯に新たな手がかりが得られました。"
+          "title": "放置された仮設トイレから始まった食料募金活動が、地域を支えて10年を祝う",
+          "summary": "ミズーリ州では、「マジック・ポッティ」と呼ばれる捨てられた仮設トイレが、2026年12月に10年目を迎える年末の食料支援活動の拠点になっています。父と娘の飾りつけのプロジェクトとして始まったこの活動は、困っている近所の人々のために5トンを超える食料品を集めてきました。"
         },
         "es": {
-          "title": "Rocas lunares del Apolo, de hace décadas, reescriben la historia de los océanos de la Tierra",
-          "summary": "Unos investigadores examinaron rocas que los astronautas del Apolo trajeron de la Luna. Sus hallazgos indican que los meteoritos ricos en agua, que cayeron a lo largo de cuatro mil millones de años, no pueden explicar la mayor parte de los océanos de nuestro planeta, lo que da nuevas pistas sobre cómo la Tierra se volvió habitable."
+          "title": "Una colecta de alimentos nacida en un baño portátil abandonado celebra diez años de alimentar a su comunidad",
+          "summary": "En Misuri, un baño portátil desechado, apodado el Magic Potty, es el centro de una colecta de alimentos navideña que en diciembre de 2026 cumple su décima temporada. Lo que empezó como un proyecto de decoración de un padre y su hija ha reunido más de 5 toneladas de alimentos para vecinos necesitados."
         },
         "ru": {
-          "title": "Лунные породы «Аполлонов», добытые десятилетия назад, переписывают историю океанов Земли",
-          "summary": "Исследователи изучили породы, которые астронавты «Аполлонов» привезли с Луны. Их выводы говорят о том, что богатые водой метеориты, падавшие на протяжении четырёх миллиардов лет, не могут объяснить происхождение большей части океанов нашей планеты, и это даёт новые подсказки о том, как Земля стала пригодной для жизни."
+          "title": "Сбор продуктов, начавшийся с брошенного туалета-кабинки, отмечает десять лет помощи сообществу",
+          "summary": "В штате Миссури выброшенная туалетная кабинка по прозвищу Magic Potty стала центром рождественского сбора продуктов, который в декабре 2026 года проходит уже в десятый раз. То, что начиналось как совместный проект отца и дочери по украшению, собрало более 5 тонн продуктов для нуждающихся соседей."
         },
         "it": {
-          "title": "Rocce lunari dell'Apollo, raccolte decenni fa, riscrivono la storia degli oceani della Terra",
-          "summary": "I ricercatori hanno esaminato le rocce che gli astronauti dell'Apollo hanno portato a casa dalla Luna. Le loro scoperte indicano che i meteoriti ricchi d'acqua, caduti nell'arco di quattro miliardi di anni, non bastano a spiegare la maggior parte degli oceani del nostro pianeta, il che offre nuovi indizi su come la Terra sia diventata abitabile."
+          "title": "La raccolta di cibo nata da un bagno chimico abbandonato festeggia dieci anni a sostegno della comunità",
+          "summary": "In Missouri, un bagno chimico abbandonato, soprannominato Magic Potty, è il punto di riferimento di una raccolta alimentare natalizia che a dicembre 2026 giunge alla decima edizione. Quello che era iniziato come un progetto di decorazione di un padre e di sua figlia ha raccolto oltre 5 tonnellate di generi alimentari per i vicini in difficoltà."
         },
         "ar": {
-          "title": "صخور القمر القديمة من برنامج أبولو تعيد كتابة قصة محيطات الأرض",
-          "summary": "فحص باحثون صخورًا أحضرها رواد أبولو من القمر. وتشير نتائجهم إلى أن النيازك الغنية بالماء، التي سقطت على مدى أربعة مليارات سنة، لا يمكنها تفسير معظم محيطات كوكبنا، مما يقدم تلميحات جديدة حول كيف أصبحت الأرض صالحة للحياة."
+          "title": "حملة جمع الطعام التي بدأت من مرحاض متنقل مهجور تحتفل بعشر سنوات من إطعام المجتمع",
+          "summary": "في ولاية ميزوري، يشكّل مرحاض متنقل مهمل يُلقَّب «المرحاض السحري» محور حملة جمع طعام للعطلات تدخل موسمها العاشر في ديسمبر 2026. وما بدأ كمشروع تزيين لأب وابنته جمع أكثر من 5 أطنان من المواد الغذائية للجيران المحتاجين."
         },
         "id": {
-          "title": "Batuan Bulan Apollo Berusia Puluhan Tahun Menulis Ulang Kisah Samudra Bumi",
-          "summary": "Para peneliti memeriksa batuan yang dibawa pulang astronaut Apollo dari Bulan. Temuan mereka menunjukkan bahwa meteorit kaya air yang jatuh selama empat miliar tahun tidak dapat menjelaskan sebagian besar samudra di planet kita, sehingga memberi petunjuk baru tentang bagaimana Bumi menjadi layak huni."
+          "title": "Penggalangan Makanan yang Berawal dari Toilet Portabel Terbengkalai Rayakan Sepuluh Tahun Memberi Makan Komunitas",
+          "summary": "Di Missouri, sebuah toilet portabel yang dibuang dan dijuluki Magic Potty menjadi pusat penggalangan makanan musim liburan yang kini memasuki musim ke-10 pada Desember 2026. Berawal dari proyek menghias oleh seorang ayah dan putrinya, kegiatan ini telah mengumpulkan lebih dari 5 ton bahan makanan untuk tetangga yang membutuhkan."
         },
         "fr": {
-          "title": "Des roches lunaires d'Apollo vieilles de plusieurs décennies réécrivent l'histoire des océans de la Terre",
-          "summary": "Des chercheurs ont examiné des roches que les astronautes d'Apollo ont rapportées de la Lune. Leurs résultats indiquent que des météorites riches en eau, tombées sur quatre milliards d'années, ne peuvent pas expliquer la plupart des océans de notre planète, ce qui donne de nouvelles pistes sur la manière dont la Terre est devenue habitable."
+          "title": "Une collecte de denrées née d'une toilette mobile abandonnée fête dix ans d'aide à la communauté",
+          "summary": "Dans le Missouri, une toilette portable abandonnée, surnommée la Magic Potty, est au cœur d'une collecte de denrées des fêtes qui en est à sa 10e saison en décembre 2026. Ce qui a commencé comme un projet de décoration pour un père et sa fille a permis de rassembler plus de 5 tonnes de provisions pour des voisins dans le besoin."
         },
         "ur": {
-          "title": "دہائیوں پرانے اپولو کے چاند کے پتھر زمین کے سمندروں کی کہانی نئے سرے سے لکھ رہے ہیں",
-          "summary": "محققین نے ان پتھروں کا جائزہ لیا جو اپولو کے خلا باز چاند سے گھر لائے تھے۔ ان کے نتائج بتاتے ہیں کہ چار ارب سال کے دوران گرنے والے پانی سے بھرپور شہابیے ہماری زمین کے بیشتر سمندروں کی وضاحت نہیں کر سکتے، جس سے یہ نئے اشارے ملتے ہیں کہ زمین رہنے کے قابل کیسے بنی۔"
+          "title": "ترک شدہ پورٹیبل ٹوائلٹ سے شروع ہونے والی خوراک مہم کمیونٹی کو کھانا کھلانے کے دس سال مکمل کر رہی ہے",
+          "summary": "میزوری میں ایک پھینکا ہوا پورٹیبل ٹوائلٹ، جسے میجک پاٹی کہا جاتا ہے، تعطیلات کی خوراک مہم کا مرکز ہے جو دسمبر 2026 میں اپنے دسویں سیزن میں ہے۔ باپ اور بیٹی کے لیے سجاوٹ کے ایک منصوبے سے شروع ہونے والی اس مہم نے ضرورت مند پڑوسیوں کے لیے 5 ٹن سے زیادہ راشن جمع کیا ہے۔"
         }
       }
     },
     {
-      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
-      "summary": "Footage of Myanmar's 2025 earthquake has given scientists the first visual proof that fault lines can slip along curved paths. This backs a long-held geological idea and may help improve models of earthquake behavior.",
+      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "summary": "A yearlong study found that nearly six in ten respondents were still keeping their New Year's resolutions, which goes against the common belief that most fail. Standard goal-setting advice made little difference, so a flexible, long-term approach may be worth trying.",
       "source": "ScienceDaily",
-      "published": "2026-12-29",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "published": "2026-12-30",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
       "translations": {
         "zh": {
-          "title": "大地不只是裂开，还发生了弯曲，而且被镜头拍了下来",
-          "summary": "缅甸2025年地震的影像资料，为科学家提供了首个视觉证据，证明断层可以沿弯曲的路径滑动。这支持了一个长期存在的地质学观点，并可能有助于改进地震行为的模型。"
+          "title": "新年决心真的有用吗？科学家给出了出人意料的答案",
+          "summary": "一项为期一年的研究发现，近六成受访者仍在坚持自己的新年决心，这与大多数决心都会失败的普遍看法相反。常规的目标设定建议几乎没有带来什么差别，所以灵活的长期做法或许值得一试。"
         },
         "bn": {
-          "title": "পৃথিবী শুধু ফাটেনি, বেঁকেও গেছে, আর তা ক্যামেরায় ধরা পড়েছে",
-          "summary": "২০২৫ সালের মিয়ানমার ভূমিকম্পের ভিডিও বিজ্ঞানীদের হাতে প্রথম চাক্ষুষ প্রমাণ তুলে দিয়েছে যে চ্যুতিরেখা বাঁকা পথে সরে যেতে পারে। এটি ভূতত্ত্বের একটি দীর্ঘদিনের ধারণাকে সমর্থন করে এবং ভূমিকম্পের আচরণের মডেল উন্নত করতে সাহায্য করতে পারে।"
+          "title": "নতুন বছরের সংকল্প কি সত্যিই কাজ করে? বিজ্ঞানীদের উত্তর বিস্ময়কর",
+          "summary": "এক বছরব্যাপী একটি গবেষণায় দেখা গেছে, উত্তরদাতাদের প্রায় ছয়জনের মধ্যে ছয়জন নয়, বরং দশজনের মধ্যে প্রায় ছয়জন তখনও নববর্ষের সংকল্প রক্ষা করছিলেন, যা অধিকাংশ সংকল্প ব্যর্থ হয় এই প্রচলিত ধারণার বিপরীত। লক্ষ্য ঠিক করার প্রচলিত পরামর্শে তেমন কোনো পার্থক্য হয়নি, তাই নমনীয় ও দীর্ঘমেয়াদি পথ চেষ্টা করে দেখা যেতে পারে।"
         },
         "de": {
-          "title": "Die Erde ist nicht nur gerissen, sie hat sich gekrümmt – und die Kamera war dabei",
-          "summary": "Aufnahmen des Erdbebens in Myanmar im Jahr 2025 haben Forschenden den ersten visuellen Beweis geliefert, dass Verwerfungen entlang gekrümmter Bahnen gleiten können. Das stützt eine lang gehegte geologische Annahme und könnte helfen, Modelle des Erdbebenverhaltens zu verbessern."
+          "title": "Funktionieren Neujahrsvorsätze wirklich? Forscher haben eine überraschende Antwort",
+          "summary": "Eine einjährige Studie ergab, dass fast sechs von zehn Befragten ihre Neujahrsvorsätze noch einhielten, was der verbreiteten Annahme widerspricht, dass die meisten scheitern. Die üblichen Ratschläge zur Zielsetzung machten kaum einen Unterschied, deshalb könnte ein flexibler, langfristiger Ansatz einen Versuch wert sein."
         },
         "hi": {
-          "title": "पृथ्वी सिर्फ़ टूटी नहीं, मुड़ी भी, और यह कैमरे में कैद हो गया",
-          "summary": "म्यांमार के 2025 के भूकंप की फ़ुटेज ने वैज्ञानिकों को पहला दृश्य प्रमाण दिया है कि भ्रंश रेखाएँ घुमावदार रास्तों पर खिसक सकती हैं। यह भूविज्ञान के एक पुराने विचार का समर्थन करता है और भूकंप के व्यवहार के मॉडल बेहतर बनाने में मदद कर सकता है।"
+          "title": "क्या नए साल के संकल्प सच में काम करते हैं? वैज्ञानिकों के पास एक चौंकाने वाला जवाब है",
+          "summary": "एक साल लंबे अध्ययन में पाया गया कि लगभग दस में से छह प्रतिभागी अब भी अपने नए साल के संकल्प निभा रहे थे, जो इस आम धारणा के विपरीत है कि ज़्यादातर संकल्प विफल हो जाते हैं। लक्ष्य तय करने की सामान्य सलाहों से बहुत फ़र्क नहीं पड़ा, इसलिए लचीला और दीर्घकालिक तरीका आज़माना उचित हो सकता है।"
         },
         "pt": {
-          "title": "A Terra não apenas rachou, ela fez uma curva. E foi flagrada em vídeo",
-          "summary": "Imagens do terremoto de 2025 em Mianmar deram aos cientistas a primeira prova visual de que as falhas geológicas podem deslizar por trajetos curvos. Isso apoia uma antiga ideia da geologia e pode ajudar a aprimorar os modelos do comportamento dos terremotos."
-        },
-        "ja": {
-          "title": "大地はただ割れたのではなく、曲がっていました。その瞬間がカメラに捉えられました",
-          "summary": "2025年のミャンマー地震の映像は、断層が曲がった経路に沿ってずれ動くことがあるという初めての視覚的証拠を科学者にもたらしました。これは地質学で長く唱えられてきた考えを裏づけ、地震の挙動のモデルを改良する助けになるかもしれません。"
+          "title": "As resoluções de Ano Novo realmente funcionam? Cientistas têm uma resposta surpreendente",
+          "summary": "Um estudo de um ano descobriu que quase seis em cada dez participantes ainda mantinham suas resoluções de Ano Novo, o que contraria a crença comum de que a maioria fracassa. Os conselhos habituais para definir metas fizeram pouca diferença, então uma abordagem flexível e de longo prazo pode valer a pena."
         },
         "es": {
-          "title": "La Tierra no solo se agrietó, se curvó. Y quedó grabado en cámara",
-          "summary": "Las imágenes del terremoto de Myanmar de 2025 han dado a los científicos la primera prueba visual de que las fallas pueden deslizarse por trayectorias curvas. Esto respalda una antigua idea geológica y podría ayudar a mejorar los modelos del comportamiento de los terremotos."
+          "title": "¿Funcionan de verdad los propósitos de Año Nuevo? Los científicos tienen una respuesta sorprendente",
+          "summary": "Un estudio de un año descubrió que casi seis de cada diez encuestados seguían cumpliendo sus propósitos de Año Nuevo, lo que contradice la creencia común de que la mayoría fracasa. Los consejos habituales para fijar metas influyeron poco, así que quizá valga la pena probar un enfoque flexible y a largo plazo."
         },
         "ru": {
-          "title": "Земля не просто треснула, она изогнулась. И это попало на камеру",
-          "summary": "Съёмка землетрясения 2025 года в Мьянме дала учёным первое наглядное доказательство того, что разломы могут смещаться по изогнутым траекториям. Это подтверждает давнюю геологическую идею и может помочь улучшить модели поведения землетрясений."
+          "title": "Работают ли новогодние обещания? У учёных неожиданный ответ",
+          "summary": "Годичное исследование показало, что почти шесть из десяти опрошенных продолжали выполнять свои новогодние обещания, что противоречит распространённому мнению, будто большинство из них не выдерживают. Стандартные советы по постановке целей почти ничего не меняли, поэтому стоит попробовать гибкий долгосрочный подход."
         },
         "it": {
-          "title": "La Terra non si è solo spaccata, si è curvata. E una telecamera l'ha ripreso",
-          "summary": "Le immagini del terremoto del 2025 in Myanmar hanno dato agli scienziati la prima prova visiva che le faglie possono scivolare lungo percorsi curvi. Ciò conferma un'idea geologica di lunga data e può aiutare a migliorare i modelli del comportamento dei terremoti."
+          "title": "I buoni propositi per il nuovo anno funzionano davvero? Gli scienziati hanno una risposta sorprendente",
+          "summary": "Uno studio durato un anno ha rilevato che quasi sei intervistati su dieci stavano ancora rispettando i propri buoni propositi per il nuovo anno, contro la convinzione comune che la maggior parte fallisca. I consigli abituali per fissare gli obiettivi hanno fatto poca differenza, quindi potrebbe valere la pena provare un approccio flessibile e a lungo termine."
         },
         "ar": {
-          "title": "الأرض لم تتشقق فحسب، بل انحنت. وقد التقطتها الكاميرا",
-          "summary": "قدّمت مقاطع مصورة لزلزال ميانمار عام 2025 للعلماء أول دليل مرئي على أن خطوط الصدع يمكن أن تنزلق على مسارات منحنية. ويدعم هذا فكرة جيولوجية قديمة، وقد يساعد على تحسين نماذج سلوك الزلازل."
+          "title": "هل تنجح قرارات رأس السنة حقاً؟ للعلماء إجابة مفاجئة",
+          "summary": "وجدت دراسة استمرت عاماً كاملاً أن نحو ستة من كل عشرة مشاركين ما زالوا يلتزمون بقرارات رأس السنة، وهذا يخالف الاعتقاد الشائع بأن معظمها يفشل. ولم تُحدث نصائح وضع الأهداف المعتادة فرقاً يُذكر، لذا قد يكون من المجدي تجربة نهج مرن وطويل الأمد."
         },
         "id": {
-          "title": "Bumi Tidak Hanya Retak, Tetapi Melengkung. Dan Hal Itu Terekam Kamera",
-          "summary": "Rekaman gempa bumi Myanmar tahun 2025 memberi para ilmuwan bukti visual pertama bahwa garis patahan dapat bergeser di sepanjang jalur melengkung. Temuan ini mendukung gagasan geologi yang sudah lama dipegang dan dapat membantu menyempurnakan model perilaku gempa."
+          "title": "Apakah Resolusi Tahun Baru Benar-Benar Berhasil? Para Ilmuwan Punya Jawaban yang Mengejutkan",
+          "summary": "Sebuah studi selama setahun menemukan bahwa hampir enam dari sepuluh responden masih menjalankan resolusi Tahun Baru mereka, yang bertentangan dengan anggapan umum bahwa sebagian besar gagal. Saran penetapan tujuan yang standar hanya membawa sedikit perbedaan, sehingga pendekatan yang fleksibel dan jangka panjang mungkin layak dicoba."
         },
         "fr": {
-          "title": "La Terre ne s'est pas seulement fissurée, elle s'est courbée, et la caméra l'a saisi",
-          "summary": "Des images du séisme de 2025 au Myanmar ont donné aux scientifiques la première preuve visuelle que les failles peuvent glisser le long de trajectoires courbes. Cela confirme une idée géologique ancienne et pourrait aider à améliorer les modèles du comportement des séismes."
+          "title": "Les bonnes résolutions du Nouvel An fonctionnent-elles vraiment ? Les scientifiques donnent une réponse surprenante",
+          "summary": "Une étude menée sur un an a révélé que près de six personnes interrogées sur dix tenaient encore leurs résolutions du Nouvel An, ce qui contredit l'idée répandue que la plupart échouent. Les conseils habituels pour se fixer des objectifs ont changé peu de choses, donc une approche souple et à long terme mérite peut-être d'être essayée."
         },
         "ur": {
-          "title": "زمین صرف پھٹی نہیں، مڑی بھی، اور یہ کیمرے میں قید ہو گیا",
-          "summary": "میانمار میں 2025 کے زلزلے کی فوٹیج نے سائنس دانوں کو پہلا بصری ثبوت دیا ہے کہ فالٹ لائنیں خمدار راستوں پر کھسک سکتی ہیں۔ یہ ایک پرانے ارضیاتی نظریے کی تائید کرتا ہے اور زلزلوں کے رویے کے ماڈل بہتر بنانے میں مدد دے سکتا ہے۔"
-        }
-      }
-    },
-    {
-      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-      "summary": "A new method for identifying fossil species has shown that fossils once grouped as one Velociraptor species actually represent four distinct species. It suggests dinosaur variety may have been underestimated, with more species possibly waiting to be recognised.",
-      "source": "ScienceDaily",
-      "published": "2026-12-29",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-      "translations": {
-        "zh": {
-          "title": "伶盗龙在众目睽睽之下藏着三个新的恐龙物种",
-          "summary": "一种鉴定化石物种的新方法显示，过去被归为同一种伶盗龙的化石，实际上代表四个不同的物种。这表明恐龙的多样性可能一直被低估，还可能有更多物种等待人们去认识。"
-        },
-        "bn": {
-          "title": "ভেলোসিরাপ্টর সবার চোখের সামনেই তিনটি নতুন ডাইনোসর প্রজাতি লুকিয়ে রেখেছিল",
-          "summary": "জীবাশ্মের প্রজাতি শনাক্ত করার একটি নতুন পদ্ধতি দেখিয়েছে, একসময় একই ভেলোসিরাপ্টর প্রজাতি হিসেবে ভাবা জীবাশ্মগুলো আসলে চারটি আলাদা প্রজাতির। এতে মনে হয় ডাইনোসরের বৈচিত্র্যকে হয়তো কম করে দেখা হয়েছিল, আর আরও প্রজাতি হয়তো স্বীকৃতির অপেক্ষায় আছে।"
-        },
-        "de": {
-          "title": "Velociraptor versteckte drei neue Dinosaurierarten direkt vor aller Augen",
-          "summary": "Eine neue Methode zur Bestimmung fossiler Arten hat gezeigt, dass Fossilien, die einst einer einzigen Velociraptor-Art zugeordnet wurden, in Wirklichkeit vier verschiedene Arten darstellen. Das deutet darauf hin, dass die Vielfalt der Dinosaurier möglicherweise unterschätzt wurde und vielleicht noch weitere Arten darauf warten, erkannt zu werden."
-        },
-        "hi": {
-          "title": "वेलोसिरैप्टर अपने भीतर डायनासोर की तीन नई प्रजातियाँ सबकी नज़रों के सामने छिपाए हुए था",
-          "summary": "जीवाश्म प्रजातियों की पहचान की एक नई विधि से पता चला है कि जिन जीवाश्मों को कभी वेलोसिरैप्टर की एक प्रजाति माना जाता था, वे वास्तव में चार अलग प्रजातियों के हैं। इससे संकेत मिलता है कि डायनासोरों की विविधता को शायद कम आँका गया था, और संभव है कि और प्रजातियाँ पहचाने जाने की प्रतीक्षा में हों।"
-        },
-        "pt": {
-          "title": "O Velociraptor escondia três novas espécies de dinossauros à vista de todos",
-          "summary": "Um novo método de identificação de espécies fósseis mostrou que fósseis antes agrupados como uma só espécie de Velociraptor representam, na verdade, quatro espécies distintas. Isso sugere que a variedade de dinossauros pode ter sido subestimada, e que mais espécies talvez esperem para ser reconhecidas."
+          "title": "کیا نئے سال کے عزم واقعی کام کرتے ہیں؟ سائنس دانوں کے پاس حیران کن جواب ہے",
+          "summary": "ایک سال پر محیط مطالعے سے پتا چلا کہ جواب دینے والوں میں سے تقریباً دس میں سے چھ اب بھی اپنے نئے سال کے عزم پر قائم تھے، جو اس عام خیال کے برعکس ہے کہ زیادہ تر ناکام ہو جاتے ہیں۔ ہدف بنانے کے معیاری مشوروں سے بہت کم فرق پڑا، اس لیے لچک دار اور طویل مدتی طریقہ آزمانا مفید ہو سکتا ہے۔"
         },
         "ja": {
-          "title": "ヴェロキラプトルは、新たな恐竜3種を堂々と隠していました",
-          "summary": "化石の種を見分ける新しい方法により、かつてヴェロキラプトルの1種としてまとめられていた化石が、実は4つの別々の種だったことがわかりました。恐竜の多様性はこれまで過小評価されていた可能性があり、まだ認められていない種がほかにもあるかもしれません。"
-        },
-        "es": {
-          "title": "El Velociraptor ocultaba tres nuevas especies de dinosaurio a plena vista",
-          "summary": "Un nuevo método para identificar especies fósiles ha mostrado que unos fósiles antes agrupados como una sola especie de Velociraptor representan en realidad cuatro especies distintas. Sugiere que la variedad de dinosaurios pudo haberse subestimado y que quizá haya más especies por reconocer."
-        },
-        "ru": {
-          "title": "Велоцираптор скрывал на виду три новых вида динозавров",
-          "summary": "Новый метод определения ископаемых видов показал, что окаменелости, которые раньше относили к одному виду велоцираптора, на самом деле представляют четыре разных вида. Это говорит о том, что разнообразие динозавров, возможно, недооценивали и что ещё больше видов, вероятно, ждут признания."
-        },
-        "it": {
-          "title": "Il Velociraptor nascondeva tre nuove specie di dinosauro in bella vista",
-          "summary": "Un nuovo metodo per identificare le specie fossili ha mostrato che dei fossili un tempo raggruppati come una sola specie di Velociraptor rappresentano in realtà quattro specie distinte. Suggerisce che la varietà dei dinosauri possa essere stata sottovalutata e che forse ci siano altre specie in attesa di essere riconosciute."
-        },
-        "ar": {
-          "title": "الفيلوسيرابتور كان يخفي ثلاثة أنواع جديدة من الديناصورات على مرأى من الجميع",
-          "summary": "أظهرت طريقة جديدة لتحديد أنواع الحفريات أن حفريات كانت تُصنّف يومًا نوعًا واحدًا من الفيلوسيرابتور تمثل في الواقع أربعة أنواع متمايزة. وهذا يشير إلى أن تنوع الديناصورات ربما كان مقدَّرًا بأقل من حقيقته، وقد تكون هناك أنواع أخرى تنتظر من يتعرف عليها."
-        },
-        "id": {
-          "title": "Velociraptor Menyembunyikan Tiga Spesies Dinosaurus Baru di Depan Mata",
-          "summary": "Metode baru untuk mengidentifikasi spesies fosil menunjukkan bahwa fosil yang dulu dikelompokkan sebagai satu spesies Velociraptor sebenarnya mewakili empat spesies yang berbeda. Hal ini menunjukkan keragaman dinosaurus mungkin selama ini diremehkan, dan masih ada kemungkinan spesies lain yang menunggu untuk dikenali."
-        },
-        "fr": {
-          "title": "Le vélociraptor cachait trois nouvelles espèces de dinosaures à la vue de tous",
-          "summary": "Une nouvelle méthode d'identification des espèces fossiles a montré que des fossiles autrefois regroupés en une seule espèce de vélociraptor représentent en réalité quatre espèces distinctes. Cela suggère que la diversité des dinosaures a pu être sous-estimée, et que d'autres espèces attendent peut-être d'être reconnues."
-        },
-        "ur": {
-          "title": "ویلوسیراپٹر کے پردے میں ڈائنوسار کی تین نئی اقسام سب کی نظروں کے سامنے چھپی تھیں",
-          "summary": "فاسلز کی اقسام پہچاننے کے ایک نئے طریقے سے پتا چلا ہے کہ جو فاسلز کبھی ویلوسیراپٹر کی ایک قسم سمجھے جاتے تھے، وہ دراصل چار الگ اقسام کی نمائندگی کرتے ہیں۔ اس سے اندازہ ہوتا ہے کہ ڈائنوسار کی تنوع کو شاید کم سمجھا گیا تھا، اور مزید اقسام کی پہچان ہونا باقی ہو سکتی ہے۔"
+          "title": "新年の抱負は本当に役に立つのか?科学者たちの意外な答え",
+          "summary": "一年にわたる調査で、回答者の十人中六人近くが新年の抱負を守り続けていたことがわかり、ほとんどは失敗するという一般的な思い込みとは異なる結果でした。目標設定に関する一般的なアドバイスはほとんど違いを生まなかったため、柔軟で長期的な取り組み方を試してみる価値があるかもしれません。"
         }
       }
     }

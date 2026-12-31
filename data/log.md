@@ -5,6 +5,37 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2026-12-31: 6 stories
+
+1. [Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026](https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/) · Good News Network  
+   Why: Measured environmental progress on forests that is an example for the world.  
+   Summary: Forest loss in Brazil's Amazon and Cerrado has fallen to the lowest point since records started. Between July of 2025 and 2026 the Amazon Basin lost 1,288 square miles of forest, which is 42% less than the year before.
+2. [A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors](https://www.sciencedaily.com/releases/2026/12/261229020635.htm) · ScienceDaily  
+   Why: A cleared, real-world diagnostic that improves health care access and accuracy.  
+   Summary: Researchers found that an easy blood test spotted a key sign of Alzheimer's disease and steered doctors to the right diagnosis in about three out of four cases they had first misjudged. With FDA clearance, it may give patients answers earlier, so treatment can begin at the most helpful time.
+3. [ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert](https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/) · Good News Network  
+   Why: Concrete wildlife recovery that could be copied elsewhere.  
+   Summary: Conservationists have brought two Arabian caracals back to a reserve in Saudi Arabia, where the species had not been recorded in the northwest since the 90s. It is the first predator returned under the ReWild Arabia program, which aims to bring back 23 large wild animal species at landscape scale.
+4. [Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti](https://www.goodgoodgood.co/articles/new-years-eve-autism-certified) · Good Good Good  
+   Why: A kind, inclusive community story that can be copied anywhere.  
+   Summary: Some New Year's celebrations are swapping fireworks for gentler touches such as bubble drops and hand-tossed confetti, so more people can join in comfortably. A parent of an autistic child also created AutismCertified, a new online directory that helps families find their way.
+5. [Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community](https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/) · Good News Network  
+   Why: A lasting community effort against hunger with a lesson that travels.  
+   Summary: In Missouri, a discarded portable toilet nicknamed the Magic Potty anchors a holiday food drive now in its 10th season in December 2026. What started as a decorating project for a father and daughter has gathered over 5 tons of groceries for neighbors in need.
+6. [Do New Year’s resolutions really work? Scientists have a surprising answer](https://www.sciencedaily.com/releases/2026/12/261230080910.htm) · ScienceDaily  
+   Why: A real, measured and uplifting finding, placed last as lighter science.  
+   Summary: A yearlong study found that nearly six in ten respondents were still keeping their New Year's resolutions, which goes against the common belief that most fail. Standard goal-setting advice made little difference, so a flexible, long-term approach may be worth trying.
+
+- **Left out:** [Period tax scrapped in Pakistan: what the ruling means for women](https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/) · The Optimist Daily  
+  Why: Single-country ruling and the feed text gives almost no specifics.
+- **Left out:** [How low should your blood pressure go? Researchers make the case for going lower](https://www.sciencedaily.com/releases/2026/12/261222034139.htm) · ScienceDaily  
+  Why: Argues for a target rather than reporting a concrete result.
+- **Left out:** [Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves](https://happyeconews.com/koala-food-trees/) · Happy Eco News  
+  Why: Plantation is still to come, so it is a plan, and its reach is local.
+
+_35 candidates from 14 of 14 feeds, last 24 hours._
+
+
 ## 2026-12-30: 8 stories
 
 1. [New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries](https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/) · Good News Network  
