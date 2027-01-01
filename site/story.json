@@ -1,371 +1,432 @@
 {
   "version": 2,
-  "date": "2026-12-31",
-  "picked_at": "2026-12-31T03:55:00Z",
+  "date": "2027-01-01",
+  "picked_at": "2027-01-01T04:03:26Z",
   "stories": [
     {
-      "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
-      "summary": "Forest loss in Brazil's Amazon and Cerrado has fallen to the lowest point since records started. Between July of 2025 and 2026 the Amazon Basin lost 1,288 square miles of forest, which is 42% less than the year before.",
-      "source": "Good News Network",
-      "published": "2026-12-30",
-      "link": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+      "summary": "On a steep hillside on Anjouan in the Comoros, farmers are choosing the trees that get planted, and the roots now hold soil that heavy rains used to wash away. One farmer says he has gained land because the erosion has stopped.",
+      "source": "Mongabay",
+      "published": "2027-01-01",
+      "link": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
       "translations": {
         "zh": {
-          "title": "2026年巴西两大关键生态系统的森林砍伐降至有记录以来最低水平",
-          "summary": "巴西亚马孙和塞拉多的森林流失已降至有记录以来的最低点。从2025年7月到2026年7月，亚马孙盆地损失了1,288平方英里森林，比前一年减少了42%。"
+          "title": "在科摩罗，农民亲自挑选树种，造林工作扎下了根",
+          "summary": "在科摩罗安儒昂岛的一处陡峭山坡上，农民们自己选择要种下的树木，如今树根牢牢固住了过去被暴雨冲走的泥土。一位农民说，由于水土流失已经停止，他的土地变多了。"
         },
         "bn": {
-          "title": "২০২৬ সালে ব্রাজিলের দুটি গুরুত্বপূর্ণ বাস্তুতন্ত্রে বন উজাড় রেকর্ডের সর্বনিম্ন পর্যায়ে নেমেছে",
-          "summary": "ব্রাজিলের আমাজন ও সেরাদোতে বনক্ষয় রেকর্ড শুরুর পর থেকে সবচেয়ে কম হয়েছে। ২০২৫ সালের জুলাই থেকে ২০২৬ সালের মধ্যে আমাজন অববাহিকা ১,২৮৮ বর্গমাইল বন হারিয়েছে, যা আগের বছরের তুলনায় ৪২ শতাংশ কম।"
+          "title": "কোমোরোসে কৃষকরাই গাছ বেছে নেওয়ায় বনায়নের শিকড় গভীরে যাচ্ছে",
+          "summary": "কোমোরোসের আনজুয়ান দ্বীপের একটি খাড়া পাহাড়ি ঢালে কৃষকরা নিজেরাই বেছে নিচ্ছেন কোন গাছ লাগানো হবে, আর সেই গাছের শিকড় এখন এমন মাটি ধরে রাখছে, যা আগে ভারী বৃষ্টিতে ধুয়ে যেত। একজন কৃষক বলেন, ক্ষয় বন্ধ হয়ে যাওয়ায় তাঁর জমি বেড়েছে।"
         },
         "de": {
-          "title": "Abholzung in zwei wichtigen Ökosystemen Brasiliens sinkt 2026 auf den niedrigsten Stand seit Beginn der Aufzeichnungen",
-          "summary": "Der Waldverlust im brasilianischen Amazonasgebiet und im Cerrado ist auf den niedrigsten Wert seit Beginn der Aufzeichnungen gefallen. Zwischen Juli 2025 und 2026 verlor das Amazonasbecken 1.288 Quadratmeilen Wald, das sind 42 % weniger als im Jahr davor."
+          "title": "Auf den Komoren schlägt die Aufforstung Wurzeln, weil Bauern die Bäume auswählen",
+          "summary": "An einem steilen Hang auf Anjouan auf den Komoren wählen die Bauern selbst aus, welche Bäume gepflanzt werden, und die Wurzeln halten nun den Boden fest, den starke Regenfälle früher weggespült haben. Ein Bauer sagt, er habe Land gewonnen, weil die Erosion aufgehört hat."
         },
         "hi": {
-          "title": "2026 में ब्राज़ील के दो अहम पारिस्थितिक तंत्रों में वनों की कटाई रिकॉर्ड के सबसे निचले स्तर पर",
-          "summary": "ब्राज़ील के अमेज़न और सेराडो में वन हानि रिकॉर्ड शुरू होने के बाद से सबसे निचले स्तर पर आ गई है। जुलाई 2025 से 2026 के बीच अमेज़न बेसिन में 1,288 वर्ग मील जंगल कम हुआ, जो पिछले वर्ष से 42% कम है।"
+          "title": "कोमोरोस में किसान पेड़ चुनते हैं, तो वनीकरण की जड़ें जमती हैं",
+          "summary": "कोमोरोस के अंजुआन द्वीप की एक खड़ी पहाड़ी पर किसान खुद तय कर रहे हैं कि कौन-से पेड़ लगाए जाएँ, और अब उनकी जड़ें उस मिट्टी को थामे हुए हैं जिसे भारी बारिश पहले बहा ले जाती थी। एक किसान का कहना है कि कटाव रुक जाने से उसे ज़्यादा ज़मीन मिल गई है।"
         },
         "pt": {
-          "title": "Desmatamento em dois dos ecossistemas essenciais do Brasil cai ao menor nível já registrado em 2026",
-          "summary": "A perda de floresta na Amazônia e no Cerrado do Brasil caiu ao ponto mais baixo desde o início dos registros. Entre julho de 2025 e 2026, a Bacia Amazônica perdeu 1.288 milhas quadradas de floresta, o que representa 42% a menos do que no ano anterior."
+          "title": "Nas Comores, o reflorestamento cria raízes quando os agricultores escolhem as árvores",
+          "summary": "Numa encosta íngreme de Anjouan, nas Comores, os agricultores estão escolhendo as árvores que são plantadas, e as raízes agora seguram o solo que as chuvas fortes costumavam levar. Um agricultor diz que ganhou terra porque a erosão parou."
         },
         "ja": {
-          "title": "2026年、ブラジルの重要な2つの生態系で森林破壊が過去最低の水準に",
-          "summary": "ブラジルのアマゾンとセラードでの森林の消失が、記録開始以来の最低水準にまで減りました。2025年7月から2026年の間に、アマゾン盆地で失われた森林は1,288平方マイルで、前年より42%少なくなっています。"
+          "title": "コモロで、農家が木を選ぶことで植林が根づいている",
+          "summary": "コモロのアンジュアン島の急な斜面では、農家が植える木を自分たちで選んでいて、以前は豪雨で流されていた土を、今では木の根がつなぎとめています。ある農家は、浸食が止まったおかげで土地が増えたと話しています。"
         },
         "es": {
-          "title": "La deforestación en dos de los ecosistemas más importantes de Brasil baja en 2026 al nivel más bajo registrado",
-          "summary": "La pérdida de bosque en la Amazonía y el Cerrado de Brasil ha caído al punto más bajo desde que existen registros. Entre julio de 2025 y 2026, la cuenca del Amazonas perdió 1288 millas cuadradas de bosque, un 42 % menos que el año anterior."
+          "title": "En las Comoras, la reforestación echa raíces cuando los agricultores eligen los árboles",
+          "summary": "En una ladera empinada de Anjouan, en las Comoras, los agricultores eligen los árboles que se plantan, y ahora las raíces sujetan el suelo que las fuertes lluvias solían arrastrar. Un agricultor dice que ha ganado terreno porque la erosión se ha detenido."
         },
         "ru": {
-          "title": "Обезлесение в двух важнейших экосистемах Бразилии в 2026 году снизилось до самого низкого уровня за всю историю наблюдений",
-          "summary": "Потери леса в бразильской Амазонии и Серраду упали до самой низкой отметки с начала наблюдений. С июля 2025 по июль 2026 года бассейн Амазонки потерял 1288 квадратных миль леса, что на 42 % меньше, чем годом ранее."
+          "title": "На Коморах лесовосстановление приживается, когда деревья выбирают сами фермеры",
+          "summary": "На крутом склоне на острове Анжуан на Коморах фермеры сами выбирают, какие деревья сажать, и теперь корни удерживают почву, которую раньше смывали сильные дожди. Один фермер говорит, что у него стало больше земли, потому что эрозия прекратилась."
         },
         "it": {
-          "title": "Nel 2026 la deforestazione in due ecosistemi cruciali del Brasile scende al livello più basso mai registrato",
-          "summary": "La perdita di foresta nell'Amazzonia e nel Cerrado brasiliani è scesa al punto più basso da quando esistono i rilevamenti. Tra luglio 2025 e luglio 2026 il bacino amazzonico ha perso 1.288 miglia quadrate di foresta, il 42% in meno rispetto all'anno precedente."
+          "title": "Alle Comore la riforestazione mette radici quando sono gli agricoltori a scegliere gli alberi",
+          "summary": "Su un ripido pendio di Anjouan, alle Comore, gli agricoltori scelgono gli alberi da piantare, e ora le radici trattengono il terreno che le forti piogge di solito portavano via. Un agricoltore racconta di aver guadagnato terra perché l'erosione si è fermata."
         },
         "ar": {
-          "title": "تباطؤ إزالة الغابات في نظامين بيئيين حيويين في البرازيل إلى أدنى مستوى مسجّل في عام 2026",
-          "summary": "انخفض فقدان الغابات في الأمازون والسيرادو في البرازيل إلى أدنى مستوى منذ بدء التسجيل. وبين يوليو 2025 ويوليو 2026 فقد حوض الأمازون 1,288 ميلاً مربعاً من الغابات، أي أقل بنسبة 42% عن العام السابق."
+          "title": "في جزر القمر، إعادة التشجير تترسخ حين يختار المزارعون الأشجار",
+          "summary": "على سفح تلة شديد الانحدار في جزيرة أنجوان بجزر القمر، يختار المزارعون الأشجار التي تُزرع، وباتت جذورها تُمسك التربة التي كانت الأمطار الغزيرة تجرفها. ويقول أحد المزارعين إنه كسب أرضًا لأن التعرية توقفت."
         },
         "id": {
-          "title": "Deforestasi di Dua Ekosistem Penting Brasil Melambat ke Level Terendah dalam Catatan pada 2026",
-          "summary": "Hilangnya hutan di Amazon dan Cerrado di Brasil turun ke titik terendah sejak pencatatan dimulai. Antara Juli 2025 dan 2026, Cekungan Amazon kehilangan 1.288 mil persegi hutan, yaitu 42% lebih sedikit dibandingkan tahun sebelumnya."
+          "title": "Di Komoro, reboisasi berakar ketika para petani memilih pohonnya",
+          "summary": "Di lereng curam di Anjouan, Komoro, para petani memilih pohon yang akan ditanam, dan akarnya kini menahan tanah yang dulu hanyut dibawa hujan deras. Seorang petani mengatakan ia mendapat tambahan lahan karena erosi sudah berhenti."
         },
         "fr": {
-          "title": "En 2026, la déforestation de deux écosystèmes essentiels du Brésil ralentit jusqu'à son niveau le plus bas jamais enregistré",
-          "summary": "La perte de forêt dans l'Amazonie et le Cerrado brésiliens est tombée à son niveau le plus bas depuis le début des relevés. Entre juillet 2025 et 2026, le bassin amazonien a perdu 1 288 miles carrés de forêt, soit 42 % de moins que l'année précédente."
+          "title": "Aux Comores, le reboisement prend racine quand les agriculteurs choisissent les arbres",
+          "summary": "Sur une colline escarpée d'Anjouan, aux Comores, les agriculteurs choisissent les arbres qui sont plantés, et leurs racines retiennent désormais la terre que les fortes pluies emportaient autrefois. Un agriculteur affirme avoir gagné du terrain parce que l'érosion s'est arrêtée."
         },
         "ur": {
-          "title": "2026 میں برازیل کے دو اہم ماحولیاتی نظاموں میں جنگلات کی کٹائی ریکارڈ کی کم ترین سطح پر آ گئی",
-          "summary": "برازیل کے ایمیزون اور سیراڈو میں جنگلات کا نقصان ریکارڈ شروع ہونے کے بعد سے سب سے کم سطح پر آ گیا ہے۔ جولائی 2025 سے 2026 کے درمیان ایمیزون طاس میں 1,288 مربع میل جنگل ختم ہوا، جو پچھلے سال سے 42 فیصد کم ہے۔"
+          "title": "کوموروس میں شجرکاری کی جڑیں تب مضبوط ہوئیں جب کسانوں نے خود درخت چنے",
+          "summary": "کوموروس کے جزیرے انجوان کی ایک ڈھلوانی پہاڑی پر کسان خود وہ درخت چن رہے ہیں جو لگائے جاتے ہیں، اور ان کی جڑیں اب اس مٹی کو تھامے ہوئے ہیں جسے پہلے تیز بارشیں بہا لے جاتی تھیں۔ ایک کسان کا کہنا ہے کہ کٹاؤ رک جانے کی وجہ سے اس کی زمین بڑھ گئی ہے۔"
         }
       }
     },
     {
-      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
-      "summary": "Researchers found that an easy blood test spotted a key sign of Alzheimer's disease and steered doctors to the right diagnosis in about three out of four cases they had first misjudged. With FDA clearance, it may give patients answers earlier, so treatment can begin at the most helpful time.",
+      "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+      "summary": "Private landowners in a South African region known for its extraordinary plants volunteered their properties this year to help create new protected areas. About 70% of the roughly 9,500 plant species there are found nowhere else on Earth.",
+      "source": "Good News Network",
+      "published": "2026-12-31",
+      "link": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "translations": {
+        "zh": {
+          "title": "南非“花卉王国”的私人土地所有者自愿将土地用于保护",
+          "summary": "在南非一个以奇特植物闻名的地区，私人土地所有者今年自愿拿出自己的土地，帮助建立新的保护区。那里约9500种植物中，大约70%在地球上其他地方都找不到。"
+        },
+        "bn": {
+          "title": "দক্ষিণ আফ্রিকার ‘ফুলের রাজ্যে’ বেসরকারি জমির মালিকরা স্বেচ্ছায় সংরক্ষণে জমি দিচ্ছেন",
+          "summary": "অসাধারণ উদ্ভিদের জন্য পরিচিত দক্ষিণ আফ্রিকার একটি অঞ্চলে বেসরকারি জমির মালিকরা এ বছর নতুন সংরক্ষিত এলাকা গড়তে সাহায্য করার জন্য স্বেচ্ছায় নিজেদের জমি দিয়েছেন। সেখানকার প্রায় ৯,৫০০ উদ্ভিদ প্রজাতির প্রায় ৭০ শতাংশ পৃথিবীর আর কোথাও পাওয়া যায় না।"
+        },
+        "de": {
+          "title": "Private Landbesitzer im südafrikanischen „Blumenreich“ stellen ihre Grundstücke freiwillig dem Naturschutz zur Verfügung",
+          "summary": "Private Landbesitzer in einer südafrikanischen Region, die für ihre außergewöhnlichen Pflanzen bekannt ist, haben in diesem Jahr freiwillig ihre Grundstücke zur Verfügung gestellt, um neue Schutzgebiete zu schaffen. Etwa 70 % der rund 9.500 dortigen Pflanzenarten gibt es nirgendwo sonst auf der Erde."
+        },
+        "hi": {
+          "title": "दक्षिण अफ़्रीका के 'फूलों के साम्राज्य' में निजी भूस्वामियों ने अपनी ज़मीन संरक्षण के लिए स्वेच्छा से दी",
+          "summary": "अपने असाधारण पौधों के लिए जाने जाने वाले दक्षिण अफ़्रीका के एक क्षेत्र में निजी भूस्वामियों ने इस साल नए संरक्षित क्षेत्र बनाने में मदद के लिए स्वेच्छा से अपनी ज़मीन दी। वहाँ पाई जाने वाली लगभग 9,500 पौधों की प्रजातियों में से करीब 70% पृथ्वी पर और कहीं नहीं मिलतीं।"
+        },
+        "pt": {
+          "title": "Proprietários privados no “Reino das Flores” da África do Sul oferecem voluntariamente suas terras à conservação",
+          "summary": "Proprietários privados de uma região sul-africana conhecida por suas plantas extraordinárias ofereceram voluntariamente suas terras este ano para ajudar a criar novas áreas protegidas. Cerca de 70% das aproximadamente 9.500 espécies de plantas de lá não existem em nenhum outro lugar da Terra."
+        },
+        "ja": {
+          "title": "南アフリカの「花の王国」で、民間の土地所有者が自らの土地を保全のために提供",
+          "summary": "並外れた植物で知られる南アフリカの地域で、民間の土地所有者が今年、新しい保護区づくりを支えるために自らの土地を提供しました。そこに生育するおよそ9,500種の植物のうち、約70%は地球上でほかに見られません。"
+        },
+        "es": {
+          "title": "Propietarios privados del «Reino de las Flores» de Sudáfrica ofrecen voluntariamente sus tierras a la conservación",
+          "summary": "Propietarios privados de una región sudafricana conocida por sus extraordinarias plantas ofrecieron voluntariamente sus terrenos este año para ayudar a crear nuevas áreas protegidas. Cerca del 70 % de las aproximadamente 9500 especies de plantas de allí no se encuentra en ningún otro lugar de la Tierra."
+        },
+        "ru": {
+          "title": "Частные землевладельцы «Цветочного королевства» Южной Африки добровольно передают свои земли под охрану природы",
+          "summary": "Частные землевладельцы в регионе Южной Африки, известном своими необыкновенными растениями, в этом году добровольно предложили свои участки для создания новых охраняемых территорий. Около 70 % из примерно 9500 видов растений, растущих там, больше нигде на Земле не встречаются."
+        },
+        "it": {
+          "title": "Nel «Regno dei Fiori» del Sudafrica i proprietari privati offrono volontariamente le loro terre alla conservazione",
+          "summary": "Quest'anno i proprietari privati di una regione sudafricana nota per le sue piante straordinarie hanno offerto volontariamente le loro proprietà per contribuire a creare nuove aree protette. Circa il 70% delle circa 9500 specie di piante presenti lì non si trova in nessun altro luogo della Terra."
+        },
+        "ar": {
+          "title": "ملّاك أراضٍ خاصون في \"مملكة الأزهار\" بجنوب أفريقيا يتطوعون بتخصيص أراضيهم للحفاظ على الطبيعة",
+          "summary": "تطوّع ملّاك أراضٍ خاصون في منطقة بجنوب أفريقيا تشتهر بنباتاتها الاستثنائية بتخصيص أراضيهم هذا العام للمساعدة في إنشاء محميات جديدة. ونحو 70% من أنواع النباتات هناك، وعددها نحو 9500 نوع، لا توجد في أي مكان آخر على الأرض."
+        },
+        "id": {
+          "title": "Pemilik Lahan Swasta di \"Kerajaan Bunga\" Afrika Selatan Sukarela Menyerahkan Lahannya untuk Konservasi",
+          "summary": "Para pemilik lahan swasta di sebuah wilayah Afrika Selatan yang terkenal dengan tumbuhan luar biasa secara sukarela menyerahkan lahannya tahun ini untuk membantu membentuk kawasan lindung baru. Sekitar 70% dari kira-kira 9.500 spesies tumbuhan di sana tidak ditemukan di tempat lain di Bumi."
+        },
+        "fr": {
+          "title": "En Afrique du Sud, des propriétaires privés du « royaume des fleurs » offrent volontairement leurs terres à la conservation",
+          "summary": "Dans une région sud-africaine connue pour ses plantes extraordinaires, des propriétaires privés ont proposé volontairement leurs terres cette année pour aider à créer de nouvelles aires protégées. Environ 70 % des quelque 9 500 espèces de plantes qui y vivent n'existent nulle part ailleurs sur Terre."
+        },
+        "ur": {
+          "title": "جنوبی افریقہ کی «پھولوں کی بادشاہت» میں نجی زمین مالکان نے اپنی جائیدادیں تحفظ کے لیے پیش کر دیں",
+          "summary": "جنوبی افریقہ کے ایک ایسے خطے میں، جو اپنے غیر معمولی پودوں کے لیے مشہور ہے، نجی زمین مالکان نے اس سال نئے محفوظ علاقے بنانے میں مدد کے لیے اپنی جائیدادیں رضاکارانہ طور پر پیش کیں۔ وہاں پائی جانے والی تقریباً 9,500 اقسام کے پودوں میں سے تقریباً 70 فیصد زمین پر کہیں اور نہیں پائے جاتے۔"
+        }
+      }
+    },
+    {
+      "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+      "summary": "A conservation approach that blends long-term public and private funding is being used in Canada's North to back Indigenous-led work. It aims to replace a patchwork of small grants that run out every few years.",
+      "source": "Mongabay",
+      "published": "2026-12-31",
+      "link": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+      "translations": {
+        "zh": {
+          "title": "“这就是原住民主权的体现”：加拿大北部保护工作的新模式",
+          "summary": "加拿大北部正在采用一种结合长期公共资金和私人资金的保护方式，来支持由原住民主导的工作。这种方式旨在取代每隔几年就会用完的零散小额资助。"
+        },
+        "bn": {
+          "title": "‘এটাই আদিবাসী সার্বভৌমত্বের কাজ’: কানাডার উত্তরাঞ্চলে সংরক্ষণের নতুন মডেল",
+          "summary": "আদিবাসীদের নেতৃত্বে চলা কাজকে সমর্থন দিতে কানাডার উত্তরাঞ্চলে দীর্ঘমেয়াদি সরকারি ও বেসরকারি তহবিল একসঙ্গে ব্যবহার করে একটি সংরক্ষণ পদ্ধতি চালু হচ্ছে। এর লক্ষ্য হলো প্রতি কয়েক বছরে শেষ হয়ে যাওয়া ছোট ছোট অনুদানের বিক্ষিপ্ত ব্যবস্থার জায়গা নেওয়া।"
+        },
+        "de": {
+          "title": "„Das ist indigene Souveränität in der Praxis“: Ein neues Modell für den Naturschutz im Norden Kanadas",
+          "summary": "Im Norden Kanadas wird ein Naturschutzansatz eingesetzt, der langfristige öffentliche und private Finanzierung verbindet, um Projekte unter indigener Führung zu unterstützen. Er soll an die Stelle eines Flickenteppichs kleiner Zuschüsse treten, die alle paar Jahre auslaufen."
+        },
+        "hi": {
+          "title": "'यही है काम करती हुई मूलनिवासी संप्रभुता': कनाडा के उत्तरी हिस्से में संरक्षण का नया मॉडल",
+          "summary": "कनाडा के उत्तरी हिस्से में मूलनिवासियों के नेतृत्व वाले काम को सहारा देने के लिए ऐसा संरक्षण तरीका अपनाया जा रहा है, जिसमें दीर्घकालिक सार्वजनिक और निजी धन को मिलाया जाता है। इसका उद्देश्य हर कुछ वर्षों में खत्म हो जाने वाले छोटे अनुदानों के बिखरे सिलसिले की जगह लेना है।"
+        },
+        "pt": {
+          "title": "“Isto é a soberania indígena em ação”: um novo modelo de conservação no Norte do Canadá",
+          "summary": "Uma abordagem de conservação que combina financiamento público e privado de longo prazo está sendo usada no Norte do Canadá para apoiar o trabalho liderado por povos indígenas. O objetivo é substituir um conjunto desarticulado de pequenos subsídios que acabam a cada poucos anos."
+        },
+        "ja": {
+          "title": "「これこそ先住民の主権が働く姿」:カナダ北部の新しい保全モデル",
+          "summary": "カナダ北部では、長期的な公的資金と民間資金を組み合わせた保全の手法が、先住民が主導する取り組みを支えるために使われています。数年ごとに尽きてしまう小口の助成金が寄せ集まった状態に代わるものを目指しています。"
+        },
+        "es": {
+          "title": "«Esto es soberanía indígena en acción»: un nuevo modelo de conservación en el norte de Canadá",
+          "summary": "En el norte de Canadá se está usando un enfoque de conservación que combina financiación pública y privada a largo plazo para respaldar el trabajo dirigido por pueblos indígenas. Su objetivo es sustituir un mosaico de pequeñas subvenciones que se agotan cada pocos años."
+        },
+        "ru": {
+          "title": "«Это суверенитет коренных народов в действии»: новая модель охраны природы на севере Канады",
+          "summary": "На севере Канады применяют подход к охране природы, который сочетает долгосрочное государственное и частное финансирование для поддержки работы, которую возглавляют коренные народы. Он призван заменить набор мелких грантов, которые заканчиваются каждые несколько лет."
+        },
+        "it": {
+          "title": "«Questa è sovranità indigena in azione»: un nuovo modello di conservazione nel Nord del Canada",
+          "summary": "Nel Nord del Canada si usa un approccio alla conservazione che unisce finanziamenti pubblici e privati a lungo termine per sostenere il lavoro guidato dalle popolazioni indigene. L'obiettivo è sostituire un mosaico di piccole sovvenzioni che si esauriscono ogni pochi anni."
+        },
+        "ar": {
+          "title": "\"هذه هي سيادة السكان الأصليين في العمل\": نموذج جديد للحفاظ على الطبيعة في شمال كندا",
+          "summary": "يُستخدم في شمال كندا نهج للحفاظ على الطبيعة يجمع بين تمويل عام وخاص طويل الأمد لدعم الأعمال التي يقودها السكان الأصليون. ويهدف إلى أن يحل محل مجموعة متفرقة من المنح الصغيرة التي تنفد كل بضع سنوات."
+        },
+        "id": {
+          "title": "\"Inilah kedaulatan Masyarakat Adat yang nyata\": Model baru konservasi di Utara Kanada",
+          "summary": "Pendekatan konservasi yang memadukan pendanaan publik dan swasta jangka panjang digunakan di Utara Kanada untuk mendukung kerja yang dipimpin Masyarakat Adat. Tujuannya menggantikan kumpulan hibah kecil yang habis setiap beberapa tahun."
+        },
+        "fr": {
+          "title": "« C'est la souveraineté autochtone à l'œuvre » : un nouveau modèle de conservation dans le Nord du Canada",
+          "summary": "Une approche de conservation qui associe un financement public et privé à long terme est utilisée dans le Nord du Canada pour soutenir les initiatives dirigées par les peuples autochtones. Elle vise à remplacer un patchwork de petites subventions qui s'épuisent tous les quelques ans."
+        },
+        "ur": {
+          "title": "«یہ مقامی خودمختاری کا عملی مظاہرہ ہے»: کینیڈا کے شمال میں تحفظِ ماحول کا نیا نمونہ",
+          "summary": "کینیڈا کے شمال میں تحفظ کا ایک ایسا طریقہ اپنایا جا رہا ہے جو طویل مدتی سرکاری اور نجی فنڈنگ کو ملاتا ہے، تاکہ مقامی لوگوں کی قیادت میں ہونے والے کام کی مدد کی جا سکے۔ اس کا مقصد چھوٹی چھوٹی گرانٹس کے اس بکھرے ہوئے سلسلے کی جگہ لینا ہے جو ہر چند سال بعد ختم ہو جاتی ہیں۔"
+        }
+      }
+    },
+    {
+      "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+      "summary": "Researchers studied tree rings from 144 tree species across 500 forests and found that trees have become markedly more efficient at photosynthesis since 1901. Their analysis points to trees absorbing 25% more carbon than a century ago.",
+      "source": "Good News Network",
+      "published": "2026-12-31",
+      "link": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+      "translations": {
+        "zh": {
+          "title": "100年分析显示，如今树木吸收的碳比一个世纪前多25%",
+          "summary": "研究人员研究了500片森林中144个树种的年轮，发现自1901年以来，树木的光合作用效率明显提高。分析表明，树木吸收的碳比一个世纪前多了25%。"
+        },
+        "bn": {
+          "title": "১০০ বছরের বিশ্লেষণ: এক শতাব্দী আগের চেয়ে এখন গাছ ২৫ শতাংশ বেশি কার্বন শোষণ করছে",
+          "summary": "গবেষকরা ৫০০টি বনের ১৪৪টি গাছের প্রজাতির বার্ষিক বলয় পরীক্ষা করে দেখেছেন, ১৯০১ সাল থেকে গাছের সালোকসংশ্লেষণের দক্ষতা উল্লেখযোগ্যভাবে বেড়েছে। তাঁদের বিশ্লেষণ অনুযায়ী, এক শতাব্দী আগের তুলনায় গাছ এখন ২৫ শতাংশ বেশি কার্বন শোষণ করছে।"
+        },
+        "de": {
+          "title": "Bäume nehmen heute 25 % mehr Kohlenstoff auf als vor einem Jahrhundert, zeigt eine 100-Jahres-Analyse",
+          "summary": "Forschende untersuchten die Jahresringe von 144 Baumarten in 500 Wäldern und stellten fest, dass Bäume seit 1901 deutlich effizienter Photosynthese betreiben. Ihre Analyse deutet darauf hin, dass Bäume 25 % mehr Kohlenstoff aufnehmen als vor einem Jahrhundert."
+        },
+        "hi": {
+          "title": "100 साल के विश्लेषण से पता चला: पेड़ अब एक सदी पहले की तुलना में 25% ज़्यादा कार्बन सोख रहे हैं",
+          "summary": "शोधकर्ताओं ने 500 जंगलों की 144 वृक्ष प्रजातियों के वलयों का अध्ययन किया और पाया कि 1901 के बाद से पेड़ प्रकाश संश्लेषण में काफ़ी अधिक कुशल हो गए हैं। उनका विश्लेषण बताता है कि पेड़ अब एक सदी पहले की तुलना में 25% ज़्यादा कार्बन सोख रहे हैं।"
+        },
+        "pt": {
+          "title": "Análise de 100 anos mostra que as árvores absorvem hoje 25% mais carbono do que há um século",
+          "summary": "Pesquisadores estudaram os anéis de crescimento de 144 espécies de árvores em 500 florestas e descobriram que as árvores se tornaram muito mais eficientes na fotossíntese desde 1901. A análise indica que as árvores absorvem 25% mais carbono do que há um século."
+        },
+        "ja": {
+          "title": "100年の分析で判明、木は1世紀前より25%多くの炭素を吸収している",
+          "summary": "研究者たちは、500の森林にある144種の樹木の年輪を調べ、1901年以降、木の光合成の効率が著しく高まっていることを見いだしました。分析によると、木は1世紀前より25%多くの炭素を吸収しています。"
+        },
+        "es": {
+          "title": "Los árboles absorben ahora un 25 % más de carbono que hace un siglo, según un análisis de 100 años",
+          "summary": "Un grupo de investigadores estudió los anillos de 144 especies de árboles en 500 bosques y descubrió que, desde 1901, los árboles se han vuelto notablemente más eficientes en la fotosíntesis. Su análisis indica que los árboles absorben un 25 % más de carbono que hace un siglo."
+        },
+        "ru": {
+          "title": "Деревья поглощают на 25 % больше углерода, чем сто лет назад, показал анализ за 100 лет",
+          "summary": "Исследователи изучили годичные кольца 144 видов деревьев в 500 лесах и обнаружили, что с 1901 года деревья стали заметно эффективнее в фотосинтезе. Их анализ показывает, что деревья поглощают на 25 % больше углерода, чем сто лет назад."
+        },
+        "it": {
+          "title": "Gli alberi assorbono il 25% di carbonio in più rispetto a un secolo fa, mostra un'analisi di 100 anni",
+          "summary": "I ricercatori hanno studiato gli anelli di crescita di 144 specie di alberi in 500 foreste e hanno scoperto che dal 1901 gli alberi sono diventati decisamente più efficienti nella fotosintesi. La loro analisi indica che gli alberi assorbono il 25% di carbonio in più rispetto a un secolo fa."
+        },
+        "ar": {
+          "title": "الأشجار تمتص الآن كربونًا أكثر بنسبة 25% مما قبل قرن، وفق تحليل يمتد 100 عام",
+          "summary": "درس باحثون حلقات النمو في 144 نوعًا من الأشجار عبر 500 غابة، ووجدوا أن الأشجار أصبحت أكثر كفاءة بوضوح في التمثيل الضوئي منذ عام 1901. ويشير تحليلهم إلى أن الأشجار تمتص كربونًا أكثر بنسبة 25% مما كانت تمتصه قبل قرن."
+        },
+        "id": {
+          "title": "Pohon Kini Menyerap Karbon 25% Lebih Banyak daripada Seabad Lalu, Menurut Analisis 100 Tahun",
+          "summary": "Para peneliti mempelajari cincin pohon dari 144 spesies pohon di 500 hutan dan menemukan bahwa pohon menjadi jauh lebih efisien dalam berfotosintesis sejak 1901. Analisis mereka menunjukkan pohon menyerap karbon 25% lebih banyak daripada seabad lalu."
+        },
+        "fr": {
+          "title": "Les arbres absorbent aujourd'hui 25 % de carbone de plus qu'il y a un siècle, selon une analyse sur 100 ans",
+          "summary": "Des chercheurs ont étudié les cernes de 144 espèces d'arbres dans 500 forêts et constaté que les arbres sont devenus nettement plus efficaces en photosynthèse depuis 1901. Leur analyse indique que les arbres absorbent 25 % de carbone de plus qu'il y a un siècle."
+        },
+        "ur": {
+          "title": "ایک سو سالہ تجزیے کے مطابق درخت اب ایک صدی پہلے کے مقابلے میں 25 فیصد زیادہ کاربن جذب کر رہے ہیں",
+          "summary": "محققین نے 500 جنگلات کے 144 اقسام کے درختوں کے تنوں کے حلقوں کا مطالعہ کیا اور پایا کہ 1901 کے بعد سے درخت ضیائی تالیف میں نمایاں طور پر زیادہ مؤثر ہو گئے ہیں۔ ان کا تجزیہ بتاتا ہے کہ درخت ایک صدی پہلے کے مقابلے میں 25 فیصد زیادہ کاربن جذب کر رہے ہیں۔"
+        }
+      }
+    },
+    {
+      "title": "Gaza farmers slowly return to damaged fields",
+      "summary": "Farmers in the Gaza Strip are slowly getting small areas of damaged cropland producing again. They are doing this even though farm infrastructure was badly destroyed and access to their land is still restricted.",
+      "source": "UN News",
+      "published": "2026-12-31",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+      "translations": {
+        "zh": {
+          "title": "加沙的农民慢慢回到受损的农田",
+          "summary": "加沙地带的农民正在慢慢让一小片一小片受损的农田重新产出。尽管农业基础设施遭到严重破坏，他们前往自己土地的通道仍然受限，他们还是这样做了。"
+        },
+        "bn": {
+          "title": "ক্ষতিগ্রস্ত খেতে ধীরে ধীরে ফিরছেন গাজার কৃষকরা",
+          "summary": "গাজা উপত্যকার কৃষকরা ক্ষতিগ্রস্ত ফসলি জমির ছোট ছোট অংশে ধীরে ধীরে আবার ফসল ফলাচ্ছেন। কৃষির অবকাঠামো ভীষণভাবে ধ্বংস হয়ে যাওয়া এবং নিজেদের জমিতে যাওয়ার পথ এখনও সীমিত থাকা সত্ত্বেও তাঁরা এটা করছেন।"
+        },
+        "de": {
+          "title": "Bauern im Gazastreifen kehren langsam auf beschädigte Felder zurück",
+          "summary": "Bauern im Gazastreifen bringen kleine Flächen beschädigten Ackerlands langsam wieder zum Tragen. Sie tun dies, obwohl die landwirtschaftliche Infrastruktur schwer zerstört wurde und der Zugang zu ihrem Land weiterhin eingeschränkt ist."
+        },
+        "hi": {
+          "title": "गाज़ा के किसान धीरे-धीरे क्षतिग्रस्त खेतों में लौट रहे हैं",
+          "summary": "गाज़ा पट्टी के किसान क्षतिग्रस्त खेतों के छोटे-छोटे हिस्सों में धीरे-धीरे फिर से उपज लेने लगे हैं। वे ऐसा तब कर रहे हैं जब खेती का बुनियादी ढाँचा बुरी तरह नष्ट हो चुका है और उनकी ज़मीन तक पहुँच अब भी सीमित है।"
+        },
+        "pt": {
+          "title": "Agricultores de Gaza voltam aos poucos aos campos danificados",
+          "summary": "Agricultores da Faixa de Gaza estão, aos poucos, voltando a fazer produzir pequenas áreas de terras cultiváveis danificadas. Fazem isso mesmo com a infraestrutura agrícola gravemente destruída e com o acesso às suas terras ainda restrito."
+        },
+        "ja": {
+          "title": "ガザの農家、傷ついた畑へ少しずつ戻る",
+          "summary": "ガザ地区の農家は、被害を受けた農地のごく一部で、少しずつ再び作物を育て始めています。農業用のインフラがひどく破壊され、農地へのアクセスも今なお制限されている中での取り組みです。"
+        },
+        "es": {
+          "title": "Los agricultores de Gaza vuelven poco a poco a sus campos dañados",
+          "summary": "Los agricultores de la Franja de Gaza van logrando poco a poco que pequeñas zonas de cultivo dañadas vuelvan a producir. Lo hacen aunque la infraestructura agrícola quedó gravemente destruida y el acceso a sus tierras sigue restringido."
+        },
+        "ru": {
+          "title": "Фермеры Газы постепенно возвращаются на повреждённые поля",
+          "summary": "Фермеры в секторе Газа понемногу возвращают к жизни небольшие участки повреждённых пахотных земель. Они делают это, несмотря на то, что сельскохозяйственная инфраструктура сильно разрушена, а доступ к их земле по-прежнему ограничен."
+        },
+        "it": {
+          "title": "Gli agricoltori di Gaza tornano lentamente ai campi danneggiati",
+          "summary": "Gli agricoltori della Striscia di Gaza stanno lentamente riuscendo a far produrre di nuovo piccole aree di terreno agricolo danneggiato. Lo fanno anche se le infrastrutture agricole sono state gravemente distrutte e l'accesso alle loro terre è ancora limitato."
+        },
+        "ar": {
+          "title": "مزارعو غزة يعودون ببطء إلى حقولهم المتضررة",
+          "summary": "يعمل المزارعون في قطاع غزة ببطء على إعادة الإنتاج إلى مساحات صغيرة من الأراضي الزراعية المتضررة. ويفعلون ذلك رغم أن البنية التحتية الزراعية دُمرت بشدة وأن الوصول إلى أراضيهم لا يزال مقيدًا."
+        },
+        "id": {
+          "title": "Petani Gaza perlahan kembali ke ladang yang rusak",
+          "summary": "Para petani di Jalur Gaza perlahan-lahan mulai kembali menghasilkan panen di lahan pertanian rusak yang luasnya masih kecil. Mereka melakukannya meskipun infrastruktur pertanian hancur parah dan akses ke lahan mereka masih dibatasi."
+        },
+        "fr": {
+          "title": "À Gaza, les agriculteurs retournent peu à peu dans leurs champs endommagés",
+          "summary": "Dans la bande de Gaza, des agriculteurs parviennent peu à peu à remettre en production de petites parcelles de terres cultivées endommagées. Ils y arrivent alors que les infrastructures agricoles ont été gravement détruites et que l'accès à leurs terres reste restreint."
+        },
+        "ur": {
+          "title": "غزہ کے کسان آہستہ آہستہ اپنے تباہ شدہ کھیتوں کی طرف لوٹ رہے ہیں",
+          "summary": "غزہ کی پٹی کے کسان تباہ شدہ زرعی زمین کے چھوٹے چھوٹے حصوں کو آہستہ آہستہ دوبارہ پیداوار کے قابل بنا رہے ہیں۔ وہ یہ کام اس کے باوجود کر رہے ہیں کہ زرعی ڈھانچہ بری طرح تباہ ہو چکا ہے اور ان کی زمین تک رسائی اب بھی محدود ہے۔"
+        }
+      }
+    },
+    {
+      "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+      "summary": "Scientists in Brazil have recognised a new species of underground, snake-like amphibian. Specimens of it had been mistaken for another species since as early as 1902.",
       "source": "ScienceDaily",
-      "published": "2026-12-30",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "published": "2026-12-31",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
       "translations": {
         "zh": {
-          "title": "一项简单的血液检测可发现四分之三的阿尔茨海默病诊断错误",
-          "summary": "研究人员发现，一种简便的血液检测能够识别阿尔茨海默病的一个关键迹象，在医生最初误判的病例中，约有四分之三因此得到了正确诊断。这项检测已获得美国食品药品监督管理局的批准，或许能让患者更早得到答案，从而在最有帮助的时机开始治疗。"
+          "title": "这种神秘的“盲蛇”在众目睽睽之下隐藏了120多年",
+          "summary": "巴西的科学家确认了一个新物种，它是一种生活在地下、形似蛇的两栖动物。早在1902年，它的标本就被误认为是另一个物种。"
         },
         "bn": {
-          "title": "একটি সহজ রক্তপরীক্ষায় আলঝাইমারের ভুল রোগনির্ণয়ের চারটির মধ্যে তিনটি ধরা পড়ে",
-          "summary": "গবেষকরা দেখেছেন, একটি সহজ রক্তপরীক্ষা আলঝাইমার রোগের একটি গুরুত্বপূর্ণ লক্ষণ শনাক্ত করেছে এবং প্রথমে ভুল বিচার করা প্রায় চারটির মধ্যে তিনটি ক্ষেত্রে চিকিৎসকদের সঠিক রোগনির্ণয়ে পৌঁছাতে সাহায্য করেছে। এফডিএ-র অনুমোদনের ফলে এটি রোগীদের আরও আগে উত্তর দিতে পারে, ফলে সবচেয়ে উপকারী সময়ে চিকিৎসা শুরু করা সম্ভব হবে।"
+          "title": "এই রহস্যময় ‘অন্ধ সাপ’ ১২০ বছরের বেশি সময় ধরে সবার চোখের সামনেই লুকিয়ে ছিল",
+          "summary": "ব্রাজিলের বিজ্ঞানীরা মাটির নিচে বাস করা, সাপের মতো দেখতে উভচর প্রাণীর একটি নতুন প্রজাতিকে স্বীকৃতি দিয়েছেন। ১৯০২ সাল থেকেই এর নমুনাকে অন্য একটি প্রজাতি বলে ভুল করা হচ্ছিল।"
         },
         "de": {
-          "title": "Ein einfacher Bluttest erkennt drei von vier Fehldiagnosen bei Alzheimer",
-          "summary": "Forscher stellten fest, dass ein einfacher Bluttest ein wichtiges Anzeichen der Alzheimer-Krankheit aufspürte und Ärzte in etwa drei von vier zunächst falsch beurteilten Fällen zur richtigen Diagnose führte. Mit der Zulassung der FDA könnte er Patienten früher Gewissheit geben, sodass die Behandlung zum hilfreichsten Zeitpunkt beginnen kann."
+          "title": "Diese geheimnisvolle „Blindschlange“ hat sich über 120 Jahre lang direkt vor aller Augen versteckt",
+          "summary": "Wissenschaftler in Brasilien haben eine neue Art unterirdisch lebender, schlangenähnlicher Amphibien anerkannt. Exemplare davon wurden schon seit 1902 mit einer anderen Art verwechselt."
         },
         "hi": {
-          "title": "एक साधारण रक्त परीक्षण अल्ज़ाइमर निदान की चार में से तीन गलतियाँ पकड़ लेता है",
-          "summary": "शोधकर्ताओं ने पाया कि एक आसान रक्त परीक्षण ने अल्ज़ाइमर रोग का एक प्रमुख संकेत पहचाना और जिन मामलों में पहले गलत आकलन हुआ था, उनमें से लगभग तीन में से चार में डॉक्टरों को सही निदान तक पहुँचाया। FDA की मंज़ूरी के साथ यह मरीज़ों को जल्दी जवाब दे सकता है, ताकि इलाज सबसे उपयोगी समय पर शुरू हो सके।"
+          "title": "यह रहस्यमय 'अंधा साँप' 120 से अधिक वर्षों से सबके सामने छिपा हुआ था",
+          "summary": "ब्राज़ील के वैज्ञानिकों ने ज़मीन के नीचे रहने वाले साँप जैसे एक उभयचर की नई प्रजाति को मान्यता दी है। 1902 से ही इसके नमूनों को किसी दूसरी प्रजाति का समझ लिया गया था।"
         },
         "pt": {
-          "title": "Um exame de sangue simples detecta 3 em cada 4 erros de diagnóstico de Alzheimer",
-          "summary": "Pesquisadores descobriram que um exame de sangue simples identificou um sinal importante da doença de Alzheimer e levou os médicos ao diagnóstico correto em cerca de três de cada quatro casos que haviam sido avaliados erroneamente no início. Com a aprovação da FDA, ele pode dar respostas mais cedo aos pacientes, para que o tratamento comece no momento mais útil."
+          "title": "Esta misteriosa “cobra-cega” se escondeu à vista de todos por mais de 120 anos",
+          "summary": "Cientistas no Brasil reconheceram uma nova espécie de anfíbio subterrâneo com aspecto de serpente. Exemplares dela vinham sendo confundidos com outra espécie desde 1902."
         },
         "ja": {
-          "title": "簡単な血液検査で、アルツハイマー病の診断ミスの4件中3件を発見",
-          "summary": "研究者らは、簡単な血液検査がアルツハイマー病の重要な兆候を見つけ、最初に誤って判断されていた症例の約4件中3件で、医師が正しい診断にたどり着く助けになったことを明らかにしました。FDAの承認を受けており、患者がより早く答えを得て、最も効果的な時期に治療を始められるかもしれません。"
+          "title": "この謎めいた「ミミズトカゲ」は120年以上、目の前に隠れていた",
+          "summary": "ブラジルの科学者たちが、地中に暮らすヘビのような両生類の新種を認めました。この種の標本は、早くも1902年から別の種と取り違えられていました。"
         },
         "es": {
-          "title": "Un simple análisis de sangre detecta 3 de cada 4 errores de diagnóstico del alzhéimer",
-          "summary": "Los investigadores comprobaron que un análisis de sangre sencillo detectó un indicio clave del alzhéimer y llevó a los médicos al diagnóstico correcto en cerca de tres de cada cuatro casos que habían valorado mal al principio. Con la autorización de la FDA, podría dar respuestas antes a los pacientes, para que el tratamiento empiece en el momento más beneficioso."
+          "title": "Este misterioso «ciego» subterráneo lleva más de 120 años escondido a plena vista",
+          "summary": "Científicos de Brasil han reconocido una nueva especie de anfibio subterráneo con aspecto de serpiente. Sus ejemplares se habían confundido con los de otra especie desde 1902."
         },
         "ru": {
-          "title": "Простой анализ крови выявляет три из четырёх ошибок в диагностике болезни Альцгеймера",
-          "summary": "Исследователи обнаружили, что простой анализ крови выявил ключевой признак болезни Альцгеймера и помог врачам поставить верный диагноз примерно в трёх из четырёх случаев, которые сначала были оценены неверно. Благодаря одобрению FDA он, возможно, позволит пациентам получать ответы раньше, чтобы лечение могло начаться в самое подходящее время."
+          "title": "Эта загадочная «слепая змея» более 120 лет пряталась у всех на виду",
+          "summary": "Учёные в Бразилии признали новый вид подземных земноводных, похожих на змей. Его экземпляры принимали за другой вид ещё с 1902 года."
         },
         "it": {
-          "title": "Un semplice esame del sangue individua 3 errori diagnostici su 4 nell'Alzheimer",
-          "summary": "I ricercatori hanno scoperto che un semplice esame del sangue ha rilevato un segnale chiave della malattia di Alzheimer e ha guidato i medici verso la diagnosi corretta in circa tre casi su quattro che in origine erano stati valutati male. Con l'autorizzazione della FDA, potrebbe offrire risposte prima ai pazienti, così che la cura possa iniziare nel momento più utile."
+          "title": "Questo misterioso «serpente cieco» si nasconde in piena vista da oltre 120 anni",
+          "summary": "Alcuni scienziati in Brasile hanno riconosciuto una nuova specie di anfibio sotterraneo simile a un serpente. I suoi esemplari venivano scambiati per quelli di un'altra specie già dal 1902."
         },
         "ar": {
-          "title": "فحص دم بسيط يكشف 3 من كل 4 أخطاء في تشخيص مرض ألزهايمر",
-          "summary": "وجد باحثون أن فحص دم سهلاً رصد علامة رئيسية لمرض ألزهايمر ووجّه الأطباء إلى التشخيص الصحيح في نحو ثلاث من كل أربع حالات أخطؤوا تقديرها في البداية. ومع حصوله على موافقة إدارة الغذاء والدواء الأمريكية، قد يمنح المرضى إجابات أبكر، فيبدأ العلاج في الوقت الأكثر فائدة."
+          "title": "هذا \"الثعبان الأعمى\" الغامض ظل مختبئًا على مرأى من الجميع لأكثر من 120 عامًا",
+          "summary": "أقرّ علماء في البرازيل بنوع جديد من البرمائيات التي تعيش تحت الأرض وتشبه الثعابين. وكانت عينات منه قد اعتُبرت خطأً نوعًا آخر منذ عام 1902 على الأقل."
         },
         "id": {
-          "title": "Tes Darah Sederhana Menangkap 3 dari 4 Kesalahan Diagnosis Alzheimer",
-          "summary": "Para peneliti menemukan bahwa tes darah yang mudah dapat mendeteksi tanda utama penyakit Alzheimer dan mengarahkan dokter pada diagnosis yang tepat dalam sekitar tiga dari empat kasus yang awalnya salah dinilai. Dengan izin dari FDA, tes ini dapat memberi pasien jawaban lebih awal, sehingga pengobatan bisa dimulai pada waktu yang paling bermanfaat."
+          "title": "\"Ular buta\" misterius ini bersembunyi di depan mata selama lebih dari 120 tahun",
+          "summary": "Para ilmuwan di Brasil telah mengakui spesies baru amfibi bawah tanah yang menyerupai ular. Spesimennya sudah keliru dikira spesies lain sejak tahun 1902."
         },
         "fr": {
-          "title": "Une simple prise de sang détecte trois erreurs de diagnostic d'Alzheimer sur quatre",
-          "summary": "Des chercheurs ont constaté qu'une prise de sang facile a repéré un signe clé de la maladie d'Alzheimer et a orienté les médecins vers le bon diagnostic dans environ trois cas sur quatre qu'ils avaient d'abord mal évalués. Grâce à l'autorisation de la FDA, elle pourrait donner des réponses plus tôt aux patients, afin que le traitement puisse commencer au moment le plus bénéfique."
+          "title": "Ce mystérieux « serpent aveugle » se cachait à la vue de tous depuis plus de 120 ans",
+          "summary": "Des scientifiques au Brésil ont reconnu une nouvelle espèce d'amphibien souterrain à l'aspect de serpent. Des spécimens de cette espèce étaient confondus avec une autre espèce dès 1902."
         },
         "ur": {
-          "title": "خون کا ایک سادہ ٹیسٹ الزائمر کی تشخیص کی چار میں سے تین غلطیاں پکڑ لیتا ہے",
-          "summary": "محققین نے پایا کہ خون کے ایک آسان ٹیسٹ نے الزائمر کی بیماری کی ایک اہم علامت کو پکڑا اور تقریباً چار میں سے تین ایسے کیسز میں ڈاکٹروں کو درست تشخیص تک پہنچایا جن کا پہلے غلط اندازہ لگایا گیا تھا۔ ایف ڈی اے کی منظوری کے بعد یہ مریضوں کو جلد جواب دے سکتا ہے، تاکہ علاج سب سے مفید وقت پر شروع ہو سکے۔"
+          "title": "یہ پراسرار «اندھا سانپ» 120 سال سے زیادہ عرصے سے سب کی نظروں کے سامنے چھپا ہوا تھا",
+          "summary": "برازیل کے سائنس دانوں نے زیرِ زمین رہنے والے، سانپ نما جل تھلیے کی ایک نئی نوع کو تسلیم کیا ہے۔ اس کے نمونوں کو 1902 کے اوائل سے ہی کسی اور نوع سمجھ لیا گیا تھا۔"
         }
       }
     },
     {
-      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
-      "summary": "Conservationists have brought two Arabian caracals back to a reserve in Saudi Arabia, where the species had not been recorded in the northwest since the 90s. It is the first predator returned under the ReWild Arabia program, which aims to bring back 23 large wild animal species at landscape scale.",
-      "source": "Good News Network",
-      "published": "2026-12-30",
-      "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
-      "translations": {
-        "zh": {
-          "title": "野化回归项目将珍稀的狞猫重新引入沙特沙漠",
-          "summary": "自然保护人士把两只阿拉伯狞猫带回了沙特阿拉伯的一处保护区，自上世纪90年代以来，该物种在西北部再无记录。它是“重返野性阿拉伯”项目放归的第一种捕食动物，该项目的目标是在景观尺度上让23种大型野生动物重返家园。"
-        },
-        "bn": {
-          "title": "রিওয়াইল্ডিং কর্মসূচিতে সৌদি মরুভূমিতে বিরল ক্যারাকাল বন্যবিড়াল ফিরিয়ে আনা হলো",
-          "summary": "সংরক্ষণকর্মীরা দুটি আরবীয় ক্যারাকালকে সৌদি আরবের একটি সংরক্ষিত এলাকায় ফিরিয়ে এনেছেন; ৯০-এর দশকের পর উত্তর-পশ্চিমে এই প্রজাতির কোনো নথি ছিল না। রিওয়াইল্ড আরাবিয়া কর্মসূচির আওতায় এটিই প্রথম ফিরিয়ে আনা শিকারি প্রাণী, যে কর্মসূচির লক্ষ্য ভূদৃশ্যের মাপে ২৩টি বড় বন্য প্রাণী প্রজাতি ফিরিয়ে আনা।"
-        },
-        "pt": {
-          "title": "Programa de reintrodução devolve o raro caracal ao deserto da Arábia Saudita",
-          "summary": "Conservacionistas levaram dois caracais-árabes de volta a uma reserva na Arábia Saudita, onde a espécie não era registrada no noroeste desde os anos 90. É o primeiro predador reintroduzido pelo programa ReWild Arabia, que pretende trazer de volta 23 espécies de grandes animais selvagens em escala de paisagem."
-        },
-        "es": {
-          "title": "Un programa de renaturalización reintroduce el escaso caracal en el desierto de Arabia Saudí",
-          "summary": "Los conservacionistas han devuelto dos caracales árabes a una reserva de Arabia Saudí, donde la especie no se había registrado en el noroeste desde los años 90. Es el primer depredador reintroducido dentro del programa ReWild Arabia, que aspira a recuperar 23 especies de grandes animales salvajes a escala de paisaje."
-        },
-        "it": {
-          "title": "Un programma di rewilding reintroduce il raro caracal nel deserto saudita",
-          "summary": "I conservazionisti hanno riportato due caracal arabi in una riserva dell'Arabia Saudita, dove la specie non era stata segnalata nel nordovest dagli anni Novanta. È il primo predatore reintrodotto nell'ambito del programma ReWild Arabia, che mira a riportare 23 specie di grandi animali selvatici su scala di paesaggio."
-        },
-        "ar": {
-          "title": "برنامج إعادة التوحش يعيد القط البري النادر الوشق الصحراوي إلى صحراء السعودية",
-          "summary": "أعاد دعاة حماية البيئة اثنين من الوشق العربي إلى محمية في السعودية، حيث لم تُسجَّل هذه الفصيلة في الشمال الغربي منذ التسعينيات. وهو أول مفترس يُعاد ضمن برنامج «ريوايلد أرابيا»، الذي يهدف إلى إعادة 23 نوعاً من الحيوانات البرية الكبيرة على نطاق المناظر الطبيعية."
-        },
-        "id": {
-          "title": "Program Rewilding Memperkenalkan Kembali Kucing Liar Karakal yang Langka ke Gurun Arab Saudi",
-          "summary": "Para pegiat konservasi telah membawa kembali dua karakal Arab ke sebuah cagar alam di Arab Saudi, tempat spesies ini tidak tercatat di wilayah barat laut sejak tahun 90-an. Ini adalah predator pertama yang dikembalikan di bawah program ReWild Arabia, yang bertujuan mengembalikan 23 spesies satwa liar besar dalam skala bentang alam."
-        },
-        "de": {
-          "title": "Wiederansiedlungsprogramm bringt den seltenen Karakal in die saudische Wüste zurück",
-          "summary": "Naturschützer haben zwei Arabische Karakale in ein Schutzgebiet in Saudi-Arabien zurückgebracht, wo die Art im Nordwesten seit den Neunzigern nicht mehr nachgewiesen wurde. Es ist das erste Raubtier, das im Rahmen des Programms ReWild Arabia zurückkehrt, das 23 große Wildtierarten im Maßstab ganzer Landschaften wieder ansiedeln will."
-        },
-        "hi": {
-          "title": "रीवाइल्डिंग कार्यक्रम ने दुर्लभ कैराकल जंगली बिल्ली को सऊदी रेगिस्तान में फिर बसाया",
-          "summary": "संरक्षणकर्ताओं ने दो अरबी कैराकल को सऊदी अरब के एक अभयारण्य में वापस लाया है, जहाँ उत्तर-पश्चिम में 90 के दशक के बाद इस प्रजाति को दर्ज नहीं किया गया था। रीवाइल्ड अरेबिया कार्यक्रम के तहत वापस लाया गया यह पहला शिकारी जानवर है, जिसका लक्ष्य बड़े पैमाने पर भूभाग में 23 बड़ी जंगली पशु प्रजातियों को लौटाना है।"
-        },
-        "ja": {
-          "title": "再野生化プログラム、サウジアラビアの砂漠に希少なカラカルを再導入",
-          "summary": "自然保護の専門家たちが、二頭のアラビアカラカルをサウジアラビアの保護区に戻しました。北西部では90年代以降、この種の記録がありませんでした。これは「リワイルド・アラビア」計画で戻された初めての捕食動物で、この計画は広大な景観規模で23種の大型野生動物を呼び戻すことを目指しています。"
-        },
-        "ru": {
-          "title": "Программа восстановления дикой природы возвращает редкую пустынную рысь — каракала — в пустыни Саудовской Аравии",
-          "summary": "Специалисты по охране природы вернули двух аравийских каракалов в заповедник в Саудовской Аравии, где в северо-западной части страны этот вид не регистрировали с девяностых годов. Это первый хищник, возвращённый в рамках программы ReWild Arabia, которая стремится вернуть 23 вида крупных диких животных в масштабах целых ландшафтов."
-        },
-        "fr": {
-          "title": "Un programme de réensauvagement réintroduit le caracal, un félin rare, dans le désert saoudien",
-          "summary": "Des défenseurs de la nature ont ramené deux caracals d'Arabie dans une réserve d'Arabie saoudite, où l'espèce n'avait plus été signalée dans le nord-ouest depuis les années 90. C'est le premier prédateur réintroduit dans le cadre du programme ReWild Arabia, qui vise à faire revenir 23 grandes espèces d'animaux sauvages à l'échelle du paysage."
-        },
-        "ur": {
-          "title": "بحالیِ جنگلی حیات کے پروگرام کے تحت نایاب کراکل جنگلی بلی سعودی صحرا میں دوبارہ لائی گئی",
-          "summary": "تحفظِ ماحول کے ماہرین نے دو عربی کراکل سعودی عرب کی ایک محفوظ پناہ گاہ میں واپس پہنچا دیے ہیں، جہاں شمال مغرب میں 90 کی دہائی کے بعد اس نسل کا کوئی اندراج نہیں ہوا تھا۔ ری وائلڈ عریبیہ پروگرام کے تحت واپس لایا جانے والا یہ پہلا شکاری جانور ہے، جس کا مقصد 23 بڑے جنگلی جانوروں کی انواع کو وسیع قدرتی علاقوں کی سطح پر واپس لانا ہے۔"
-        }
-      }
-    },
-    {
-      "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
-      "summary": "Some New Year's celebrations are swapping fireworks for gentler touches such as bubble drops and hand-tossed confetti, so more people can join in comfortably. A parent of an autistic child also created AutismCertified, a new online directory that helps families find their way.",
-      "source": "Good Good Good",
-      "published": "2026-12-30",
-      "link": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
-      "translations": {
-        "zh": {
-          "title": "“感官友好”的新年庆祝活动以泡泡雨和手撒彩纸取代烟花",
-          "summary": "一些新年庆祝活动用泡泡雨和手撒彩纸等更温和的方式取代烟花，让更多人能舒适地参与。一位自闭症儿童的家长还创建了新的在线名录AutismCertified，帮助家庭找到合适的去处。"
-        },
-        "bn": {
-          "title": "আতশবাজির বদলে ‘সংবেদনশীল-বান্ধব’ নববর্ষ উদ্‌যাপনে বুদবুদ ঝরানো ও হাতে ছড়ানো কনফেটি",
-          "summary": "কিছু নববর্ষ উদ্‌যাপনে আতশবাজির বদলে বুদবুদ ঝরানো ও হাতে ছড়ানো কনফেটির মতো কোমল আয়োজন রাখা হচ্ছে, যাতে আরও বেশি মানুষ স্বচ্ছন্দে যোগ দিতে পারেন। একজন অটিস্টিক শিশুর অভিভাবক অটিজমসার্টিফায়েড নামে একটি নতুন অনলাইন ডিরেক্টরিও তৈরি করেছেন, যা পরিবারগুলোকে পথ খুঁজে পেতে সাহায্য করে।"
-        },
-        "de": {
-          "title": "Statt Feuerwerk: „reizarme“ Neujahrsfeiern mit Seifenblasenregen und von Hand geworfenem Konfetti",
-          "summary": "Manche Neujahrsfeiern ersetzen das Feuerwerk durch sanftere Elemente wie Seifenblasenregen und von Hand geworfenes Konfetti, damit mehr Menschen entspannt mitfeiern können. Ein Elternteil eines autistischen Kindes hat außerdem AutismCertified gegründet, ein neues Online-Verzeichnis, das Familien bei der Orientierung hilft."
-        },
-        "hi": {
-          "title": "आतिशबाज़ी की जगह, 'संवेदनशील-अनुकूल' नववर्ष समारोहों में बुलबुले और हाथ से उछाले गए कॉन्फ़ेटी",
-          "summary": "कुछ नववर्ष समारोह आतिशबाज़ी की जगह बुलबुले गिराने और हाथ से कॉन्फ़ेटी उछालने जैसे कोमल तरीके अपना रहे हैं, ताकि अधिक लोग आराम से शामिल हो सकें। एक ऑटिस्टिक बच्चे के माता-पिता ने AutismCertified नाम की नई ऑनलाइन निर्देशिका भी बनाई है, जो परिवारों को राह खोजने में मदद करती है।"
-        },
-        "pt": {
-          "title": "Em vez de fogos de artifício, celebrações de Ano Novo \"sensorialmente amigáveis\" oferecem chuva de bolhas e confete lançado à mão",
-          "summary": "Algumas celebrações de Ano Novo estão trocando os fogos de artifício por toques mais suaves, como chuva de bolhas e confete lançado à mão, para que mais pessoas possam participar com conforto. O pai ou a mãe de uma criança autista também criou o AutismCertified, um novo diretório on-line que ajuda as famílias a encontrar o seu caminho."
-        },
-        "ja": {
-          "title": "花火の代わりに、感覚にやさしい新年のお祝いでは、シャボン玉と手でまく紙吹雪",
-          "summary": "新年のお祝いの中には、より多くの人が心地よく参加できるように、花火の代わりにシャボン玉や手でまく紙吹雪といった穏やかな演出を取り入れるところがあります。自閉症の子どもを持つ親が、家族が道を見つける助けとなる新しいオンライン名簿「AutismCertified」も作りました。"
-        },
-        "es": {
-          "title": "En lugar de fuegos artificiales, las celebraciones de Año Nuevo «amigables con los sentidos» ofrecen lluvias de burbujas y confeti lanzado a mano",
-          "summary": "Algunas celebraciones de Año Nuevo cambian los fuegos artificiales por detalles más suaves, como lluvias de burbujas y confeti lanzado a mano, para que más personas puedan participar con comodidad. Además, el padre de un niño autista creó AutismCertified, un nuevo directorio en línea que ayuda a las familias a orientarse."
-        },
-        "ru": {
-          "title": "Вместо фейерверков в «дружелюбных к чувствам» новогодних праздниках — падающие пузыри и конфетти, брошенное вручную",
-          "summary": "Некоторые новогодние праздники заменяют фейерверки более мягкими приёмами, например падающими пузырями и конфетти, подброшенным вручную, чтобы к празднованию могли с комфортом присоединиться больше людей. Кроме того, родитель ребёнка с аутизмом создал AutismCertified — новый онлайн-каталог, который помогает семьям ориентироваться."
-        },
-        "it": {
-          "title": "Al posto dei fuochi d'artificio, i festeggiamenti di Capodanno «a misura di sensi» offrono cascate di bolle e coriandoli lanciati a mano",
-          "summary": "Alcuni festeggiamenti di Capodanno sostituiscono i fuochi d'artificio con tocchi più delicati, come cascate di bolle e coriandoli lanciati a mano, così che più persone possano partecipare con serenità. Il genitore di un bambino autistico ha inoltre creato AutismCertified, un nuovo elenco online che aiuta le famiglie a orientarsi."
-        },
-        "ar": {
-          "title": "بدلاً من الألعاب النارية، احتفالات رأس السنة «الملائمة للحواس» تقدم فقاعات متساقطة وقصاصات ملونة تُرمى باليد",
-          "summary": "تستبدل بعض احتفالات رأس السنة الألعاب النارية بلمسات ألطف مثل الفقاعات المتساقطة والقصاصات الملونة التي تُرمى باليد، ليتمكن عدد أكبر من الناس من المشاركة براحة. كما أنشأ أحد آباء طفل مصاب بالتوحد «AutismCertified»، وهو دليل جديد على الإنترنت يساعد العائلات في إيجاد طريقها."
-        },
-        "id": {
-          "title": "Alih-alih Kembang Api, Perayaan Tahun Baru yang “Ramah Sensori” Menghadirkan Hujan Gelembung dan Konfeti yang Ditebar dengan Tangan",
-          "summary": "Beberapa perayaan Tahun Baru mengganti kembang api dengan sentuhan yang lebih lembut, seperti hujan gelembung dan konfeti yang ditebar dengan tangan, agar lebih banyak orang bisa ikut serta dengan nyaman. Seorang orang tua dari anak autis juga membuat AutismCertified, direktori daring baru yang membantu keluarga menemukan jalan mereka."
-        },
-        "fr": {
-          "title": "Au lieu de feux d'artifice, des fêtes du Nouvel An adaptées aux sens proposent des chutes de bulles et des confettis lancés à la main",
-          "summary": "Certaines célébrations du Nouvel An remplacent les feux d'artifice par des touches plus douces, comme des chutes de bulles et des confettis lancés à la main, afin que davantage de personnes puissent y participer confortablement. Le parent d'un enfant autiste a aussi créé AutismCertified, un nouvel annuaire en ligne qui aide les familles à s'orienter."
-        },
-        "ur": {
-          "title": "آتش بازی کے بجائے، حسّی لحاظ سے آسان نئے سال کی تقریبات میں بلبلوں کی بارش اور ہاتھ سے اچھالے گئے کنفیٹی",
-          "summary": "نئے سال کی کچھ تقریبات آتش بازی کی جگہ بلبلوں کی بارش اور ہاتھ سے اچھالے گئے کنفیٹی جیسے نرم انداز اپنا رہی ہیں، تاکہ زیادہ لوگ آرام سے شریک ہو سکیں۔ آٹزم کے شکار ایک بچے کے والد یا والدہ نے آٹزم سرٹیفائیڈ کے نام سے ایک نئی آن لائن ڈائریکٹری بھی بنائی ہے جو خاندانوں کو راستہ تلاش کرنے میں مدد دیتی ہے۔"
-        }
-      }
-    },
-    {
-      "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
-      "summary": "In Missouri, a discarded portable toilet nicknamed the Magic Potty anchors a holiday food drive now in its 10th season in December 2026. What started as a decorating project for a father and daughter has gathered over 5 tons of groceries for neighbors in need.",
-      "source": "Good News Network",
-      "published": "2026-12-30",
-      "link": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
-      "translations": {
-        "zh": {
-          "title": "始于一个废弃移动厕所的食物募捐活动迎来为社区送温暖十周年",
-          "summary": "在密苏里州，一个被丢弃、绰号“魔法厕所”的移动厕所成了节日食物募捐活动的中心，这项活动在2026年12月迎来第10个年头。它最初只是一对父女的装饰小项目，如今已为有需要的邻居募集了超过5吨的食品杂货。"
-        },
-        "bn": {
-          "title": "পরিত্যক্ত পোর্টেবল টয়লেট থেকে শুরু হওয়া খাদ্য সংগ্রহ অভিযান সম্প্রদায়কে খাওয়ানোর দশ বছর পূর্ণ করল",
-          "summary": "মিসৌরিতে ‘ম্যাজিক পটি’ নামে পরিচিত একটি ফেলে দেওয়া পোর্টেবল টয়লেটকে ঘিরে ছুটির খাদ্য সংগ্রহ অভিযান ২০২৬ সালের ডিসেম্বরে ১০ম বছরে পা রেখেছে। বাবা ও মেয়ের সাজানোর একটি প্রকল্প হিসেবে শুরু হওয়া এই উদ্যোগ অভাবী প্রতিবেশীদের জন্য ৫ টনের বেশি মুদিপণ্য জোগাড় করেছে।"
-        },
-        "de": {
-          "title": "Lebensmittelaktion, die an einem verlassenen Dixi-Klo begann, feiert zehn Jahre Versorgung der Gemeinde",
-          "summary": "In Missouri steht ein weggeworfenes mobiles WC mit dem Spitznamen Magic Potty im Mittelpunkt einer Lebensmittelsammlung zur Weihnachtszeit, die im Dezember 2026 in ihre 10. Saison geht. Was als Dekorationsprojekt eines Vaters und seiner Tochter begann, hat über 5 Tonnen Lebensmittel für bedürftige Nachbarn zusammengebracht."
-        },
-        "hi": {
-          "title": "छोड़े गए पोर्टेबल शौचालय से शुरू हुआ खाद्य अभियान समुदाय का पेट भरते हुए दस साल पूरे कर रहा है",
-          "summary": "मिसौरी में, \"मैजिक पॉटी\" कहलाने वाला एक फेंका हुआ पोर्टेबल शौचालय दिसंबर 2026 में अपने 10वें सत्र में पहुँचे छुट्टियों के खाद्य अभियान का केंद्र है। पिता और बेटी की एक सजावट परियोजना से शुरू हुए इस अभियान ने ज़रूरतमंद पड़ोसियों के लिए 5 टन से अधिक राशन जुटाया है।"
-        },
-        "pt": {
-          "title": "Campanha de alimentos iniciada em banheiro químico abandonado celebra dez anos alimentando a comunidade",
-          "summary": "No Missouri, um banheiro químico descartado, apelidado de Magic Potty, é o ponto central de uma campanha de alimentos de fim de ano que chega à 10ª edição em dezembro de 2026. O que começou como um projeto de decoração de pai e filha já reuniu mais de 5 toneladas de mantimentos para vizinhos necessitados."
-        },
-        "ja": {
-          "title": "放置された仮設トイレから始まった食料募金活動が、地域を支えて10年を祝う",
-          "summary": "ミズーリ州では、「マジック・ポッティ」と呼ばれる捨てられた仮設トイレが、2026年12月に10年目を迎える年末の食料支援活動の拠点になっています。父と娘の飾りつけのプロジェクトとして始まったこの活動は、困っている近所の人々のために5トンを超える食料品を集めてきました。"
-        },
-        "es": {
-          "title": "Una colecta de alimentos nacida en un baño portátil abandonado celebra diez años de alimentar a su comunidad",
-          "summary": "En Misuri, un baño portátil desechado, apodado el Magic Potty, es el centro de una colecta de alimentos navideña que en diciembre de 2026 cumple su décima temporada. Lo que empezó como un proyecto de decoración de un padre y su hija ha reunido más de 5 toneladas de alimentos para vecinos necesitados."
-        },
-        "ru": {
-          "title": "Сбор продуктов, начавшийся с брошенного туалета-кабинки, отмечает десять лет помощи сообществу",
-          "summary": "В штате Миссури выброшенная туалетная кабинка по прозвищу Magic Potty стала центром рождественского сбора продуктов, который в декабре 2026 года проходит уже в десятый раз. То, что начиналось как совместный проект отца и дочери по украшению, собрало более 5 тонн продуктов для нуждающихся соседей."
-        },
-        "it": {
-          "title": "La raccolta di cibo nata da un bagno chimico abbandonato festeggia dieci anni a sostegno della comunità",
-          "summary": "In Missouri, un bagno chimico abbandonato, soprannominato Magic Potty, è il punto di riferimento di una raccolta alimentare natalizia che a dicembre 2026 giunge alla decima edizione. Quello che era iniziato come un progetto di decorazione di un padre e di sua figlia ha raccolto oltre 5 tonnellate di generi alimentari per i vicini in difficoltà."
-        },
-        "ar": {
-          "title": "حملة جمع الطعام التي بدأت من مرحاض متنقل مهجور تحتفل بعشر سنوات من إطعام المجتمع",
-          "summary": "في ولاية ميزوري، يشكّل مرحاض متنقل مهمل يُلقَّب «المرحاض السحري» محور حملة جمع طعام للعطلات تدخل موسمها العاشر في ديسمبر 2026. وما بدأ كمشروع تزيين لأب وابنته جمع أكثر من 5 أطنان من المواد الغذائية للجيران المحتاجين."
-        },
-        "id": {
-          "title": "Penggalangan Makanan yang Berawal dari Toilet Portabel Terbengkalai Rayakan Sepuluh Tahun Memberi Makan Komunitas",
-          "summary": "Di Missouri, sebuah toilet portabel yang dibuang dan dijuluki Magic Potty menjadi pusat penggalangan makanan musim liburan yang kini memasuki musim ke-10 pada Desember 2026. Berawal dari proyek menghias oleh seorang ayah dan putrinya, kegiatan ini telah mengumpulkan lebih dari 5 ton bahan makanan untuk tetangga yang membutuhkan."
-        },
-        "fr": {
-          "title": "Une collecte de denrées née d'une toilette mobile abandonnée fête dix ans d'aide à la communauté",
-          "summary": "Dans le Missouri, une toilette portable abandonnée, surnommée la Magic Potty, est au cœur d'une collecte de denrées des fêtes qui en est à sa 10e saison en décembre 2026. Ce qui a commencé comme un projet de décoration pour un père et sa fille a permis de rassembler plus de 5 tonnes de provisions pour des voisins dans le besoin."
-        },
-        "ur": {
-          "title": "ترک شدہ پورٹیبل ٹوائلٹ سے شروع ہونے والی خوراک مہم کمیونٹی کو کھانا کھلانے کے دس سال مکمل کر رہی ہے",
-          "summary": "میزوری میں ایک پھینکا ہوا پورٹیبل ٹوائلٹ، جسے میجک پاٹی کہا جاتا ہے، تعطیلات کی خوراک مہم کا مرکز ہے جو دسمبر 2026 میں اپنے دسویں سیزن میں ہے۔ باپ اور بیٹی کے لیے سجاوٹ کے ایک منصوبے سے شروع ہونے والی اس مہم نے ضرورت مند پڑوسیوں کے لیے 5 ٹن سے زیادہ راشن جمع کیا ہے۔"
-        }
-      }
-    },
-    {
-      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
-      "summary": "A yearlong study found that nearly six in ten respondents were still keeping their New Year's resolutions, which goes against the common belief that most fail. Standard goal-setting advice made little difference, so a flexible, long-term approach may be worth trying.",
+      "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+      "summary": "Astronomers used the James Webb Space Telescope to study the scattered remains of a massive star. Chemical clues suggest the star went through a dramatic internal change possibly just hours before it exploded.",
       "source": "ScienceDaily",
-      "published": "2026-12-30",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+      "published": "2026-12-31",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
       "translations": {
         "zh": {
-          "title": "新年决心真的有用吗？科学家给出了出人意料的答案",
-          "summary": "一项为期一年的研究发现，近六成受访者仍在坚持自己的新年决心，这与大多数决心都会失败的普遍看法相反。常规的目标设定建议几乎没有带来什么差别，所以灵活的长期做法或许值得一试。"
+          "title": "NASA韦布望远镜揭示一颗恒星爆炸前数小时内部发生了什么",
+          "summary": "天文学家利用詹姆斯·韦布空间望远镜研究了一颗大质量恒星四散的残骸。化学线索显示，这颗恒星可能在爆炸前短短数小时内经历了剧烈的内部变化。"
         },
         "bn": {
-          "title": "নতুন বছরের সংকল্প কি সত্যিই কাজ করে? বিজ্ঞানীদের উত্তর বিস্ময়কর",
-          "summary": "এক বছরব্যাপী একটি গবেষণায় দেখা গেছে, উত্তরদাতাদের প্রায় ছয়জনের মধ্যে ছয়জন নয়, বরং দশজনের মধ্যে প্রায় ছয়জন তখনও নববর্ষের সংকল্প রক্ষা করছিলেন, যা অধিকাংশ সংকল্প ব্যর্থ হয় এই প্রচলিত ধারণার বিপরীত। লক্ষ্য ঠিক করার প্রচলিত পরামর্শে তেমন কোনো পার্থক্য হয়নি, তাই নমনীয় ও দীর্ঘমেয়াদি পথ চেষ্টা করে দেখা যেতে পারে।"
+          "title": "বিস্ফোরণের মাত্র কয়েক ঘণ্টা আগে একটি নক্ষত্রের ভেতরে কী ঘটেছিল, নাসার ওয়েব তা দেখিয়েছে",
+          "summary": "জ্যোতির্বিজ্ঞানীরা জেমস ওয়েব স্পেস টেলিস্কোপ ব্যবহার করে একটি বিশাল নক্ষত্রের ছড়িয়ে পড়া ধ্বংসাবশেষ পর্যবেক্ষণ করেছেন। রাসায়নিক সূত্র থেকে মনে হচ্ছে, বিস্ফোরণের হয়তো মাত্র কয়েক ঘণ্টা আগে নক্ষত্রটির ভেতরে নাটকীয় পরিবর্তন ঘটেছিল।"
         },
         "de": {
-          "title": "Funktionieren Neujahrsvorsätze wirklich? Forscher haben eine überraschende Antwort",
-          "summary": "Eine einjährige Studie ergab, dass fast sechs von zehn Befragten ihre Neujahrsvorsätze noch einhielten, was der verbreiteten Annahme widerspricht, dass die meisten scheitern. Die üblichen Ratschläge zur Zielsetzung machten kaum einen Unterschied, deshalb könnte ein flexibler, langfristiger Ansatz einen Versuch wert sein."
+          "title": "NASAs Webb enthüllt, was im Inneren eines Sterns nur Stunden vor seiner Explosion geschah",
+          "summary": "Astronomen haben mit dem James-Webb-Weltraumteleskop die verstreuten Überreste eines massereichen Sterns untersucht. Chemische Hinweise legen nahe, dass der Stern möglicherweise nur Stunden vor seiner Explosion eine dramatische innere Veränderung durchlief."
         },
         "hi": {
-          "title": "क्या नए साल के संकल्प सच में काम करते हैं? वैज्ञानिकों के पास एक चौंकाने वाला जवाब है",
-          "summary": "एक साल लंबे अध्ययन में पाया गया कि लगभग दस में से छह प्रतिभागी अब भी अपने नए साल के संकल्प निभा रहे थे, जो इस आम धारणा के विपरीत है कि ज़्यादातर संकल्प विफल हो जाते हैं। लक्ष्य तय करने की सामान्य सलाहों से बहुत फ़र्क नहीं पड़ा, इसलिए लचीला और दीर्घकालिक तरीका आज़माना उचित हो सकता है।"
+          "title": "नासा के वेब ने बताया कि फटने से कुछ घंटे पहले एक तारे के भीतर क्या हुआ था",
+          "summary": "खगोलविदों ने जेम्स वेब स्पेस टेलीस्कोप से एक विशाल तारे के बिखरे अवशेषों का अध्ययन किया। रासायनिक संकेत बताते हैं कि फटने से शायद कुछ ही घंटे पहले तारे के भीतर नाटकीय बदलाव हुआ था।"
         },
         "pt": {
-          "title": "As resoluções de Ano Novo realmente funcionam? Cientistas têm uma resposta surpreendente",
-          "summary": "Um estudo de um ano descobriu que quase seis em cada dez participantes ainda mantinham suas resoluções de Ano Novo, o que contraria a crença comum de que a maioria fracassa. Os conselhos habituais para definir metas fizeram pouca diferença, então uma abordagem flexível e de longo prazo pode valer a pena."
-        },
-        "es": {
-          "title": "¿Funcionan de verdad los propósitos de Año Nuevo? Los científicos tienen una respuesta sorprendente",
-          "summary": "Un estudio de un año descubrió que casi seis de cada diez encuestados seguían cumpliendo sus propósitos de Año Nuevo, lo que contradice la creencia común de que la mayoría fracasa. Los consejos habituales para fijar metas influyeron poco, así que quizá valga la pena probar un enfoque flexible y a largo plazo."
-        },
-        "ru": {
-          "title": "Работают ли новогодние обещания? У учёных неожиданный ответ",
-          "summary": "Годичное исследование показало, что почти шесть из десяти опрошенных продолжали выполнять свои новогодние обещания, что противоречит распространённому мнению, будто большинство из них не выдерживают. Стандартные советы по постановке целей почти ничего не меняли, поэтому стоит попробовать гибкий долгосрочный подход."
-        },
-        "it": {
-          "title": "I buoni propositi per il nuovo anno funzionano davvero? Gli scienziati hanno una risposta sorprendente",
-          "summary": "Uno studio durato un anno ha rilevato che quasi sei intervistati su dieci stavano ancora rispettando i propri buoni propositi per il nuovo anno, contro la convinzione comune che la maggior parte fallisca. I consigli abituali per fissare gli obiettivi hanno fatto poca differenza, quindi potrebbe valere la pena provare un approccio flessibile e a lungo termine."
-        },
-        "ar": {
-          "title": "هل تنجح قرارات رأس السنة حقاً؟ للعلماء إجابة مفاجئة",
-          "summary": "وجدت دراسة استمرت عاماً كاملاً أن نحو ستة من كل عشرة مشاركين ما زالوا يلتزمون بقرارات رأس السنة، وهذا يخالف الاعتقاد الشائع بأن معظمها يفشل. ولم تُحدث نصائح وضع الأهداف المعتادة فرقاً يُذكر، لذا قد يكون من المجدي تجربة نهج مرن وطويل الأمد."
-        },
-        "id": {
-          "title": "Apakah Resolusi Tahun Baru Benar-Benar Berhasil? Para Ilmuwan Punya Jawaban yang Mengejutkan",
-          "summary": "Sebuah studi selama setahun menemukan bahwa hampir enam dari sepuluh responden masih menjalankan resolusi Tahun Baru mereka, yang bertentangan dengan anggapan umum bahwa sebagian besar gagal. Saran penetapan tujuan yang standar hanya membawa sedikit perbedaan, sehingga pendekatan yang fleksibel dan jangka panjang mungkin layak dicoba."
-        },
-        "fr": {
-          "title": "Les bonnes résolutions du Nouvel An fonctionnent-elles vraiment ? Les scientifiques donnent une réponse surprenante",
-          "summary": "Une étude menée sur un an a révélé que près de six personnes interrogées sur dix tenaient encore leurs résolutions du Nouvel An, ce qui contredit l'idée répandue que la plupart échouent. Les conseils habituels pour se fixer des objectifs ont changé peu de choses, donc une approche souple et à long terme mérite peut-être d'être essayée."
-        },
-        "ur": {
-          "title": "کیا نئے سال کے عزم واقعی کام کرتے ہیں؟ سائنس دانوں کے پاس حیران کن جواب ہے",
-          "summary": "ایک سال پر محیط مطالعے سے پتا چلا کہ جواب دینے والوں میں سے تقریباً دس میں سے چھ اب بھی اپنے نئے سال کے عزم پر قائم تھے، جو اس عام خیال کے برعکس ہے کہ زیادہ تر ناکام ہو جاتے ہیں۔ ہدف بنانے کے معیاری مشوروں سے بہت کم فرق پڑا، اس لیے لچک دار اور طویل مدتی طریقہ آزمانا مفید ہو سکتا ہے۔"
+          "title": "Telescópio Webb da NASA revela o que aconteceu dentro de uma estrela poucas horas antes de ela explodir",
+          "summary": "Astrônomos usaram o Telescópio Espacial James Webb para estudar os restos espalhados de uma estrela massiva. Pistas químicas sugerem que a estrela passou por uma mudança interna dramática, possivelmente poucas horas antes de explodir."
         },
         "ja": {
-          "title": "新年の抱負は本当に役に立つのか?科学者たちの意外な答え",
-          "summary": "一年にわたる調査で、回答者の十人中六人近くが新年の抱負を守り続けていたことがわかり、ほとんどは失敗するという一般的な思い込みとは異なる結果でした。目標設定に関する一般的なアドバイスはほとんど違いを生まなかったため、柔軟で長期的な取り組み方を試してみる価値があるかもしれません。"
+          "title": "NASAのウェッブ望遠鏡、爆発のわずか数時間前に星の内部で起きたことを明らかに",
+          "summary": "天文学者たちはジェームズ・ウェッブ宇宙望遠鏡を使い、大質量星の散らばった残骸を調べました。化学的な手がかりから、この星は爆発のわずか数時間前に、内部で劇的な変化を起こした可能性があるとみられます。"
+        },
+        "es": {
+          "title": "El telescopio Webb de la NASA revela qué ocurrió dentro de una estrella pocas horas antes de explotar",
+          "summary": "Astrónomos usaron el telescopio espacial James Webb para estudiar los restos dispersos de una estrella masiva. Según indicios químicos, la estrella sufrió un cambio interno drástico posiblemente solo unas horas antes de explotar."
+        },
+        "ru": {
+          "title": "Телескоп NASA «Уэбб» показал, что происходило внутри звезды за несколько часов до взрыва",
+          "summary": "Астрономы с помощью космического телескопа «Джеймс Уэбб» изучили рассеянные остатки массивной звезды. Химические признаки говорят о том, что звезда пережила резкую внутреннюю перемену, возможно, всего за несколько часов до взрыва."
+        },
+        "it": {
+          "title": "Il telescopio Webb della NASA rivela cosa accadde dentro una stella poche ore prima di esplodere",
+          "summary": "Gli astronomi hanno usato il telescopio spaziale James Webb per studiare i resti sparsi di una stella massiccia. Gli indizi chimici suggeriscono che la stella abbia subito un drammatico cambiamento interno forse solo poche ore prima di esplodere."
+        },
+        "ar": {
+          "title": "تلسكوب ويب التابع لناسا يكشف ما حدث داخل نجم قبل ساعات فقط من انفجاره",
+          "summary": "استخدم علماء الفلك تلسكوب جيمس ويب الفضائي لدراسة البقايا المتناثرة لنجم ضخم. وتشير أدلة كيميائية إلى أن النجم مرّ بتغير داخلي هائل ربما قبل ساعات فقط من انفجاره."
+        },
+        "id": {
+          "title": "Teleskop Webb NASA ungkap apa yang terjadi di dalam bintang hanya beberapa jam sebelum meledak",
+          "summary": "Para astronom menggunakan Teleskop Luar Angkasa James Webb untuk mempelajari sisa-sisa tersebar dari sebuah bintang masif. Petunjuk kimia menunjukkan bahwa bintang itu mengalami perubahan internal yang dramatis, mungkin hanya beberapa jam sebelum meledak."
+        },
+        "fr": {
+          "title": "Le télescope Webb de la NASA révèle ce qui s'est passé à l'intérieur d'une étoile quelques heures avant son explosion",
+          "summary": "Des astronomes ont utilisé le télescope spatial James Webb pour étudier les restes dispersés d'une étoile massive. Des indices chimiques suggèrent que l'étoile a subi un changement interne spectaculaire, peut-être quelques heures seulement avant d'exploser."
+        },
+        "ur": {
+          "title": "ناسا کی ویب دوربین نے بتایا کہ ایک ستارے کے پھٹنے سے چند گھنٹے پہلے اس کے اندر کیا ہوا",
+          "summary": "ماہرینِ فلکیات نے جیمز ویب خلائی دوربین کے ذریعے ایک بھاری ستارے کی بکھری ہوئی باقیات کا مطالعہ کیا۔ کیمیائی شواہد سے اندازہ ہوتا ہے کہ ستارے کے اندر ڈرامائی تبدیلی آئی، جو شاید پھٹنے سے صرف چند گھنٹے پہلے ہوئی۔"
         }
       }
     }

@@ -5,6 +5,40 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2027-01-01: 7 stories
+
+1. [In the Comoros, reforestation takes root when farmers pick the trees](https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/) · Mongabay  
+   Why: A farmer-led solution that restores soil and forest with a visible effect on people's lives and could be copied elsewhere.  
+   Summary: On a steep hillside on Anjouan in the Comoros, farmers are choosing the trees that get planted, and the roots now hold soil that heavy rains used to wash away. One farmer says he has gained land because the erosion has stopped.
+2. [Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation](https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/) · Good News Network  
+   Why: Concrete nature protection that shows a model for voluntary conservation.  
+   Summary: Private landowners in a South African region known for its extraordinary plants volunteered their properties this year to help create new protected areas. About 70% of the roughly 9,500 plant species there are found nowhere else on Earth.
+3. [‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North](https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/) · Mongabay  
+   Why: A funding model for community-led conservation that is spreading worldwide.  
+   Summary: A conservation approach that blends long-term public and private funding is being used in Canada's North to back Indigenous-led work. It aims to replace a patchwork of small grants that run out every few years.
+4. [Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows](https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/) · Good News Network  
+   Why: Measured, century-long evidence of a positive environmental trend.  
+   Summary: Researchers studied tree rings from 144 tree species across 500 forests and found that trees have become markedly more efficient at photosynthesis since 1901. Their analysis points to trees absorbing 25% more carbon than a century ago.
+5. [Gaza farmers slowly return to damaged fields](https://news.un.org/feed/view/en/story/2026/12/1169094) · UN News  
+   Why: A real, human-scale recovery of food production after war.  
+   Summary: Farmers in the Gaza Strip are slowly getting small areas of damaged cropland producing again. They are doing this even though farm infrastructure was badly destroyed and access to their land is still restricted.
+6. [This mysterious “blind snake” has been hiding in plain sight for over 120 years](https://www.sciencedaily.com/releases/2026/12/261216074032.htm) · ScienceDaily  
+   Why: A real, calm discovery, placed late as pure science.  
+   Summary: Scientists in Brazil have recognised a new species of underground, snake-like amphibian. Specimens of it had been mistaken for another species since as early as 1902.
+7. [NASA’s Webb reveals what happened inside a star just hours before it exploded](https://www.sciencedaily.com/releases/2026/12/261215010430.htm) · ScienceDaily  
+   Why: An interesting, real discovery placed last as pure science.  
+   Summary: Astronomers used the James Webb Space Telescope to study the scattered remains of a massive star. Chemical clues suggest the star went through a dramatic internal change possibly just hours before it exploded.
+
+- **Left out:** [Bamboo as a Low-Carbon Transportation Fuel Offers a Cleaner, Affordable Option](https://happyeconews.com/bamboo-as-a-low-carbon-transportation-fuel/) · Happy Eco News  
+  Why: Claims about bamboo fuel are vague and appear to be only a potential, not a measured result.
+- **Left out:** [A tiny chip reveals a hidden weakness in a rare kidney cancer](https://www.sciencedaily.com/releases/2026/12/261230080903.htm) · ScienceDaily  
+  Why: Early lab-model study on cancer, not yet proven in people.
+- **Left out:** [Scientists solve a 40-year mystery behind the molecular machine that keeps deadly parasites alive](https://www.sciencedaily.com/releases/2026/12/261212075354.htm) · ScienceDaily  
+  Why: Lab finding about parasites with no treatment proven yet.
+
+_32 candidates from 14 of 14 feeds, last 24 hours._
+
+
 ## 2026-12-31: 6 stories
 
 1. [Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026](https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/) · Good News Network  
