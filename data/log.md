@@ -5,6 +5,34 @@ Read it now and then to improve `config/rules.md`. Newest first.
 
 <!-- newest entries go below this line -->
 
+## 2027-01-02: 5 stories
+
+1. [Black Sea sturgeon win protection for spawning grounds in Georgia river](https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/) · Mongabay  
+   Why: Measured nature protection step for endangered wildlife that other countries could copy.  
+   Summary: Georgia has created a new protected reserve along the Rioni River, covering 554-hectare of western Georgia. It safeguards a key place where critically endangered sturgeon spawn and raise their young, and it took effect at the start of the new year.
+2. [These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century](https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/) · Good News Network  
+   Why: Clear, concrete wildlife recovery result after a reintroduction.  
+   Summary: Wildcat kittens have been born in Somerset, something the English countryside has not seen from this species in over a century. Trail cameras caught the young cats in a forest, where the population, built from 36 released animals, seems to be doing well and spreading by itself.
+3. [Avoiding these three risk factors could mean living 13 more years without dementia](https://www.sciencedaily.com/releases/2026/12/261215075928.htm) · ScienceDaily  
+   Why: Health finding about longer, healthier lives with practical, widely applicable prevention.  
+   Summary: A study found that people who avoided high blood pressure, diabetes and smoking in midlife lived nearly 13 years longer without dementia than people with all three. It suggests that caring for heart and blood vessel health could help people keep their memory and thinking skills for longer.
+4. [Progress at COP31 Despite No Deal: From Methane Cuts to Cooler Cities](https://happyeconews.com/progress-at-cop31-despite-no-deal/) · Happy Eco News  
+   Why: Climate progress with specific funding and commitments, placed lower because some items are pledges.  
+   Summary: Negotiators left the COP31 summit in Antalya without a final deal, yet some practical gains were made. These include over US$480 million aimed at methane, plus a plan for cooling and a commitment on buildings that use energy well.
+5. [For the first time, scientists pinpoint two types of brain cells linked to depression](https://www.sciencedaily.com/releases/2026/12/261222040400.htm) · ScienceDaily  
+   Why: Mental health research discovery that could lead to new treatments, placed late as it is not yet a treatment.  
+   Summary: Scientists have identified two types of brain cells whose gene activity is altered in people with depression. The cells are linked to systems that manage mood, stress and inflammation, which could open the way to a new kind of treatment.
+
+- **Left out:** [CERN may have just uncovered the hidden structure of empty space](https://www.sciencedaily.com/releases/2026/12/261215010435.htm) · ScienceDaily  
+  Why: Pure physics result that is unconfirmed and does not improve lives.
+- **Left out:** [Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ](https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/) · Good News Network  
+  Why: Pleasant local kindness story without a lesson that travels far.
+- **Left out:** [A natural molecule could help you lose weight without losing the joy of eating](https://www.sciencedaily.com/releases/2026/12/261218221253.htm) · ScienceDaily  
+  Why: Based only on a mouse study, so it is too early for a health claim.
+
+_44 candidates from 14 of 14 feeds, last 48 hours._
+
+
 ## 2027-01-01: 7 stories
 
 1. [In the Comoros, reforestation takes root when farmers pick the trees](https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/) · Mongabay  

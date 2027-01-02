@@ -1,432 +1,310 @@
 {
   "version": 2,
-  "date": "2027-01-01",
-  "picked_at": "2027-01-01T04:03:26Z",
+  "date": "2027-01-02",
+  "picked_at": "2027-01-02T03:43:28Z",
   "stories": [
     {
-      "title": "In the Comoros, reforestation takes root when farmers pick the trees",
-      "summary": "On a steep hillside on Anjouan in the Comoros, farmers are choosing the trees that get planted, and the roots now hold soil that heavy rains used to wash away. One farmer says he has gained land because the erosion has stopped.",
+      "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
+      "summary": "Georgia has created a new protected reserve along the Rioni River, covering 554-hectare of western Georgia. It safeguards a key place where critically endangered sturgeon spawn and raise their young, and it took effect at the start of the new year.",
       "source": "Mongabay",
       "published": "2027-01-01",
-      "link": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+      "link": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
       "translations": {
         "zh": {
-          "title": "在科摩罗，农民亲自挑选树种，造林工作扎下了根",
-          "summary": "在科摩罗安儒昂岛的一处陡峭山坡上，农民们自己选择要种下的树木，如今树根牢牢固住了过去被暴雨冲走的泥土。一位农民说，由于水土流失已经停止，他的土地变多了。"
+          "title": "黑海鲟鱼的产卵地在格鲁吉亚河流获得保护",
+          "summary": "格鲁吉亚沿里奥尼河设立了一处新的保护区，面积554公顷，位于格鲁吉亚西部。这里是极度濒危的鲟鱼产卵和养育幼鱼的重要场所，保护区已于新年伊始生效。"
         },
         "bn": {
-          "title": "কোমোরোসে কৃষকরাই গাছ বেছে নেওয়ায় বনায়নের শিকড় গভীরে যাচ্ছে",
-          "summary": "কোমোরোসের আনজুয়ান দ্বীপের একটি খাড়া পাহাড়ি ঢালে কৃষকরা নিজেরাই বেছে নিচ্ছেন কোন গাছ লাগানো হবে, আর সেই গাছের শিকড় এখন এমন মাটি ধরে রাখছে, যা আগে ভারী বৃষ্টিতে ধুয়ে যেত। একজন কৃষক বলেন, ক্ষয় বন্ধ হয়ে যাওয়ায় তাঁর জমি বেড়েছে।"
+          "title": "জর্জিয়ার নদীতে কৃষ্ণ সাগরের স্টার্জনের ডিম পাড়ার জায়গা সুরক্ষা পেল",
+          "summary": "জর্জিয়া রিওনি নদীর তীরে একটি নতুন সংরক্ষিত এলাকা তৈরি করেছে, যা পশ্চিম জর্জিয়ার ৫৫৪ হেক্টর জায়গা জুড়ে বিস্তৃত। এটি মহাবিপন্ন স্টার্জন মাছের ডিম পাড়া ও বাচ্চা বড় করার একটি গুরুত্বপূর্ণ স্থান রক্ষা করে, এবং নতুন বছরের শুরুতে এটি কার্যকর হয়েছে।"
         },
         "de": {
-          "title": "Auf den Komoren schlägt die Aufforstung Wurzeln, weil Bauern die Bäume auswählen",
-          "summary": "An einem steilen Hang auf Anjouan auf den Komoren wählen die Bauern selbst aus, welche Bäume gepflanzt werden, und die Wurzeln halten nun den Boden fest, den starke Regenfälle früher weggespült haben. Ein Bauer sagt, er habe Land gewonnen, weil die Erosion aufgehört hat."
+          "title": "Schwarzmeer-Störe erhalten Schutz für ihre Laichgebiete an einem Fluss in Georgien",
+          "summary": "Georgien hat entlang des Rioni ein neues Schutzgebiet eingerichtet, das 554 Hektar im Westen des Landes umfasst. Es schützt einen wichtigen Ort, an dem vom Aussterben bedrohte Störe laichen und ihre Jungen aufziehen, und ist zu Beginn des neuen Jahres in Kraft getreten."
         },
         "hi": {
-          "title": "कोमोरोस में किसान पेड़ चुनते हैं, तो वनीकरण की जड़ें जमती हैं",
-          "summary": "कोमोरोस के अंजुआन द्वीप की एक खड़ी पहाड़ी पर किसान खुद तय कर रहे हैं कि कौन-से पेड़ लगाए जाएँ, और अब उनकी जड़ें उस मिट्टी को थामे हुए हैं जिसे भारी बारिश पहले बहा ले जाती थी। एक किसान का कहना है कि कटाव रुक जाने से उसे ज़्यादा ज़मीन मिल गई है।"
+          "title": "काला सागर के स्टर्जन को जॉर्जिया की नदी में प्रजनन स्थलों की सुरक्षा मिली",
+          "summary": "जॉर्जिया ने रियोनी नदी के किनारे एक नया संरक्षित अभयारण्य बनाया है, जो पश्चिमी जॉर्जिया के 554 हेक्टेयर क्षेत्र में फैला है। यह उस अहम जगह की रक्षा करता है जहाँ अत्यंत संकटग्रस्त स्टर्जन अंडे देते हैं और अपने बच्चों को पालते हैं, और यह नए साल की शुरुआत में लागू हो गया।"
         },
         "pt": {
-          "title": "Nas Comores, o reflorestamento cria raízes quando os agricultores escolhem as árvores",
-          "summary": "Numa encosta íngreme de Anjouan, nas Comores, os agricultores estão escolhendo as árvores que são plantadas, e as raízes agora seguram o solo que as chuvas fortes costumavam levar. Um agricultor diz que ganhou terra porque a erosão parou."
+          "title": "Esturjões do Mar Negro ganham proteção para áreas de desova em rio da Geórgia",
+          "summary": "A Geórgia criou uma nova reserva protegida ao longo do rio Rioni, cobrindo 554 hectares no oeste do país. Ela protege um local fundamental onde esturjões criticamente ameaçados de extinção desovam e criam seus filhotes, e entrou em vigor no início do ano novo."
         },
         "ja": {
-          "title": "コモロで、農家が木を選ぶことで植林が根づいている",
-          "summary": "コモロのアンジュアン島の急な斜面では、農家が植える木を自分たちで選んでいて、以前は豪雨で流されていた土を、今では木の根がつなぎとめています。ある農家は、浸食が止まったおかげで土地が増えたと話しています。"
+          "title": "黒海のチョウザメ、ジョージアの川の産卵場が保護される",
+          "summary": "ジョージアはリオニ川沿いに新たな保護区を設け、西部の554ヘクタールをカバーしています。絶滅の危機が極めて高いチョウザメが産卵し、稚魚を育てる重要な場所を守るもので、新年の初めに発効しました。"
         },
         "es": {
-          "title": "En las Comoras, la reforestación echa raíces cuando los agricultores eligen los árboles",
-          "summary": "En una ladera empinada de Anjouan, en las Comoras, los agricultores eligen los árboles que se plantan, y ahora las raíces sujetan el suelo que las fuertes lluvias solían arrastrar. Un agricultor dice que ha ganado terreno porque la erosión se ha detenido."
+          "title": "Los esturiones del mar Negro logran protección para sus zonas de desove en un río de Georgia",
+          "summary": "Georgia ha creado una nueva reserva protegida a lo largo del río Rioni, que abarca 554 hectáreas del oeste del país. Protege un lugar clave donde desovan y crían a sus pequeños los esturiones en peligro crítico de extinción, y entró en vigor al comenzar el nuevo año."
         },
         "ru": {
-          "title": "На Коморах лесовосстановление приживается, когда деревья выбирают сами фермеры",
-          "summary": "На крутом склоне на острове Анжуан на Коморах фермеры сами выбирают, какие деревья сажать, и теперь корни удерживают почву, которую раньше смывали сильные дожди. Один фермер говорит, что у него стало больше земли, потому что эрозия прекратилась."
+          "title": "Черноморские осётры получили защиту нерестилищ на реке в Грузии",
+          "summary": "Грузия создала новый заповедник вдоль реки Риони площадью 554 гектара на западе страны. Он охраняет важное место, где нерестятся и выращивают молодь осётры, находящиеся на грани исчезновения, и вступил в силу в начале нового года."
         },
         "it": {
-          "title": "Alle Comore la riforestazione mette radici quando sono gli agricoltori a scegliere gli alberi",
-          "summary": "Su un ripido pendio di Anjouan, alle Comore, gli agricoltori scelgono gli alberi da piantare, e ora le radici trattengono il terreno che le forti piogge di solito portavano via. Un agricoltore racconta di aver guadagnato terra perché l'erosione si è fermata."
+          "title": "Gli storioni del Mar Nero ottengono protezione per le aree di riproduzione in un fiume della Georgia",
+          "summary": "La Georgia ha creato una nuova riserva protetta lungo il fiume Rioni, che copre 554 ettari nella Georgia occidentale. Tutela un luogo fondamentale in cui gli storioni, in grave pericolo di estinzione, si riproducono e allevano i piccoli, ed è entrata in vigore all'inizio del nuovo anno."
         },
         "ar": {
-          "title": "في جزر القمر، إعادة التشجير تترسخ حين يختار المزارعون الأشجار",
-          "summary": "على سفح تلة شديد الانحدار في جزيرة أنجوان بجزر القمر، يختار المزارعون الأشجار التي تُزرع، وباتت جذورها تُمسك التربة التي كانت الأمطار الغزيرة تجرفها. ويقول أحد المزارعين إنه كسب أرضًا لأن التعرية توقفت."
+          "title": "أسماك الحفش في البحر الأسود تنال حماية لمواقع تكاثرها في نهر بجورجيا",
+          "summary": "أنشأت جورجيا محمية جديدة على امتداد نهر ريوني، تغطي 554 هكتارًا في غرب جورجيا. وتحمي المحمية موقعًا مهمًا تتكاثر فيه أسماك الحفش المهددة بالانقراض بشدة وتربّي صغارها، وقد بدأ العمل بها مع مطلع العام الجديد."
         },
         "id": {
-          "title": "Di Komoro, reboisasi berakar ketika para petani memilih pohonnya",
-          "summary": "Di lereng curam di Anjouan, Komoro, para petani memilih pohon yang akan ditanam, dan akarnya kini menahan tanah yang dulu hanyut dibawa hujan deras. Seorang petani mengatakan ia mendapat tambahan lahan karena erosi sudah berhenti."
+          "title": "Ikan Sturgeon Laut Hitam Mendapat Perlindungan untuk Tempat Bertelurnya di Sungai Georgia",
+          "summary": "Georgia telah membentuk cagar alam baru di sepanjang Sungai Rioni, yang mencakup 554 hektare di Georgia bagian barat. Cagar ini melindungi tempat penting tempat ikan sturgeon yang sangat terancam punah bertelur dan membesarkan anak-anaknya, dan mulai berlaku pada awal tahun baru."
         },
         "fr": {
-          "title": "Aux Comores, le reboisement prend racine quand les agriculteurs choisissent les arbres",
-          "summary": "Sur une colline escarpée d'Anjouan, aux Comores, les agriculteurs choisissent les arbres qui sont plantés, et leurs racines retiennent désormais la terre que les fortes pluies emportaient autrefois. Un agriculteur affirme avoir gagné du terrain parce que l'érosion s'est arrêtée."
+          "title": "Les esturgeons de la mer Noire voient leurs frayères protégées dans une rivière de Géorgie",
+          "summary": "La Géorgie a créé une nouvelle réserve protégée le long du Rioni, couvrant 554 hectares dans l'ouest du pays. Elle protège un lieu essentiel où les esturgeons, en danger critique d'extinction, se reproduisent et élèvent leurs petits, et elle est entrée en vigueur au début de la nouvelle année."
         },
         "ur": {
-          "title": "کوموروس میں شجرکاری کی جڑیں تب مضبوط ہوئیں جب کسانوں نے خود درخت چنے",
-          "summary": "کوموروس کے جزیرے انجوان کی ایک ڈھلوانی پہاڑی پر کسان خود وہ درخت چن رہے ہیں جو لگائے جاتے ہیں، اور ان کی جڑیں اب اس مٹی کو تھامے ہوئے ہیں جسے پہلے تیز بارشیں بہا لے جاتی تھیں۔ ایک کسان کا کہنا ہے کہ کٹاؤ رک جانے کی وجہ سے اس کی زمین بڑھ گئی ہے۔"
+          "title": "بحیرۂ اسود کے اسٹرجن مچھلیوں کے انڈے دینے کے مقامات کو جارجیا کے دریا میں تحفظ مل گیا",
+          "summary": "جارجیا نے دریائے ریونی کے کنارے ایک نیا محفوظ علاقہ بنایا ہے، جو مغربی جارجیا کے 554 ہیکٹر پر پھیلا ہوا ہے۔ یہ اس اہم جگہ کی حفاظت کرتا ہے جہاں شدید خطرے سے دوچار اسٹرجن مچھلیاں انڈے دیتی ہیں اور اپنے بچوں کی پرورش کرتی ہیں، اور یہ نئے سال کے آغاز پر نافذ ہو گیا۔"
         }
       }
     },
     {
-      "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
-      "summary": "Private landowners in a South African region known for its extraordinary plants volunteered their properties this year to help create new protected areas. About 70% of the roughly 9,500 plant species there are found nowhere else on Earth.",
+      "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+      "summary": "Wildcat kittens have been born in Somerset, something the English countryside has not seen from this species in over a century. Trail cameras caught the young cats in a forest, where the population, built from 36 released animals, seems to be doing well and spreading by itself.",
       "source": "Good News Network",
-      "published": "2026-12-31",
-      "link": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "published": "2027-01-01",
+      "link": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
       "translations": {
         "zh": {
-          "title": "南非“花卉王国”的私人土地所有者自愿将土地用于保护",
-          "summary": "在南非一个以奇特植物闻名的地区，私人土地所有者今年自愿拿出自己的土地，帮助建立新的保护区。那里约9500种植物中，大约70%在地球上其他地方都找不到。"
+          "title": "这些毛茸茸又凶巴巴的小家伙，一个世纪以来首次在英格兰繁殖",
+          "summary": "萨默塞特出现了野猫幼崽，英格兰乡间已有一百多年没有见到这一物种的幼崽出生。野外相机在一片森林里拍到了这些小猫，那里的种群由36只放归的野猫发展而来，似乎状况良好，并且在自行扩散。"
         },
         "bn": {
-          "title": "দক্ষিণ আফ্রিকার ‘ফুলের রাজ্যে’ বেসরকারি জমির মালিকরা স্বেচ্ছায় সংরক্ষণে জমি দিচ্ছেন",
-          "summary": "অসাধারণ উদ্ভিদের জন্য পরিচিত দক্ষিণ আফ্রিকার একটি অঞ্চলে বেসরকারি জমির মালিকরা এ বছর নতুন সংরক্ষিত এলাকা গড়তে সাহায্য করার জন্য স্বেচ্ছায় নিজেদের জমি দিয়েছেন। সেখানকার প্রায় ৯,৫০০ উদ্ভিদ প্রজাতির প্রায় ৭০ শতাংশ পৃথিবীর আর কোথাও পাওয়া যায় না।"
+          "title": "ইংল্যান্ডে এক শতাব্দীর মধ্যে প্রথমবার বংশবৃদ্ধি করছে এই ছোট্ট লোমশ রাগী ছানারা",
+          "summary": "সমারসেটে বন্য বিড়ালের ছানা জন্মেছে, এই প্রজাতির ক্ষেত্রে এমন ঘটনা ইংলিশ গ্রামাঞ্চল একশো বছরেরও বেশি সময় দেখেনি। ট্রেইল ক্যামেরায় একটি বনে ছানাগুলোর ছবি ধরা পড়েছে, যেখানে ছেড়ে দেওয়া ৩৬টি প্রাণী থেকে গড়ে ওঠা দলটি ভালো আছে বলে মনে হচ্ছে এবং নিজে থেকেই ছড়িয়ে পড়ছে।"
         },
         "de": {
-          "title": "Private Landbesitzer im südafrikanischen „Blumenreich“ stellen ihre Grundstücke freiwillig dem Naturschutz zur Verfügung",
-          "summary": "Private Landbesitzer in einer südafrikanischen Region, die für ihre außergewöhnlichen Pflanzen bekannt ist, haben in diesem Jahr freiwillig ihre Grundstücke zur Verfügung gestellt, um neue Schutzgebiete zu schaffen. Etwa 70 % der rund 9.500 dortigen Pflanzenarten gibt es nirgendwo sonst auf der Erde."
+          "title": "Diese kleinen Knäuel aus Fell und Wut vermehren sich in England zum ersten Mal seit einem Jahrhundert",
+          "summary": "In Somerset sind Wildkatzenkätzchen geboren worden, was die englische Landschaft von dieser Art seit über hundert Jahren nicht mehr erlebt hat. Wildkameras haben die Jungtiere in einem Wald aufgenommen, wo die aus 36 ausgewilderten Tieren aufgebaute Population offenbar gut gedeiht und sich von allein ausbreitet."
         },
         "hi": {
-          "title": "दक्षिण अफ़्रीका के 'फूलों के साम्राज्य' में निजी भूस्वामियों ने अपनी ज़मीन संरक्षण के लिए स्वेच्छा से दी",
-          "summary": "अपने असाधारण पौधों के लिए जाने जाने वाले दक्षिण अफ़्रीका के एक क्षेत्र में निजी भूस्वामियों ने इस साल नए संरक्षित क्षेत्र बनाने में मदद के लिए स्वेच्छा से अपनी ज़मीन दी। वहाँ पाई जाने वाली लगभग 9,500 पौधों की प्रजातियों में से करीब 70% पृथ्वी पर और कहीं नहीं मिलतीं।"
+          "title": "रोएँदार और गुस्सैल ये नन्हे गोले इंग्लैंड में एक सदी में पहली बार पैदा हो रहे हैं",
+          "summary": "समरसेट में जंगली बिल्ली के बच्चे पैदा हुए हैं, जो इस प्रजाति के मामले में इंग्लैंड के ग्रामीण इलाकों ने सौ साल से भी अधिक समय से नहीं देखा था। ट्रेल कैमरों ने एक जंगल में इन बच्चों को कैद किया, जहाँ छोड़े गए 36 जानवरों से बनी आबादी अच्छा कर रही है और अपने आप फैलती दिख रही है।"
         },
         "pt": {
-          "title": "Proprietários privados no “Reino das Flores” da África do Sul oferecem voluntariamente suas terras à conservação",
-          "summary": "Proprietários privados de uma região sul-africana conhecida por suas plantas extraordinárias ofereceram voluntariamente suas terras este ano para ajudar a criar novas áreas protegidas. Cerca de 70% das aproximadamente 9.500 espécies de plantas de lá não existem em nenhum outro lugar da Terra."
+          "title": "Estas pequenas bolas de pelo e fúria estão se reproduzindo na Inglaterra pela primeira vez em um século",
+          "summary": "Filhotes de gato-selvagem nasceram em Somerset, algo que o campo inglês não via dessa espécie havia mais de um século. Câmeras de trilha flagraram os filhotes numa floresta, onde a população, formada a partir de 36 animais soltos, parece estar indo bem e se espalhando por conta própria."
         },
         "ja": {
-          "title": "南アフリカの「花の王国」で、民間の土地所有者が自らの土地を保全のために提供",
-          "summary": "並外れた植物で知られる南アフリカの地域で、民間の土地所有者が今年、新しい保護区づくりを支えるために自らの土地を提供しました。そこに生育するおよそ9,500種の植物のうち、約70%は地球上でほかに見られません。"
+          "title": "毛むくじゃらでやんちゃな小さな塊たち、イングランドで100年ぶりに繁殖",
+          "summary": "サマセットでヤマネコの子が生まれました。イングランドの田園地帯でこの種の誕生が見られるのは100年以上ぶりです。トレイルカメラが森で幼い猫たちをとらえ、放された36頭から築かれた個体群は順調で、自力で広がっているようです。"
         },
         "es": {
-          "title": "Propietarios privados del «Reino de las Flores» de Sudáfrica ofrecen voluntariamente sus tierras a la conservación",
-          "summary": "Propietarios privados de una región sudafricana conocida por sus extraordinarias plantas ofrecieron voluntariamente sus terrenos este año para ayudar a crear nuevas áreas protegidas. Cerca del 70 % de las aproximadamente 9500 especies de plantas de allí no se encuentra en ningún otro lugar de la Tierra."
+          "title": "Estas pequeñas bolas de pelo y furia crían en Inglaterra por primera vez en un siglo",
+          "summary": "Han nacido crías de gato montés en Somerset, algo que el campo inglés no veía de esta especie desde hacía más de un siglo. Cámaras de fototrampeo captaron a los jóvenes gatos en un bosque, donde la población, formada a partir de 36 animales liberados, parece prosperar y expandirse por sí sola."
         },
         "ru": {
-          "title": "Частные землевладельцы «Цветочного королевства» Южной Африки добровольно передают свои земли под охрану природы",
-          "summary": "Частные землевладельцы в регионе Южной Африки, известном своими необыкновенными растениями, в этом году добровольно предложили свои участки для создания новых охраняемых территорий. Около 70 % из примерно 9500 видов растений, растущих там, больше нигде на Земле не встречаются."
+          "title": "Эти маленькие комочки меха и ярости впервые за сто лет появились на свет в Англии",
+          "summary": "В Сомерсете родились котята лесного кота, чего английская сельская местность не видела от этого вида более века. Фотоловушки засняли молодых кошек в лесу, где популяция, созданная из 36 выпущенных животных, по-видимому, чувствует себя хорошо и расселяется самостоятельно."
         },
         "it": {
-          "title": "Nel «Regno dei Fiori» del Sudafrica i proprietari privati offrono volontariamente le loro terre alla conservazione",
-          "summary": "Quest'anno i proprietari privati di una regione sudafricana nota per le sue piante straordinarie hanno offerto volontariamente le loro proprietà per contribuire a creare nuove aree protette. Circa il 70% delle circa 9500 specie di piante presenti lì non si trova in nessun altro luogo della Terra."
+          "title": "Questi piccoli batuffoli di pelo e furia si riproducono in Inghilterra per la prima volta in un secolo",
+          "summary": "Sono nati dei gattini di gatto selvatico nel Somerset, qualcosa che la campagna inglese non vedeva da questa specie da oltre un secolo. Le fototrappole hanno ripreso i giovani gatti in una foresta, dove la popolazione, nata da 36 animali rilasciati, sembra stare bene e diffondersi da sola."
         },
         "ar": {
-          "title": "ملّاك أراضٍ خاصون في \"مملكة الأزهار\" بجنوب أفريقيا يتطوعون بتخصيص أراضيهم للحفاظ على الطبيعة",
-          "summary": "تطوّع ملّاك أراضٍ خاصون في منطقة بجنوب أفريقيا تشتهر بنباتاتها الاستثنائية بتخصيص أراضيهم هذا العام للمساعدة في إنشاء محميات جديدة. ونحو 70% من أنواع النباتات هناك، وعددها نحو 9500 نوع، لا توجد في أي مكان آخر على الأرض."
+          "title": "هذه الكرات الصغيرة من الفرو والغضب تتكاثر في إنجلترا لأول مرة منذ قرن",
+          "summary": "وُلدت صغار القطط البرية في سومرست، وهو أمر لم تشهده الريف الإنجليزي من هذا النوع منذ أكثر من قرن. والتقطت كاميرات المراقبة هذه القطط الصغيرة في غابة، حيث يبدو أن التجمع السكاني، الذي تكوّن من 36 حيوانًا أُطلقت في البرية، يزدهر وينتشر من تلقاء نفسه."
         },
         "id": {
-          "title": "Pemilik Lahan Swasta di \"Kerajaan Bunga\" Afrika Selatan Sukarela Menyerahkan Lahannya untuk Konservasi",
-          "summary": "Para pemilik lahan swasta di sebuah wilayah Afrika Selatan yang terkenal dengan tumbuhan luar biasa secara sukarela menyerahkan lahannya tahun ini untuk membantu membentuk kawasan lindung baru. Sekitar 70% dari kira-kira 9.500 spesies tumbuhan di sana tidak ditemukan di tempat lain di Bumi."
+          "title": "Bola-Bola Bulu Kecil yang Garang Ini Berkembang Biak di Inggris untuk Pertama Kalinya dalam Seabad",
+          "summary": "Anak-anak kucing liar telah lahir di Somerset, sesuatu yang belum pernah terlihat dari spesies ini di pedesaan Inggris selama lebih dari satu abad. Kamera jebak menangkap gambar anak-anak kucing itu di sebuah hutan, tempat populasi yang berasal dari 36 hewan yang dilepasliarkan tampak berkembang dengan baik dan menyebar dengan sendirinya."
         },
         "fr": {
-          "title": "En Afrique du Sud, des propriétaires privés du « royaume des fleurs » offrent volontairement leurs terres à la conservation",
-          "summary": "Dans une région sud-africaine connue pour ses plantes extraordinaires, des propriétaires privés ont proposé volontairement leurs terres cette année pour aider à créer de nouvelles aires protégées. Environ 70 % des quelque 9 500 espèces de plantes qui y vivent n'existent nulle part ailleurs sur Terre."
+          "title": "Ces petites boules de poil et de fureur se reproduisent en Angleterre pour la première fois depuis un siècle",
+          "summary": "Des chatons de chat sauvage sont nés dans le Somerset, ce que la campagne anglaise n'avait pas vu de la part de cette espèce depuis plus d'un siècle. Des caméras de piégeage ont filmé les jeunes chats dans une forêt, où la population, constituée à partir de 36 animaux relâchés, semble se porter bien et se répandre d'elle-même."
         },
         "ur": {
-          "title": "جنوبی افریقہ کی «پھولوں کی بادشاہت» میں نجی زمین مالکان نے اپنی جائیدادیں تحفظ کے لیے پیش کر دیں",
-          "summary": "جنوبی افریقہ کے ایک ایسے خطے میں، جو اپنے غیر معمولی پودوں کے لیے مشہور ہے، نجی زمین مالکان نے اس سال نئے محفوظ علاقے بنانے میں مدد کے لیے اپنی جائیدادیں رضاکارانہ طور پر پیش کیں۔ وہاں پائی جانے والی تقریباً 9,500 اقسام کے پودوں میں سے تقریباً 70 فیصد زمین پر کہیں اور نہیں پائے جاتے۔"
+          "title": "بال اور غصے کے یہ چھوٹے گولے ایک صدی میں پہلی بار انگلینڈ میں نسل بڑھا رہے ہیں",
+          "summary": "سمرسیٹ میں جنگلی بلی کے بچے پیدا ہوئے ہیں، جو انگلینڈ کے دیہی علاقے نے اس نسل سے ایک صدی سے زیادہ عرصے میں نہیں دیکھا تھا۔ ٹریل کیمروں نے ان نوجوان بلیوں کو ایک جنگل میں فلمبند کیا، جہاں چھوڑے گئے 36 جانوروں سے بنی آبادی بظاہر اچھی طرح پنپ رہی ہے اور خود بخود پھیل رہی ہے۔"
         }
       }
     },
     {
-      "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
-      "summary": "A conservation approach that blends long-term public and private funding is being used in Canada's North to back Indigenous-led work. It aims to replace a patchwork of small grants that run out every few years.",
-      "source": "Mongabay",
-      "published": "2026-12-31",
-      "link": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
-      "translations": {
-        "zh": {
-          "title": "“这就是原住民主权的体现”：加拿大北部保护工作的新模式",
-          "summary": "加拿大北部正在采用一种结合长期公共资金和私人资金的保护方式，来支持由原住民主导的工作。这种方式旨在取代每隔几年就会用完的零散小额资助。"
-        },
-        "bn": {
-          "title": "‘এটাই আদিবাসী সার্বভৌমত্বের কাজ’: কানাডার উত্তরাঞ্চলে সংরক্ষণের নতুন মডেল",
-          "summary": "আদিবাসীদের নেতৃত্বে চলা কাজকে সমর্থন দিতে কানাডার উত্তরাঞ্চলে দীর্ঘমেয়াদি সরকারি ও বেসরকারি তহবিল একসঙ্গে ব্যবহার করে একটি সংরক্ষণ পদ্ধতি চালু হচ্ছে। এর লক্ষ্য হলো প্রতি কয়েক বছরে শেষ হয়ে যাওয়া ছোট ছোট অনুদানের বিক্ষিপ্ত ব্যবস্থার জায়গা নেওয়া।"
-        },
-        "de": {
-          "title": "„Das ist indigene Souveränität in der Praxis“: Ein neues Modell für den Naturschutz im Norden Kanadas",
-          "summary": "Im Norden Kanadas wird ein Naturschutzansatz eingesetzt, der langfristige öffentliche und private Finanzierung verbindet, um Projekte unter indigener Führung zu unterstützen. Er soll an die Stelle eines Flickenteppichs kleiner Zuschüsse treten, die alle paar Jahre auslaufen."
-        },
-        "hi": {
-          "title": "'यही है काम करती हुई मूलनिवासी संप्रभुता': कनाडा के उत्तरी हिस्से में संरक्षण का नया मॉडल",
-          "summary": "कनाडा के उत्तरी हिस्से में मूलनिवासियों के नेतृत्व वाले काम को सहारा देने के लिए ऐसा संरक्षण तरीका अपनाया जा रहा है, जिसमें दीर्घकालिक सार्वजनिक और निजी धन को मिलाया जाता है। इसका उद्देश्य हर कुछ वर्षों में खत्म हो जाने वाले छोटे अनुदानों के बिखरे सिलसिले की जगह लेना है।"
-        },
-        "pt": {
-          "title": "“Isto é a soberania indígena em ação”: um novo modelo de conservação no Norte do Canadá",
-          "summary": "Uma abordagem de conservação que combina financiamento público e privado de longo prazo está sendo usada no Norte do Canadá para apoiar o trabalho liderado por povos indígenas. O objetivo é substituir um conjunto desarticulado de pequenos subsídios que acabam a cada poucos anos."
-        },
-        "ja": {
-          "title": "「これこそ先住民の主権が働く姿」:カナダ北部の新しい保全モデル",
-          "summary": "カナダ北部では、長期的な公的資金と民間資金を組み合わせた保全の手法が、先住民が主導する取り組みを支えるために使われています。数年ごとに尽きてしまう小口の助成金が寄せ集まった状態に代わるものを目指しています。"
-        },
-        "es": {
-          "title": "«Esto es soberanía indígena en acción»: un nuevo modelo de conservación en el norte de Canadá",
-          "summary": "En el norte de Canadá se está usando un enfoque de conservación que combina financiación pública y privada a largo plazo para respaldar el trabajo dirigido por pueblos indígenas. Su objetivo es sustituir un mosaico de pequeñas subvenciones que se agotan cada pocos años."
-        },
-        "ru": {
-          "title": "«Это суверенитет коренных народов в действии»: новая модель охраны природы на севере Канады",
-          "summary": "На севере Канады применяют подход к охране природы, который сочетает долгосрочное государственное и частное финансирование для поддержки работы, которую возглавляют коренные народы. Он призван заменить набор мелких грантов, которые заканчиваются каждые несколько лет."
-        },
-        "it": {
-          "title": "«Questa è sovranità indigena in azione»: un nuovo modello di conservazione nel Nord del Canada",
-          "summary": "Nel Nord del Canada si usa un approccio alla conservazione che unisce finanziamenti pubblici e privati a lungo termine per sostenere il lavoro guidato dalle popolazioni indigene. L'obiettivo è sostituire un mosaico di piccole sovvenzioni che si esauriscono ogni pochi anni."
-        },
-        "ar": {
-          "title": "\"هذه هي سيادة السكان الأصليين في العمل\": نموذج جديد للحفاظ على الطبيعة في شمال كندا",
-          "summary": "يُستخدم في شمال كندا نهج للحفاظ على الطبيعة يجمع بين تمويل عام وخاص طويل الأمد لدعم الأعمال التي يقودها السكان الأصليون. ويهدف إلى أن يحل محل مجموعة متفرقة من المنح الصغيرة التي تنفد كل بضع سنوات."
-        },
-        "id": {
-          "title": "\"Inilah kedaulatan Masyarakat Adat yang nyata\": Model baru konservasi di Utara Kanada",
-          "summary": "Pendekatan konservasi yang memadukan pendanaan publik dan swasta jangka panjang digunakan di Utara Kanada untuk mendukung kerja yang dipimpin Masyarakat Adat. Tujuannya menggantikan kumpulan hibah kecil yang habis setiap beberapa tahun."
-        },
-        "fr": {
-          "title": "« C'est la souveraineté autochtone à l'œuvre » : un nouveau modèle de conservation dans le Nord du Canada",
-          "summary": "Une approche de conservation qui associe un financement public et privé à long terme est utilisée dans le Nord du Canada pour soutenir les initiatives dirigées par les peuples autochtones. Elle vise à remplacer un patchwork de petites subventions qui s'épuisent tous les quelques ans."
-        },
-        "ur": {
-          "title": "«یہ مقامی خودمختاری کا عملی مظاہرہ ہے»: کینیڈا کے شمال میں تحفظِ ماحول کا نیا نمونہ",
-          "summary": "کینیڈا کے شمال میں تحفظ کا ایک ایسا طریقہ اپنایا جا رہا ہے جو طویل مدتی سرکاری اور نجی فنڈنگ کو ملاتا ہے، تاکہ مقامی لوگوں کی قیادت میں ہونے والے کام کی مدد کی جا سکے۔ اس کا مقصد چھوٹی چھوٹی گرانٹس کے اس بکھرے ہوئے سلسلے کی جگہ لینا ہے جو ہر چند سال بعد ختم ہو جاتی ہیں۔"
-        }
-      }
-    },
-    {
-      "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
-      "summary": "Researchers studied tree rings from 144 tree species across 500 forests and found that trees have become markedly more efficient at photosynthesis since 1901. Their analysis points to trees absorbing 25% more carbon than a century ago.",
-      "source": "Good News Network",
-      "published": "2026-12-31",
-      "link": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
-      "translations": {
-        "zh": {
-          "title": "100年分析显示，如今树木吸收的碳比一个世纪前多25%",
-          "summary": "研究人员研究了500片森林中144个树种的年轮，发现自1901年以来，树木的光合作用效率明显提高。分析表明，树木吸收的碳比一个世纪前多了25%。"
-        },
-        "bn": {
-          "title": "১০০ বছরের বিশ্লেষণ: এক শতাব্দী আগের চেয়ে এখন গাছ ২৫ শতাংশ বেশি কার্বন শোষণ করছে",
-          "summary": "গবেষকরা ৫০০টি বনের ১৪৪টি গাছের প্রজাতির বার্ষিক বলয় পরীক্ষা করে দেখেছেন, ১৯০১ সাল থেকে গাছের সালোকসংশ্লেষণের দক্ষতা উল্লেখযোগ্যভাবে বেড়েছে। তাঁদের বিশ্লেষণ অনুযায়ী, এক শতাব্দী আগের তুলনায় গাছ এখন ২৫ শতাংশ বেশি কার্বন শোষণ করছে।"
-        },
-        "de": {
-          "title": "Bäume nehmen heute 25 % mehr Kohlenstoff auf als vor einem Jahrhundert, zeigt eine 100-Jahres-Analyse",
-          "summary": "Forschende untersuchten die Jahresringe von 144 Baumarten in 500 Wäldern und stellten fest, dass Bäume seit 1901 deutlich effizienter Photosynthese betreiben. Ihre Analyse deutet darauf hin, dass Bäume 25 % mehr Kohlenstoff aufnehmen als vor einem Jahrhundert."
-        },
-        "hi": {
-          "title": "100 साल के विश्लेषण से पता चला: पेड़ अब एक सदी पहले की तुलना में 25% ज़्यादा कार्बन सोख रहे हैं",
-          "summary": "शोधकर्ताओं ने 500 जंगलों की 144 वृक्ष प्रजातियों के वलयों का अध्ययन किया और पाया कि 1901 के बाद से पेड़ प्रकाश संश्लेषण में काफ़ी अधिक कुशल हो गए हैं। उनका विश्लेषण बताता है कि पेड़ अब एक सदी पहले की तुलना में 25% ज़्यादा कार्बन सोख रहे हैं।"
-        },
-        "pt": {
-          "title": "Análise de 100 anos mostra que as árvores absorvem hoje 25% mais carbono do que há um século",
-          "summary": "Pesquisadores estudaram os anéis de crescimento de 144 espécies de árvores em 500 florestas e descobriram que as árvores se tornaram muito mais eficientes na fotossíntese desde 1901. A análise indica que as árvores absorvem 25% mais carbono do que há um século."
-        },
-        "ja": {
-          "title": "100年の分析で判明、木は1世紀前より25%多くの炭素を吸収している",
-          "summary": "研究者たちは、500の森林にある144種の樹木の年輪を調べ、1901年以降、木の光合成の効率が著しく高まっていることを見いだしました。分析によると、木は1世紀前より25%多くの炭素を吸収しています。"
-        },
-        "es": {
-          "title": "Los árboles absorben ahora un 25 % más de carbono que hace un siglo, según un análisis de 100 años",
-          "summary": "Un grupo de investigadores estudió los anillos de 144 especies de árboles en 500 bosques y descubrió que, desde 1901, los árboles se han vuelto notablemente más eficientes en la fotosíntesis. Su análisis indica que los árboles absorben un 25 % más de carbono que hace un siglo."
-        },
-        "ru": {
-          "title": "Деревья поглощают на 25 % больше углерода, чем сто лет назад, показал анализ за 100 лет",
-          "summary": "Исследователи изучили годичные кольца 144 видов деревьев в 500 лесах и обнаружили, что с 1901 года деревья стали заметно эффективнее в фотосинтезе. Их анализ показывает, что деревья поглощают на 25 % больше углерода, чем сто лет назад."
-        },
-        "it": {
-          "title": "Gli alberi assorbono il 25% di carbonio in più rispetto a un secolo fa, mostra un'analisi di 100 anni",
-          "summary": "I ricercatori hanno studiato gli anelli di crescita di 144 specie di alberi in 500 foreste e hanno scoperto che dal 1901 gli alberi sono diventati decisamente più efficienti nella fotosintesi. La loro analisi indica che gli alberi assorbono il 25% di carbonio in più rispetto a un secolo fa."
-        },
-        "ar": {
-          "title": "الأشجار تمتص الآن كربونًا أكثر بنسبة 25% مما قبل قرن، وفق تحليل يمتد 100 عام",
-          "summary": "درس باحثون حلقات النمو في 144 نوعًا من الأشجار عبر 500 غابة، ووجدوا أن الأشجار أصبحت أكثر كفاءة بوضوح في التمثيل الضوئي منذ عام 1901. ويشير تحليلهم إلى أن الأشجار تمتص كربونًا أكثر بنسبة 25% مما كانت تمتصه قبل قرن."
-        },
-        "id": {
-          "title": "Pohon Kini Menyerap Karbon 25% Lebih Banyak daripada Seabad Lalu, Menurut Analisis 100 Tahun",
-          "summary": "Para peneliti mempelajari cincin pohon dari 144 spesies pohon di 500 hutan dan menemukan bahwa pohon menjadi jauh lebih efisien dalam berfotosintesis sejak 1901. Analisis mereka menunjukkan pohon menyerap karbon 25% lebih banyak daripada seabad lalu."
-        },
-        "fr": {
-          "title": "Les arbres absorbent aujourd'hui 25 % de carbone de plus qu'il y a un siècle, selon une analyse sur 100 ans",
-          "summary": "Des chercheurs ont étudié les cernes de 144 espèces d'arbres dans 500 forêts et constaté que les arbres sont devenus nettement plus efficaces en photosynthèse depuis 1901. Leur analyse indique que les arbres absorbent 25 % de carbone de plus qu'il y a un siècle."
-        },
-        "ur": {
-          "title": "ایک سو سالہ تجزیے کے مطابق درخت اب ایک صدی پہلے کے مقابلے میں 25 فیصد زیادہ کاربن جذب کر رہے ہیں",
-          "summary": "محققین نے 500 جنگلات کے 144 اقسام کے درختوں کے تنوں کے حلقوں کا مطالعہ کیا اور پایا کہ 1901 کے بعد سے درخت ضیائی تالیف میں نمایاں طور پر زیادہ مؤثر ہو گئے ہیں۔ ان کا تجزیہ بتاتا ہے کہ درخت ایک صدی پہلے کے مقابلے میں 25 فیصد زیادہ کاربن جذب کر رہے ہیں۔"
-        }
-      }
-    },
-    {
-      "title": "Gaza farmers slowly return to damaged fields",
-      "summary": "Farmers in the Gaza Strip are slowly getting small areas of damaged cropland producing again. They are doing this even though farm infrastructure was badly destroyed and access to their land is still restricted.",
-      "source": "UN News",
-      "published": "2026-12-31",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169094",
-      "translations": {
-        "zh": {
-          "title": "加沙的农民慢慢回到受损的农田",
-          "summary": "加沙地带的农民正在慢慢让一小片一小片受损的农田重新产出。尽管农业基础设施遭到严重破坏，他们前往自己土地的通道仍然受限，他们还是这样做了。"
-        },
-        "bn": {
-          "title": "ক্ষতিগ্রস্ত খেতে ধীরে ধীরে ফিরছেন গাজার কৃষকরা",
-          "summary": "গাজা উপত্যকার কৃষকরা ক্ষতিগ্রস্ত ফসলি জমির ছোট ছোট অংশে ধীরে ধীরে আবার ফসল ফলাচ্ছেন। কৃষির অবকাঠামো ভীষণভাবে ধ্বংস হয়ে যাওয়া এবং নিজেদের জমিতে যাওয়ার পথ এখনও সীমিত থাকা সত্ত্বেও তাঁরা এটা করছেন।"
-        },
-        "de": {
-          "title": "Bauern im Gazastreifen kehren langsam auf beschädigte Felder zurück",
-          "summary": "Bauern im Gazastreifen bringen kleine Flächen beschädigten Ackerlands langsam wieder zum Tragen. Sie tun dies, obwohl die landwirtschaftliche Infrastruktur schwer zerstört wurde und der Zugang zu ihrem Land weiterhin eingeschränkt ist."
-        },
-        "hi": {
-          "title": "गाज़ा के किसान धीरे-धीरे क्षतिग्रस्त खेतों में लौट रहे हैं",
-          "summary": "गाज़ा पट्टी के किसान क्षतिग्रस्त खेतों के छोटे-छोटे हिस्सों में धीरे-धीरे फिर से उपज लेने लगे हैं। वे ऐसा तब कर रहे हैं जब खेती का बुनियादी ढाँचा बुरी तरह नष्ट हो चुका है और उनकी ज़मीन तक पहुँच अब भी सीमित है।"
-        },
-        "pt": {
-          "title": "Agricultores de Gaza voltam aos poucos aos campos danificados",
-          "summary": "Agricultores da Faixa de Gaza estão, aos poucos, voltando a fazer produzir pequenas áreas de terras cultiváveis danificadas. Fazem isso mesmo com a infraestrutura agrícola gravemente destruída e com o acesso às suas terras ainda restrito."
-        },
-        "ja": {
-          "title": "ガザの農家、傷ついた畑へ少しずつ戻る",
-          "summary": "ガザ地区の農家は、被害を受けた農地のごく一部で、少しずつ再び作物を育て始めています。農業用のインフラがひどく破壊され、農地へのアクセスも今なお制限されている中での取り組みです。"
-        },
-        "es": {
-          "title": "Los agricultores de Gaza vuelven poco a poco a sus campos dañados",
-          "summary": "Los agricultores de la Franja de Gaza van logrando poco a poco que pequeñas zonas de cultivo dañadas vuelvan a producir. Lo hacen aunque la infraestructura agrícola quedó gravemente destruida y el acceso a sus tierras sigue restringido."
-        },
-        "ru": {
-          "title": "Фермеры Газы постепенно возвращаются на повреждённые поля",
-          "summary": "Фермеры в секторе Газа понемногу возвращают к жизни небольшие участки повреждённых пахотных земель. Они делают это, несмотря на то, что сельскохозяйственная инфраструктура сильно разрушена, а доступ к их земле по-прежнему ограничен."
-        },
-        "it": {
-          "title": "Gli agricoltori di Gaza tornano lentamente ai campi danneggiati",
-          "summary": "Gli agricoltori della Striscia di Gaza stanno lentamente riuscendo a far produrre di nuovo piccole aree di terreno agricolo danneggiato. Lo fanno anche se le infrastrutture agricole sono state gravemente distrutte e l'accesso alle loro terre è ancora limitato."
-        },
-        "ar": {
-          "title": "مزارعو غزة يعودون ببطء إلى حقولهم المتضررة",
-          "summary": "يعمل المزارعون في قطاع غزة ببطء على إعادة الإنتاج إلى مساحات صغيرة من الأراضي الزراعية المتضررة. ويفعلون ذلك رغم أن البنية التحتية الزراعية دُمرت بشدة وأن الوصول إلى أراضيهم لا يزال مقيدًا."
-        },
-        "id": {
-          "title": "Petani Gaza perlahan kembali ke ladang yang rusak",
-          "summary": "Para petani di Jalur Gaza perlahan-lahan mulai kembali menghasilkan panen di lahan pertanian rusak yang luasnya masih kecil. Mereka melakukannya meskipun infrastruktur pertanian hancur parah dan akses ke lahan mereka masih dibatasi."
-        },
-        "fr": {
-          "title": "À Gaza, les agriculteurs retournent peu à peu dans leurs champs endommagés",
-          "summary": "Dans la bande de Gaza, des agriculteurs parviennent peu à peu à remettre en production de petites parcelles de terres cultivées endommagées. Ils y arrivent alors que les infrastructures agricoles ont été gravement détruites et que l'accès à leurs terres reste restreint."
-        },
-        "ur": {
-          "title": "غزہ کے کسان آہستہ آہستہ اپنے تباہ شدہ کھیتوں کی طرف لوٹ رہے ہیں",
-          "summary": "غزہ کی پٹی کے کسان تباہ شدہ زرعی زمین کے چھوٹے چھوٹے حصوں کو آہستہ آہستہ دوبارہ پیداوار کے قابل بنا رہے ہیں۔ وہ یہ کام اس کے باوجود کر رہے ہیں کہ زرعی ڈھانچہ بری طرح تباہ ہو چکا ہے اور ان کی زمین تک رسائی اب بھی محدود ہے۔"
-        }
-      }
-    },
-    {
-      "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
-      "summary": "Scientists in Brazil have recognised a new species of underground, snake-like amphibian. Specimens of it had been mistaken for another species since as early as 1902.",
+      "title": "Avoiding these three risk factors could mean living 13 more years without dementia",
+      "summary": "A study found that people who avoided high blood pressure, diabetes and smoking in midlife lived nearly 13 years longer without dementia than people with all three. It suggests that caring for heart and blood vessel health could help people keep their memory and thinking skills for longer.",
       "source": "ScienceDaily",
-      "published": "2026-12-31",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+      "published": "2027-01-01",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
       "translations": {
         "zh": {
-          "title": "这种神秘的“盲蛇”在众目睽睽之下隐藏了120多年",
-          "summary": "巴西的科学家确认了一个新物种，它是一种生活在地下、形似蛇的两栖动物。早在1902年，它的标本就被误认为是另一个物种。"
+          "title": "避开这三种风险因素，可能多13年不患痴呆",
+          "summary": "一项研究发现，中年时避免高血压、糖尿病和吸烟的人，不患痴呆的生活时间比三项风险都有的人长近13年。这表明呵护心脏和血管健康，或许有助于人们更久地保持记忆和思维能力。"
         },
         "bn": {
-          "title": "এই রহস্যময় ‘অন্ধ সাপ’ ১২০ বছরের বেশি সময় ধরে সবার চোখের সামনেই লুকিয়ে ছিল",
-          "summary": "ব্রাজিলের বিজ্ঞানীরা মাটির নিচে বাস করা, সাপের মতো দেখতে উভচর প্রাণীর একটি নতুন প্রজাতিকে স্বীকৃতি দিয়েছেন। ১৯০২ সাল থেকেই এর নমুনাকে অন্য একটি প্রজাতি বলে ভুল করা হচ্ছিল।"
+          "title": "এই তিনটি ঝুঁকি এড়ালে ডিমেনশিয়া ছাড়া আরও ১৩ বছর বাঁচা সম্ভব",
+          "summary": "একটি গবেষণায় দেখা গেছে, মধ্যবয়সে উচ্চ রক্তচাপ, ডায়াবেটিস ও ধূমপান এড়িয়ে চলা মানুষেরা তিনটিতেই আক্রান্ত মানুষের চেয়ে প্রায় ১৩ বছর বেশি ডিমেনশিয়া ছাড়া বেঁচেছেন। এটি ইঙ্গিত দেয় যে হৃদ্যন্ত্র ও রক্তনালির স্বাস্থ্যের যত্ন নিলে মানুষ আরও দীর্ঘদিন স্মৃতিশক্তি ও চিন্তা করার ক্ষমতা ধরে রাখতে পারে।"
         },
         "de": {
-          "title": "Diese geheimnisvolle „Blindschlange“ hat sich über 120 Jahre lang direkt vor aller Augen versteckt",
-          "summary": "Wissenschaftler in Brasilien haben eine neue Art unterirdisch lebender, schlangenähnlicher Amphibien anerkannt. Exemplare davon wurden schon seit 1902 mit einer anderen Art verwechselt."
+          "title": "Drei Risikofaktoren zu vermeiden, könnte 13 weitere Jahre ohne Demenz bedeuten",
+          "summary": "Eine Studie ergab, dass Menschen, die im mittleren Lebensalter Bluthochdruck, Diabetes und Rauchen vermieden, fast 13 Jahre länger ohne Demenz lebten als Menschen, bei denen alle drei Faktoren vorlagen. Das legt nahe, dass die Pflege der Herz- und Gefäßgesundheit helfen könnte, Gedächtnis und Denkvermögen länger zu erhalten."
         },
         "hi": {
-          "title": "यह रहस्यमय 'अंधा साँप' 120 से अधिक वर्षों से सबके सामने छिपा हुआ था",
-          "summary": "ब्राज़ील के वैज्ञानिकों ने ज़मीन के नीचे रहने वाले साँप जैसे एक उभयचर की नई प्रजाति को मान्यता दी है। 1902 से ही इसके नमूनों को किसी दूसरी प्रजाति का समझ लिया गया था।"
+          "title": "इन तीन जोखिम कारकों से बचने पर डिमेंशिया के बिना 13 साल और जीना संभव हो सकता है",
+          "summary": "एक अध्ययन में पाया गया कि जिन लोगों ने मध्य आयु में उच्च रक्तचाप, मधुमेह और धूम्रपान से परहेज़ किया, वे तीनों वाले लोगों की तुलना में डिमेंशिया के बिना लगभग 13 साल अधिक जिए। इससे संकेत मिलता है कि हृदय और रक्त वाहिकाओं के स्वास्थ्य का ध्यान रखने से लोग अपनी याददाश्त और सोचने की क्षमता को अधिक समय तक बनाए रख सकते हैं।"
         },
         "pt": {
-          "title": "Esta misteriosa “cobra-cega” se escondeu à vista de todos por mais de 120 anos",
-          "summary": "Cientistas no Brasil reconheceram uma nova espécie de anfíbio subterrâneo com aspecto de serpente. Exemplares dela vinham sendo confundidos com outra espécie desde 1902."
+          "title": "Evitar estes três fatores de risco pode significar viver 13 anos a mais sem demência",
+          "summary": "Um estudo constatou que pessoas que evitaram pressão alta, diabetes e tabagismo na meia-idade viveram quase 13 anos a mais sem demência do que pessoas com os três fatores. Isso sugere que cuidar da saúde do coração e dos vasos sanguíneos pode ajudar as pessoas a manterem a memória e a capacidade de raciocínio por mais tempo."
         },
         "ja": {
-          "title": "この謎めいた「ミミズトカゲ」は120年以上、目の前に隠れていた",
-          "summary": "ブラジルの科学者たちが、地中に暮らすヘビのような両生類の新種を認めました。この種の標本は、早くも1902年から別の種と取り違えられていました。"
+          "title": "この3つのリスク要因を避ければ、認知症なしで13年長く生きられる可能性",
+          "summary": "ある研究で、中年期に高血圧、糖尿病、喫煙を避けた人は、3つすべてがある人より、認知症なしで生きた期間が約13年長かったことがわかりました。心臓や血管の健康に気を配ることで、記憶力や思考力をより長く保てる可能性があると考えられます。"
         },
         "es": {
-          "title": "Este misterioso «ciego» subterráneo lleva más de 120 años escondido a plena vista",
-          "summary": "Científicos de Brasil han reconocido una nueva especie de anfibio subterráneo con aspecto de serpiente. Sus ejemplares se habían confundido con los de otra especie desde 1902."
+          "title": "Evitar estos tres factores de riesgo podría significar vivir 13 años más sin demencia",
+          "summary": "Un estudio halló que las personas que evitaron la hipertensión, la diabetes y el tabaquismo en la mediana edad vivieron casi 13 años más sin demencia que quienes tenían los tres factores. Sugiere que cuidar la salud del corazón y de los vasos sanguíneos podría ayudar a conservar la memoria y las capacidades de pensamiento durante más tiempo."
         },
         "ru": {
-          "title": "Эта загадочная «слепая змея» более 120 лет пряталась у всех на виду",
-          "summary": "Учёные в Бразилии признали новый вид подземных земноводных, похожих на змей. Его экземпляры принимали за другой вид ещё с 1902 года."
+          "title": "Отказ от этих трёх факторов риска может означать 13 лишних лет жизни без деменции",
+          "summary": "Исследование показало, что люди, которые в среднем возрасте избежали высокого давления, диабета и курения, прожили почти на 13 лет дольше без деменции, чем люди со всеми тремя факторами. Это говорит о том, что забота о здоровье сердца и сосудов может помочь дольше сохранять память и способность мыслить."
         },
         "it": {
-          "title": "Questo misterioso «serpente cieco» si nasconde in piena vista da oltre 120 anni",
-          "summary": "Alcuni scienziati in Brasile hanno riconosciuto una nuova specie di anfibio sotterraneo simile a un serpente. I suoi esemplari venivano scambiati per quelli di un'altra specie già dal 1902."
+          "title": "Evitare questi tre fattori di rischio potrebbe significare vivere 13 anni in più senza demenza",
+          "summary": "Uno studio ha rilevato che le persone che in età adulta hanno evitato pressione alta, diabete e fumo hanno vissuto quasi 13 anni in più senza demenza rispetto a chi aveva tutti e tre i fattori. Suggerisce che prendersi cura della salute del cuore e dei vasi sanguigni potrebbe aiutare a mantenere più a lungo la memoria e le capacità di pensiero."
         },
         "ar": {
-          "title": "هذا \"الثعبان الأعمى\" الغامض ظل مختبئًا على مرأى من الجميع لأكثر من 120 عامًا",
-          "summary": "أقرّ علماء في البرازيل بنوع جديد من البرمائيات التي تعيش تحت الأرض وتشبه الثعابين. وكانت عينات منه قد اعتُبرت خطأً نوعًا آخر منذ عام 1902 على الأقل."
+          "title": "تجنب عوامل الخطر الثلاثة هذه قد يعني العيش 13 عامًا إضافية دون خرف",
+          "summary": "وجدت دراسة أن الأشخاص الذين تجنبوا ارتفاع ضغط الدم والسكري والتدخين في منتصف العمر عاشوا قرابة 13 عامًا أطول دون خرف مقارنةً بمن اجتمعت لديهم العوامل الثلاثة. وتشير النتائج إلى أن العناية بصحة القلب والأوعية الدموية قد تساعد الناس على الاحتفاظ بذاكرتهم ومهارات التفكير لديهم مدة أطول."
         },
         "id": {
-          "title": "\"Ular buta\" misterius ini bersembunyi di depan mata selama lebih dari 120 tahun",
-          "summary": "Para ilmuwan di Brasil telah mengakui spesies baru amfibi bawah tanah yang menyerupai ular. Spesimennya sudah keliru dikira spesies lain sejak tahun 1902."
+          "title": "Menghindari Tiga Faktor Risiko Ini Bisa Berarti 13 Tahun Lebih Lama Hidup Tanpa Demensia",
+          "summary": "Sebuah studi menemukan bahwa orang yang menghindari tekanan darah tinggi, diabetes, dan merokok di usia paruh baya hidup hampir 13 tahun lebih lama tanpa demensia dibandingkan orang yang memiliki ketiganya. Temuan ini menunjukkan bahwa merawat kesehatan jantung dan pembuluh darah dapat membantu orang mempertahankan daya ingat dan kemampuan berpikir lebih lama."
         },
         "fr": {
-          "title": "Ce mystérieux « serpent aveugle » se cachait à la vue de tous depuis plus de 120 ans",
-          "summary": "Des scientifiques au Brésil ont reconnu une nouvelle espèce d'amphibien souterrain à l'aspect de serpent. Des spécimens de cette espèce étaient confondus avec une autre espèce dès 1902."
+          "title": "Éviter ces trois facteurs de risque pourrait permettre de vivre 13 ans de plus sans démence",
+          "summary": "Une étude a montré que les personnes qui avaient évité l'hypertension, le diabète et le tabagisme à l'âge mûr vivaient près de 13 ans de plus sans démence que celles cumulant les trois. Elle suggère que prendre soin de la santé du cœur et des vaisseaux sanguins pourrait aider à conserver plus longtemps la mémoire et les capacités de réflexion."
         },
         "ur": {
-          "title": "یہ پراسرار «اندھا سانپ» 120 سال سے زیادہ عرصے سے سب کی نظروں کے سامنے چھپا ہوا تھا",
-          "summary": "برازیل کے سائنس دانوں نے زیرِ زمین رہنے والے، سانپ نما جل تھلیے کی ایک نئی نوع کو تسلیم کیا ہے۔ اس کے نمونوں کو 1902 کے اوائل سے ہی کسی اور نوع سمجھ لیا گیا تھا۔"
+          "title": "ان تین خطرناک عوامل سے بچنے سے ڈیمنشیا کے بغیر 13 سال مزید جینا ممکن ہو سکتا ہے",
+          "summary": "ایک تحقیق سے معلوم ہوا کہ جو لوگ درمیانی عمر میں ہائی بلڈ پریشر، ذیابیطس اور تمباکو نوشی سے بچے رہے، وہ ان تینوں میں مبتلا لوگوں کے مقابلے میں تقریباً 13 سال زیادہ ڈیمنشیا کے بغیر جیے۔ اس سے اشارہ ملتا ہے کہ دل اور خون کی نالیوں کی صحت کا خیال رکھنے سے لوگ اپنی یادداشت اور سوچنے کی صلاحیت کو زیادہ عرصے تک برقرار رکھ سکتے ہیں۔"
         }
       }
     },
     {
-      "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
-      "summary": "Astronomers used the James Webb Space Telescope to study the scattered remains of a massive star. Chemical clues suggest the star went through a dramatic internal change possibly just hours before it exploded.",
-      "source": "ScienceDaily",
-      "published": "2026-12-31",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+      "title": "Progress at COP31 Despite No Deal: From Methane Cuts to Cooler Cities",
+      "summary": "Negotiators left the COP31 summit in Antalya without a final deal, yet some practical gains were made. These include over US$480 million aimed at methane, plus a plan for cooling and a commitment on buildings that use energy well.",
+      "source": "Happy Eco News",
+      "published": "2027-01-01",
+      "link": "https://happyeconews.com/progress-at-cop31-despite-no-deal/",
       "translations": {
         "zh": {
-          "title": "NASA韦布望远镜揭示一颗恒星爆炸前数小时内部发生了什么",
-          "summary": "天文学家利用詹姆斯·韦布空间望远镜研究了一颗大质量恒星四散的残骸。化学线索显示，这颗恒星可能在爆炸前短短数小时内经历了剧烈的内部变化。"
+          "title": "COP31虽未达成协议仍有进展：从减少甲烷到让城市降温",
+          "summary": "谈判代表离开安塔利亚的COP31峰会时没有达成最终协议，但仍取得了一些切实成果。其中包括超过4.8亿美元用于甲烷治理，还有一项降温计划和一项关于高能效建筑的承诺。"
         },
         "bn": {
-          "title": "বিস্ফোরণের মাত্র কয়েক ঘণ্টা আগে একটি নক্ষত্রের ভেতরে কী ঘটেছিল, নাসার ওয়েব তা দেখিয়েছে",
-          "summary": "জ্যোতির্বিজ্ঞানীরা জেমস ওয়েব স্পেস টেলিস্কোপ ব্যবহার করে একটি বিশাল নক্ষত্রের ছড়িয়ে পড়া ধ্বংসাবশেষ পর্যবেক্ষণ করেছেন। রাসায়নিক সূত্র থেকে মনে হচ্ছে, বিস্ফোরণের হয়তো মাত্র কয়েক ঘণ্টা আগে নক্ষত্রটির ভেতরে নাটকীয় পরিবর্তন ঘটেছিল।"
+          "title": "চুক্তি না হলেও COP31-এ অগ্রগতি: মিথেন কমানো থেকে শহর শীতল করা পর্যন্ত",
+          "summary": "আন্তালিয়ায় COP31 সম্মেলন থেকে আলোচকরা চূড়ান্ত কোনো চুক্তি ছাড়াই ফিরেছেন, তবুও কিছু বাস্তব অর্জন হয়েছে। এর মধ্যে রয়েছে মিথেনের জন্য ৪৮ কোটি মার্কিন ডলারেরও বেশি অর্থ, সঙ্গে শীতলীকরণের একটি পরিকল্পনা এবং দক্ষতার সঙ্গে শক্তি ব্যবহার করে এমন ভবনের বিষয়ে একটি অঙ্গীকার।"
         },
         "de": {
-          "title": "NASAs Webb enthüllt, was im Inneren eines Sterns nur Stunden vor seiner Explosion geschah",
-          "summary": "Astronomen haben mit dem James-Webb-Weltraumteleskop die verstreuten Überreste eines massereichen Sterns untersucht. Chemische Hinweise legen nahe, dass der Stern möglicherweise nur Stunden vor seiner Explosion eine dramatische innere Veränderung durchlief."
+          "title": "Fortschritte bei der COP31 trotz fehlender Einigung: von weniger Methan bis zu kühleren Städten",
+          "summary": "Die Verhandelnden verließen den COP31-Gipfel in Antalya ohne endgültige Einigung, doch es gab einige praktische Erfolge. Dazu gehören über 480 Millionen US-Dollar für den Kampf gegen Methan sowie ein Plan zur Kühlung und eine Zusage für energieeffiziente Gebäude."
         },
         "hi": {
-          "title": "नासा के वेब ने बताया कि फटने से कुछ घंटे पहले एक तारे के भीतर क्या हुआ था",
-          "summary": "खगोलविदों ने जेम्स वेब स्पेस टेलीस्कोप से एक विशाल तारे के बिखरे अवशेषों का अध्ययन किया। रासायनिक संकेत बताते हैं कि फटने से शायद कुछ ही घंटे पहले तारे के भीतर नाटकीय बदलाव हुआ था।"
+          "title": "समझौता न होने के बावजूद COP31 में प्रगति: मीथेन में कटौती से लेकर ठंडे शहरों तक",
+          "summary": "वार्ताकार अंतालिया में COP31 शिखर सम्मेलन से अंतिम समझौते के बिना लौटे, फिर भी कुछ व्यावहारिक उपलब्धियाँ हासिल हुईं। इनमें मीथेन के लिए 48 करोड़ अमेरिकी डॉलर से अधिक की राशि, साथ ही शीतलन की एक योजना और ऊर्जा का कुशलता से उपयोग करने वाली इमारतों पर एक प्रतिबद्धता शामिल हैं।"
         },
         "pt": {
-          "title": "Telescópio Webb da NASA revela o que aconteceu dentro de uma estrela poucas horas antes de ela explodir",
-          "summary": "Astrônomos usaram o Telescópio Espacial James Webb para estudar os restos espalhados de uma estrela massiva. Pistas químicas sugerem que a estrela passou por uma mudança interna dramática, possivelmente poucas horas antes de explodir."
-        },
-        "ja": {
-          "title": "NASAのウェッブ望遠鏡、爆発のわずか数時間前に星の内部で起きたことを明らかに",
-          "summary": "天文学者たちはジェームズ・ウェッブ宇宙望遠鏡を使い、大質量星の散らばった残骸を調べました。化学的な手がかりから、この星は爆発のわずか数時間前に、内部で劇的な変化を起こした可能性があるとみられます。"
+          "title": "Avanços na COP31, mesmo sem acordo: de cortes de metano a cidades mais frescas",
+          "summary": "Os negociadores deixaram a cúpula da COP31, em Antalya, sem um acordo final, mas alguns ganhos práticos foram alcançados. Entre eles estão mais de US$ 480 milhões voltados ao metano, além de um plano de resfriamento e um compromisso com edifícios que usam energia de forma eficiente."
         },
         "es": {
-          "title": "El telescopio Webb de la NASA revela qué ocurrió dentro de una estrella pocas horas antes de explotar",
-          "summary": "Astrónomos usaron el telescopio espacial James Webb para estudiar los restos dispersos de una estrella masiva. Según indicios químicos, la estrella sufrió un cambio interno drástico posiblemente solo unas horas antes de explotar."
+          "title": "Avances en la COP31 pese a no haber acuerdo: desde recortes de metano hasta ciudades más frescas",
+          "summary": "Los negociadores salieron de la cumbre COP31 en Antalya sin un acuerdo final, pero se lograron algunos avances prácticos. Entre ellos, más de 480 millones de dólares estadounidenses destinados al metano, además de un plan de refrigeración y un compromiso sobre edificios que usan bien la energía."
         },
         "ru": {
-          "title": "Телескоп NASA «Уэбб» показал, что происходило внутри звезды за несколько часов до взрыва",
-          "summary": "Астрономы с помощью космического телескопа «Джеймс Уэбб» изучили рассеянные остатки массивной звезды. Химические признаки говорят о том, что звезда пережила резкую внутреннюю перемену, возможно, всего за несколько часов до взрыва."
+          "title": "Прогресс на COP31 несмотря на отсутствие соглашения: от сокращения метана до более прохладных городов",
+          "summary": "Участники переговоров покинули саммит COP31 в Анталье без итогового соглашения, но некоторые практические результаты всё же достигнуты. Среди них более 480 млн долларов США, направленных на борьбу с метаном, а также план по охлаждению и обязательство в отношении зданий, эффективно использующих энергию."
         },
         "it": {
-          "title": "Il telescopio Webb della NASA rivela cosa accadde dentro una stella poche ore prima di esplodere",
-          "summary": "Gli astronomi hanno usato il telescopio spaziale James Webb per studiare i resti sparsi di una stella massiccia. Gli indizi chimici suggeriscono che la stella abbia subito un drammatico cambiamento interno forse solo poche ore prima di esplodere."
+          "title": "Progressi alla COP31 nonostante l'assenza di un accordo: dal taglio del metano a città più fresche",
+          "summary": "I negoziatori hanno lasciato il vertice COP31 di Antalya senza un accordo finale, ma sono stati ottenuti alcuni risultati concreti. Tra questi oltre 480 milioni di dollari statunitensi destinati al metano, un piano per il raffrescamento e un impegno sugli edifici che usano bene l'energia."
         },
         "ar": {
-          "title": "تلسكوب ويب التابع لناسا يكشف ما حدث داخل نجم قبل ساعات فقط من انفجاره",
-          "summary": "استخدم علماء الفلك تلسكوب جيمس ويب الفضائي لدراسة البقايا المتناثرة لنجم ضخم. وتشير أدلة كيميائية إلى أن النجم مرّ بتغير داخلي هائل ربما قبل ساعات فقط من انفجاره."
+          "title": "تقدم في مؤتمر COP31 رغم غياب الاتفاق: من خفض غاز الميثان إلى مدن أكثر برودة",
+          "summary": "غادر المفاوضون قمة COP31 في أنطاليا دون التوصل إلى اتفاق نهائي، لكن تحققت بعض المكاسب العملية. وتشمل هذه المكاسب أكثر من 480 مليون دولار أمريكي موجهة لمعالجة الميثان، إضافةً إلى خطة للتبريد والتزام بشأن المباني التي تستخدم الطاقة بكفاءة."
         },
         "id": {
-          "title": "Teleskop Webb NASA ungkap apa yang terjadi di dalam bintang hanya beberapa jam sebelum meledak",
-          "summary": "Para astronom menggunakan Teleskop Luar Angkasa James Webb untuk mempelajari sisa-sisa tersebar dari sebuah bintang masif. Petunjuk kimia menunjukkan bahwa bintang itu mengalami perubahan internal yang dramatis, mungkin hanya beberapa jam sebelum meledak."
+          "title": "Kemajuan di COP31 Meski Tanpa Kesepakatan: dari Pemangkasan Metana hingga Kota yang Lebih Sejuk",
+          "summary": "Para perunding meninggalkan KTT COP31 di Antalya tanpa kesepakatan akhir, namun sejumlah capaian praktis berhasil diraih. Di antaranya lebih dari US$480 juta yang ditujukan untuk metana, serta rencana pendinginan dan komitmen untuk bangunan yang menggunakan energi secara efisien."
         },
         "fr": {
-          "title": "Le télescope Webb de la NASA révèle ce qui s'est passé à l'intérieur d'une étoile quelques heures avant son explosion",
-          "summary": "Des astronomes ont utilisé le télescope spatial James Webb pour étudier les restes dispersés d'une étoile massive. Des indices chimiques suggèrent que l'étoile a subi un changement interne spectaculaire, peut-être quelques heures seulement avant d'exploser."
+          "title": "Des progrès à la COP31 malgré l'absence d'accord : de la réduction du méthane à des villes plus fraîches",
+          "summary": "Les négociateurs ont quitté le sommet de la COP31 à Antalya sans accord final, mais quelques avancées concrètes ont été obtenues. Elles comprennent plus de 480 millions de dollars américains destinés au méthane, ainsi qu'un plan pour le refroidissement et un engagement en faveur de bâtiments économes en énergie."
         },
         "ur": {
-          "title": "ناسا کی ویب دوربین نے بتایا کہ ایک ستارے کے پھٹنے سے چند گھنٹے پہلے اس کے اندر کیا ہوا",
-          "summary": "ماہرینِ فلکیات نے جیمز ویب خلائی دوربین کے ذریعے ایک بھاری ستارے کی بکھری ہوئی باقیات کا مطالعہ کیا۔ کیمیائی شواہد سے اندازہ ہوتا ہے کہ ستارے کے اندر ڈرامائی تبدیلی آئی، جو شاید پھٹنے سے صرف چند گھنٹے پہلے ہوئی۔"
+          "title": "معاہدہ نہ ہونے کے باوجود COP31 میں پیش رفت: میتھین میں کمی سے لے کر ٹھنڈے شہروں تک",
+          "summary": "مذاکرات کار انطالیہ میں COP31 اجلاس سے کسی حتمی معاہدے کے بغیر رخصت ہوئے، تاہم کچھ عملی کامیابیاں حاصل ہوئیں۔ ان میں میتھین کے لیے 480 ملین امریکی ڈالر سے زیادہ کی رقم، ٹھنڈک کا ایک منصوبہ، اور توانائی کا اچھا استعمال کرنے والی عمارتوں کے لیے ایک عہد شامل ہیں۔"
+        },
+        "ja": {
+          "title": "COP31は合意に至らずも前進、メタン削減から涼しい街づくりまで",
+          "summary": "交渉担当者たちは、最終合意のないままアンタルヤでのCOP31首脳会議を後にしましたが、実用的な成果もいくつかありました。メタン対策に向けた480百万米ドル超の資金に加え、冷房に関する計画と、エネルギーを効率よく使う建物についての約束も含まれています。"
+        }
+      }
+    },
+    {
+      "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "summary": "Scientists have identified two types of brain cells whose gene activity is altered in people with depression. The cells are linked to systems that manage mood, stress and inflammation, which could open the way to a new kind of treatment.",
+      "source": "ScienceDaily",
+      "published": "2027-01-01",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "translations": {
+        "zh": {
+          "title": "科学家首次锁定与抑郁症相关的两类脑细胞",
+          "summary": "科学家发现了两类脑细胞，在抑郁症患者身上，它们的基因活动发生了改变。这些细胞与调节情绪、压力和炎症的系统有关，可能为新型治疗打开思路。"
+        },
+        "bn": {
+          "title": "প্রথমবারের মতো বিজ্ঞানীরা বিষণ্নতার সঙ্গে যুক্ত দুই ধরনের মস্তিষ্কের কোষ শনাক্ত করলেন",
+          "summary": "বিজ্ঞানীরা দুই ধরনের মস্তিষ্কের কোষ শনাক্ত করেছেন, বিষণ্নতায় আক্রান্ত মানুষের ক্ষেত্রে যেগুলোর জিনের কার্যকলাপ বদলে যায়। কোষগুলো মেজাজ, মানসিক চাপ ও প্রদাহ নিয়ন্ত্রণকারী ব্যবস্থার সঙ্গে যুক্ত, যা নতুন ধরনের চিকিৎসার পথ খুলে দিতে পারে।"
+        },
+        "de": {
+          "title": "Erstmals identifizieren Forschende zwei Arten von Gehirnzellen, die mit Depression zusammenhängen",
+          "summary": "Forschende haben zwei Arten von Gehirnzellen identifiziert, deren Genaktivität bei Menschen mit Depression verändert ist. Die Zellen hängen mit Systemen zusammen, die Stimmung, Stress und Entzündungen steuern, was den Weg für eine neue Art der Behandlung öffnen könnte."
+        },
+        "hi": {
+          "title": "पहली बार वैज्ञानिकों ने अवसाद से जुड़ी दो तरह की मस्तिष्क कोशिकाओं की पहचान की",
+          "summary": "वैज्ञानिकों ने मस्तिष्क की दो तरह की कोशिकाओं की पहचान की है, जिनकी जीन गतिविधि अवसाद से पीड़ित लोगों में बदली हुई होती है। ये कोशिकाएँ मनोदशा, तनाव और सूजन को संभालने वाली प्रणालियों से जुड़ी हैं, जिससे एक नए तरह के उपचार का रास्ता खुल सकता है।"
+        },
+        "pt": {
+          "title": "Pela primeira vez, cientistas identificam dois tipos de células cerebrais ligadas à depressão",
+          "summary": "Cientistas identificaram dois tipos de células cerebrais cuja atividade gênica está alterada em pessoas com depressão. As células estão ligadas a sistemas que regulam humor, estresse e inflamação, o que pode abrir caminho para um novo tipo de tratamento."
+        },
+        "ja": {
+          "title": "科学者が初めて、うつ病に関連する2種類の脳細胞を特定",
+          "summary": "科学者たちは、うつ病の人で遺伝子の働きが変化している2種類の脳細胞を特定しました。この細胞は気分、ストレス、炎症を調節する仕組みと関連しており、新しいタイプの治療への道が開ける可能性があります。"
+        },
+        "es": {
+          "title": "Por primera vez, científicos identifican dos tipos de células cerebrales vinculadas a la depresión",
+          "summary": "Científicos han identificado dos tipos de células cerebrales cuya actividad genética está alterada en personas con depresión. Las células están vinculadas a sistemas que regulan el estado de ánimo, el estrés y la inflamación, lo que podría abrir el camino a un nuevo tipo de tratamiento."
+        },
+        "ru": {
+          "title": "Впервые учёные обнаружили два типа клеток мозга, связанных с депрессией",
+          "summary": "Учёные выявили два типа клеток мозга, у которых при депрессии изменена активность генов. Эти клетки связаны с системами, управляющими настроением, стрессом и воспалением, что может открыть путь к новому виду лечения."
+        },
+        "it": {
+          "title": "Per la prima volta gli scienziati individuano due tipi di cellule cerebrali legate alla depressione",
+          "summary": "Gli scienziati hanno identificato due tipi di cellule cerebrali la cui attività genica è alterata nelle persone con depressione. Le cellule sono collegate ai sistemi che regolano l'umore, lo stress e l'infiammazione, e ciò potrebbe aprire la strada a un nuovo tipo di trattamento."
+        },
+        "ar": {
+          "title": "للمرة الأولى، علماء يحددون نوعين من خلايا الدماغ مرتبطين بالاكتئاب",
+          "summary": "حدد العلماء نوعين من خلايا الدماغ يختلف نشاط الجينات فيهما لدى المصابين بالاكتئاب. وترتبط هذه الخلايا بالأنظمة التي تنظّم المزاج والتوتر والالتهاب، مما قد يفتح الطريق أمام نوع جديد من العلاج."
+        },
+        "id": {
+          "title": "Untuk Pertama Kalinya, Ilmuwan Menemukan Dua Jenis Sel Otak yang Terkait dengan Depresi",
+          "summary": "Para ilmuwan telah mengidentifikasi dua jenis sel otak yang aktivitas gennya berubah pada orang dengan depresi. Sel-sel ini terkait dengan sistem yang mengatur suasana hati, stres, dan peradangan, yang dapat membuka jalan bagi jenis pengobatan baru."
+        },
+        "fr": {
+          "title": "Pour la première fois, des scientifiques repèrent deux types de cellules cérébrales liés à la dépression",
+          "summary": "Des scientifiques ont identifié deux types de cellules cérébrales dont l'activité génétique est modifiée chez les personnes souffrant de dépression. Ces cellules sont liées aux systèmes qui régulent l'humeur, le stress et l'inflammation, ce qui pourrait ouvrir la voie à un nouveau type de traitement."
+        },
+        "ur": {
+          "title": "پہلی بار سائنس دانوں نے ڈپریشن سے جڑے دماغی خلیوں کی دو اقسام کی نشاندہی کر لی",
+          "summary": "سائنس دانوں نے دماغی خلیوں کی دو اقسام کی نشاندہی کی ہے جن کی جینی سرگرمی ڈپریشن کے شکار لوگوں میں تبدیل ہو جاتی ہے۔ یہ خلیے مزاج، تناؤ اور سوزش کو سنبھالنے والے نظاموں سے جڑے ہیں، جس سے ایک نئی قسم کے علاج کا راستہ کھل سکتا ہے۔"
         }
       }
     }
